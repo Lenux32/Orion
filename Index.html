@@ -2100,6 +2100,7 @@
               <div class="kc-section-title">TEXT CHANNELS <button id="kc-add-channel" type="button" aria-label="Create channel">＋</button></div>
               <nav id="kc-channels" class="kc-channels" aria-label="Text channels"></nav>
               <button class="kc-profile-button" id="kc-profile" type="button"><span class="kc-avatar" id="kc-avatar">狐</span><span><strong id="kc-profile-name">Guest</strong><small>Online · profile</small></span><span class="kc-profile-edit" aria-hidden="true">⚙</span></button>
+              <button class="kc-shop-open" id="kc-shop-open" type="button">✦ Open the community cosmetics shop</button>
             </aside>
             <section class="kc-main" aria-label="Chat">
               <header class="kc-toolbar"><div class="kc-channel-heading"><span class="kc-hash">#</span><div><strong id="kc-channel-title">global-chat</strong><small id="kc-channel-description">A little bit of everything. Be kind, stay curious.</small></div><svg id="kc-lock" class="kc-lock" viewBox="0 0 16 16" aria-label="Read-only channel" hidden><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2M3.5 7h9v7h-9z"/><path d="M8 9.5v2"/></svg></div><span class="kc-connection-state" id="kc-connection-state" role="status" aria-live="polite">Connecting to live chat…</span><div class="kc-actions"><input id="kc-search" type="search" aria-label="Search chat messages" placeholder="⌕ Search"><button id="kc-clear" type="button" title="Clear this channel on this device and notify connected users">Clear channel</button><button class="kc-voice-button" id="kc-voice" type="button" aria-pressed="false">Join voice call</button><button class="kc-voice-button" id="kc-mute" type="button" aria-pressed="false" disabled>Mute microphone</button><button class="kc-voice-button" id="kc-video" type="button" aria-pressed="false" disabled>Start video</button><span class="kc-voice-status" id="kc-voice-status" role="status" aria-live="polite">Voice off</span></div></header>
@@ -2110,7 +2111,7 @@
               <div class="kc-footnote">Messages are shared live when connected. #rules is read-only. Try /games for coin games.</div>
               <div id="kc-voice-audio" hidden></div>
             </section>
-            <aside class="kc-online"><div class="kc-online-title">ONLINE <span id="kc-online-count">0</span></div><div id="kc-online-list" class="kc-online-list"><p>Connecting to chat…</p></div></aside>
+            <aside class="kc-online" aria-label="Community members"><section class="kc-member-section"><div class="kc-online-title"><span class="kc-member-dot"></span> ONLINE <span id="kc-online-count">0</span></div><div id="kc-online-list" class="kc-online-list"><p>Connecting to chat…</p></div></section><section class="kc-member-section kc-offline-section"><div class="kc-online-title"><span class="kc-member-dot offline-dot"></span> OFFLINE <span id="kc-offline-count">0</span></div><div id="kc-offline-list" class="kc-online-list"></div></section></aside>
           </div>
           <div id="kc-toast" class="kc-toast" role="status" aria-live="polite"></div>
         </div>
@@ -2227,8 +2228,8 @@
   </main>
   <aside class="visit-announcement" id="visit-announcement" aria-labelledby="visit-announcement-title" role="status" aria-live="polite" hidden>
     <button class="visit-announcement-close" id="visit-announcement-close" type="button" aria-label="Dismiss notification">×</button>
-    <h2 id="visit-announcement-title">Quick update</h2>
-    <p>Sorry 😭 I had to update the site, so most of your saved data may have been erased. I’m really sorry.</p>
+    <h2 id="visit-announcement-title">chat update/h2>
+    <p>Bro.. why aint no one on chat like only poopypants is on gng pls and yea i fixed it.😭✌</p>
   </aside>
   <script>
     const homeTagline = document.querySelector('#home-tagline');
@@ -2801,7 +2802,30 @@
       ['murder', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6bHfiAVkmQGPpr0khxdIVZMJ0eAPJc1VRwJPrqE9VdK0MYCDUE6PdGot9:https://play-lh.googleusercontent.com/fRvbLcYY7D8BpTLu9sZavlMwznHEQgN7R3r7pBfnzUcW0vMn8cDo5tdOZDd-Aob_euCtFbKi6vfAvb551YMIdQ&s=10'],
       ['noob miner', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFn4yuDxFWqIirzgt2pvMc29XVrBjHoutOEXtF1aYccDkdu1mubcb13WKi:https://play-lh.googleusercontent.com/VBokkqNOsMJOFd-iw759pmtm1yh-xbkbKTZ5KBcokCb-QD4rAkQUF_3NkHe0Uz2tCLCwrgfIgE6AKLCYYMv7Baw%3Dw240-h480-rw&s=10'],
       ['openttd', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREsBVt1HNHrzaoKR91l5t_c4XMb-fbW0aT8PEseL0L72PhWYIDf-cVW4A:https://www.dedoimedo.com/images/games_new/openttd-new-graphics-8.jpg&s=10'],
-      ['opposite day', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUeBVdkvLzbI4tFWZm9jFh0_OnKeqct2gDytp-xBh0MkDtp_qoSwSDp-a1:https://i.ytimg.com/vi/MKRzb7vj3oM/sddefault.jpg&s=10']
+      ['opposite day', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUeBVdkvLzbI4tFWZm9jFh0_OnKeqct2gDytp-xBh0MkDtp_qoSwSDp-a1:https://i.ytimg.com/vi/MKRzb7vj3oM/sddefault.jpg&s=10'],
+      ['zrist', 'https://d1a9cyuca1q7uc.cloudfront.net/images/games/spanish_zrist_270x196.png'],
+      ['yohoho io', 'https://img.tapimg.net/market/images/309541010be258a4de58f90202b5ed54.jpg'],
+      ['wordle unlimited', 'https://play-lh.googleusercontent.com/tdsYlrt8DvFU9qBQhK_tDSMmgosCNhjio-8NSFCeKWkNO7nQJ3XaKI9C57FNgtnaDYj9kss-X28pj8mY-rTf'],
+      ['wheelie bike', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6b6dTDYdRhUpf6jDuSOW1sfcGj7_Q1HWzeVnKihJoKRs0jLs4CvCCgBSR:https://play-lh.googleusercontent.com/a--Z5EuOewe3X6bq0XyhLVvIEWDBhyulH972p72HgyctBd1eS9snr3YVG11clRzc4r5c5WoNP648go5LUWUU&s=10'],
+      ['unicycle hero', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK4EJCDEL4uuzCBDpBQDctzZye8u5CCA0zNlc2A_2tJyfgzAItS3Q9pMaY:https://childrenandmedia.org.au/assets/images/app-reviews/unicycle-hero.png&s=10'],
+      ['they are coming', 'https://play-lh.googleusercontent.com/uMNmU1osrY04NWx5_r2tEE9KD7ls6UkE38Y8YyW_cOTPpts_Mgr54NqH2lSbmEUR8Qfw8FNIstdZuWsfpLjP'],
+      ['there is no g', 'https://m.media-amazon.com/images/M/MV5BYTMzZWE2MWYtYjA4ZS00NDgyLThjYzItMTdmODhjMTk5MWU4XkEyXkFqcGc@._V1_.jpg'],
+      ['temple of boom', 'https://play-lh.googleusercontent.com/gsWt4mqbI1YcDSvNpf60ky1SEQUJdUO46ngtOMg4ElDk8AqGH0rmQLEVgkt3NVhr1QjQ7lRsNec1Nwmn9qbhwg'],
+      ['tag', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4MrWOiRILuqM2ANDpeIuGAqwXTTtjFron0-b_fNhpH-bNKmpcpt6rwE:https://img.poki-cdn.com/cdn-cgi/image/q%3D78,scq%3D50,width%3D1200,height%3D1200,fit%3Dcover,f%3Dpng/32d2b1401c7a86c61fae5afeed977b37/tag-logo.png&s=10'],
+      ['table tennis world tour', 'https://ik.imagekit.io/sjyfpsp1n/marketing/featuredGames/table-tennis-world-tour/figure.png'],
+      ['super star car', 'https://img.poki-cdn.com/cdn-cgi/image/q=78,scq=50,width=1200,height=1200,fit=cover,f=png/8376e3a632b640cd3e9ca53b9963000a/super-star-car-logo.jpeg'],
+      ['super liquid soccer', 'https://img.poki-cdn.com/cdn-cgi/image/q=78,scq=50,width=1200,height=1200,fit=cover,f=png/17788bea90fd61ae9b76916383514aa2/super-liquid-soccer-logo.png'],
+      ['super bike the champion', 'https://img.poki-cdn.com/cdn-cgi/image/q=78,scq=50,width=1200,height=1200,fit=cover,f=png/637e9d97391d771eb633c1091c05b66f/super-bike-the-champion-logo.png'],
+      ['stick merge', 'https://play-lh.googleusercontent.com/SF_iXWao39-u-lpYx9DVk52BQt4qeNIN5wGtsZVQjhyoNMIZuH6YPSEEPQ_VHibd22FrM7veAOE6FSgcDWeiq5A'],
+      ['stick fighter', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWT_DBFX-olpT5YTrlvWMucDNrgC1Q_HEKjB9uYdlbdFDEiXYbgqK7388:https://img.poki-cdn.com/cdn-cgi/image/q%3D78,scq%3D50,width%3D1200,height%3D1200,fit%3Dcover,f%3Dpng/b584ae5c620cdc9761f9dcd28f82dc21/stick-fighter-logo.png&s=10'],
+      ['stick archers battle', 'https://img.poki-cdn.com/cdn-cgi/image/q=78,scq=50,width=204,height=204,fit=cover,f=auto/b92a3d7def5985645a2dd7f343a08e09/noob-archer-2-logo.png'],
+      ['stealing the diamond', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn9biV2N33mXFBfKuTMapvOfL0_m84tM6cZNfSS6Kptt6F1bGC64IGaNLi:https://img.poki-cdn.com/cdn-cgi/image/q%3D78,scq%3D50,width%3D1200,height%3D1200,fit%3Dcover,f%3Dpng/df942cb27fd6d1be99cbc496550825cb50a0a4c057476ce5cc350141b0ac7ada/stealing-the-diamond-logo.png&s=10'],
+      ['stacktris', 'https://img.poki-cdn.com/cdn-cgi/image/q=78,scq=50,width=314,height=314,fit=cover,f=auto/ba04eca05c362b04deec44651e86e39a/stacktris-logo.png'],
+      ['stack', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnYHrgOhH0sPb7v_830YbpNQlzzhlCE7R4jwhRECbH7THU7ewmp2kWkm6X:https://play-lh.googleusercontent.com/zDlf7lrNJyA1d4j2B4jOnATfDPFKtCe_Fs1Zm9wzTVv6PvFl7feLStyDg3IKURlObgrikBHnSEAFeCsyGOddew&s=10'],
+      ['spacebar clicker', 'https://img.poki-cdn.com/cdn-cgi/image/q=78,scq=50,width=1200,height=1200,fit=cover,f=png/260bfad4c30bf54a0727abf26309633f/spacebar-clicker-logo.png'],
+      ['space is key 2', 'https://i.scdn.co/image/ab67616d0000b2738f4b2c028fd93b0a289a9666'],
+      ['space is key', 'https://m.media-amazon.com/images/I/31g64DBSb2L.png'],
+      ['snow rider 3d', 'https://play-lh.googleusercontent.com/TRJzJd2WZNf4AA2jBv8P5QrEjAs7v4w97HwQFYYEmdbfMy9ZDzt4rADDsdu1ApYLwjfojgHqCzBqdXTWlWKc=w240-h480-rw']
     ]);
     const seededGameImages = new Map(games.filter(game => game.imageOnly).map(game => [gameDuplicateKey(game.name), game.image]));
     games = [
@@ -5223,6 +5247,15 @@ ducky-clicker\tI_am_me\t609450`;
       const voicePeers = new Map();
       const voiceParticipants = new Set();
       const members = new Map();
+      const knownMembers = new Map((() => { try { const value = JSON.parse(localStorage.getItem('stark-known-chat-members') || '[]'); return Array.isArray(value) ? value : []; } catch { return []; } })());
+      let accountId = '';
+      try {
+        accountId = localStorage.getItem('stark-chat-profile-id') || '';
+        if (!/^\d{9}$/.test(accountId)) {
+          accountId = String(Math.floor(100000000 + Math.random() * 900000000));
+          localStorage.setItem('stark-chat-profile-id', accountId);
+        }
+      } catch { accountId = String(Math.floor(100000000 + Math.random() * 900000000)); }
       const blockedUsers = new Set((() => { try { const value = JSON.parse(localStorage.getItem('kitsune-chat-blocked') || '[]'); return Array.isArray(value) ? value : []; } catch { return []; } })());
       const byId = id => document.getElementById('kc-' + id);
       const save = () => { try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch { toast('Storage is full. Try a smaller image.'); } };
@@ -5269,6 +5302,19 @@ ducky-clicker\tI_am_me\t609450`;
           image.src = source;
         });
       }
+      function currentCosmetic() {
+        let cosmeticId = '';
+        try { cosmeticId = JSON.parse(localStorage.getItem('kitsune-shop-equipped') || '""') || ''; } catch {}
+        return { cosmeticId, cosmeticTitle: document.querySelector('#equipped-profile-phrase')?.textContent.replace(/^✦\\s*/, '') || '' };
+      }
+      function cacheMember(id, profile) {
+        if (!id || !profile) return;
+        const previous = knownMembers.get(id) || {};
+        const member = { ...previous, ...profile, name: profile.name || previous.name || 'Community member', id: String(profile.accountId || previous.id || '') };
+        knownMembers.set(id, member);
+        while (knownMembers.size > 100) knownMembers.delete(knownMembers.keys().next().value);
+        try { localStorage.setItem('stark-known-chat-members', JSON.stringify([...knownMembers])); } catch {}
+      }
       async function refreshPresenceProfile() {
         const [avatar, banner] = await Promise.all([
           compressChatImage(profileImage('kitsune-profile-avatar')),
@@ -5276,12 +5322,17 @@ ducky-clicker\tI_am_me\t609450`;
         ]);
         localChatAvatar = avatar;
         localChatBanner = banner;
+        const cosmetic = currentCosmetic();
+        const profile = { name: currentName() || 'Choose a name', avatar, banner, accountId, ...cosmetic };
+        cacheMember(state.userId, profile);
+        members.set(state.userId, profile);
         if (pubnub) {
-          pubnub.setState({ channels: channelNames.map(key), state: { name: currentName() || 'Choose a name', avatar, banner } }).catch(() => {});
+          pubnub.setState({ channels: channelNames.map(key), state: profile }).catch(() => {});
+          pubnub.publish({ channel: key('global-chat'), message: { type: 'profile-card', userId: state.userId, ...profile, timestamp: Date.now() } }).catch(() => {});
         }
-        members.set(state.userId, { name: currentName() || 'Choose a name', avatar, banner });
         renderOnline();
       }
+      window.addEventListener('kitsune-cosmetic-updated', refreshPresenceProfile);
       window.kitsuneNameInUse = name => {
         const normalized = String(name || '').trim().toLocaleLowerCase();
         return [...members.entries()].some(([id, profile]) => id !== state.userId && String(profile.name || '').trim().toLocaleLowerCase() === normalized);
@@ -5411,7 +5462,7 @@ ducky-clicker\tI_am_me\t609450`;
         const article = document.createElement('article');
         article.className = 'kc-message';
         const avatar = document.createElement('span');
-        avatar.className = 'kc-avatar kc-message-avatar';
+        avatar.className = 'kc-avatar kc-message-avatar' + (message.cosmeticId ? ' has-chat-cosmetic' : '');
         const own = message.userId === state.userId;
         const name = message.name || 'Community member';
         const avatarUrl = safeChatImage(own ? (localChatAvatar || message.avatar) : message.avatar);
@@ -5424,11 +5475,15 @@ ducky-clicker\tI_am_me\t609450`;
         const body = document.createElement('div'); body.className = 'kc-message-body';
         const head = document.createElement('div'); head.className = 'kc-message-head';
         const author = document.createElement('strong'); author.textContent = name;
+        const userId = document.createElement('small'); userId.className = 'kc-message-id'; userId.textContent = 'ID ' + (message.accountId || '—');
+        const cosmeticBadge = document.createElement('span'); cosmeticBadge.className = 'kc-message-cosmetic'; cosmeticBadge.textContent = message.cosmeticTitle ? '✦ ' + message.cosmeticTitle : '';
         const time = document.createElement('time');
         const date = new Date(message.timestamp || Date.now());
         time.dateTime = date.toISOString();
         time.textContent = date.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
-        head.append(author, time); body.append(head);
+        head.append(author, userId);
+        if (cosmeticBadge.textContent) head.append(cosmeticBadge);
+        head.append(time); body.append(head);
         if (message.text) { const text = document.createElement('p'); text.className = 'kc-message-text'; text.textContent = message.text; body.append(text); }
         if (message.game && typeof message.game === 'object') renderCoinGame(message.game, body);
         if (typeof message.image === 'string' && /^data:image\/(jpeg|png|webp);base64,/i.test(message.image)) {
@@ -5696,6 +5751,13 @@ ducky-clicker\tI_am_me\t609450`;
         }
       });
       function receive(message, silent = false) {
+        if (message?.type === 'profile-card' && message.userId) {
+          const profile = { name: message.name, avatar: safeChatImage(message.avatar), banner: safeChatImage(message.banner), accountId: String(message.accountId || ''), cosmeticId: String(message.cosmeticId || ''), cosmeticTitle: String(message.cosmeticTitle || '') };
+          cacheMember(message.userId, profile);
+          if (members.has(message.userId)) members.set(message.userId, { ...members.get(message.userId), ...profile });
+          renderOnline();
+          return;
+        }
         if (message?.type === 'clear-channel' && message.channel) {
           const clearTime = Number(message.timestamp) || Date.now();
           state.clearAt[message.channel] = Math.max(Number(state.clearAt[message.channel] || 0), clearTime);
@@ -5790,25 +5852,38 @@ ducky-clicker\tI_am_me\t609450`;
         if (!historyAvailable) setChatConnectionState('Live chat connected · history unavailable; enable PubNub message persistence', 'error');
       }
       function renderOnline() {
-        members.set(state.userId, { name: currentName() || 'Choose a name', avatar: localChatAvatar, banner: localChatBanner });
-        const holder = byId('online-list'); holder.replaceChildren();
-        byId('online-count').textContent = String(members.size);
-        if (!members.size) { const empty = document.createElement('p'); empty.textContent = 'No one else is online right now.'; holder.append(empty); return; }
-        [...members.entries()].sort((a, b) => (a[1].name || '').localeCompare(b[1].name || '')).forEach(([uuid, profile]) => {
-          const row = document.createElement('div'); row.className = 'kc-online-member';
-          const avatar = document.createElement('span'); avatar.className = 'kc-avatar';
+        const ownProfile = { name: currentName() || 'Choose a name', avatar: localChatAvatar, banner: localChatBanner, accountId, ...currentCosmetic() };
+        members.set(state.userId, { ...(members.get(state.userId) || {}), ...ownProfile });
+        cacheMember(state.userId, ownProfile);
+        const onlineHolder = byId('online-list');
+        const offlineHolder = byId('offline-list');
+        onlineHolder.replaceChildren();
+        offlineHolder.replaceChildren();
+        const online = [...members.entries()].sort((a, b) => (a[1].name || '').localeCompare(b[1].name || ''));
+        byId('online-count').textContent = String(online.length);
+        const renderMember = (holder, uuid, profile, isOnline) => {
+          const row = document.createElement('div'); row.className = 'kc-online-member' + (isOnline ? '' : ' offline');
+          const avatar = document.createElement('span'); avatar.className = 'kc-avatar' + (profile.cosmeticId ? ' has-chat-cosmetic' : '');
           const avatarUrl = safeChatImage(profile.avatar);
           if (avatarUrl) { const image = document.createElement('img'); image.src = avatarUrl; image.alt = ''; avatar.append(image); }
           else avatar.textContent = (profile.name || 'C').slice(0, 1).toUpperCase();
           const copy = document.createElement('div'); copy.className = 'kc-online-copy';
           const title = document.createElement('strong'); title.textContent = profile.name || (uuid === state.userId ? 'Choose a name' : 'Community member');
-          const status = document.createElement('small'); status.textContent = '● Online';
+          const identity = document.createElement('small'); identity.textContent = 'ID ' + (profile.accountId || profile.id || '—') + (isOnline ? ' · Online' : ' · Offline');
+          const cosmetic = document.createElement('small'); cosmetic.className = 'kc-member-cosmetic'; cosmetic.textContent = profile.cosmeticTitle ? '✦ ' + profile.cosmeticTitle : '';
           const banner = document.createElement('span'); banner.className = 'kc-online-banner';
           const bannerUrl = safeChatImage(profile.banner);
           banner.hidden = !bannerUrl;
           if (bannerUrl) banner.style.backgroundImage = `url("${bannerUrl}")`;
-          copy.append(title, status, banner); row.append(avatar, copy); holder.append(row);
-        });
+          copy.append(title, identity);
+          if (cosmetic.textContent) copy.append(cosmetic);
+          copy.append(banner); row.append(avatar, copy); holder.append(row);
+        };
+        online.forEach(([uuid, profile]) => { cacheMember(uuid, profile); renderMember(onlineHolder, uuid, profile, true); });
+        const offline = [...knownMembers.entries()].filter(([uuid]) => !members.has(uuid) && uuid !== state.userId).sort((a, b) => (a[1].name || '').localeCompare(b[1].name || ''));
+        byId('offline-count').textContent = String(offline.length);
+        offline.slice(0, 100).forEach(([uuid, profile]) => renderMember(offlineHolder, uuid, profile, false));
+        if (!offline.length) { const empty = document.createElement('p'); empty.className = 'kc-offline-empty'; empty.textContent = 'People you meet here will appear when offline.'; offlineHolder.append(empty); }
       }
       function setChatConnectionState(message, stateName = 'pending') {
         const status = byId('connection-state');
@@ -5837,10 +5912,9 @@ ducky-clicker\tI_am_me\t609450`;
               if (event.action === 'leave' || event.action === 'timeout') members.delete(event.uuid);
               else if (event.uuid) {
                 const profile = event.state || {};
-                members.set(event.uuid, {
-                  ...profile,
-                  name: profile.name || (event.uuid === state.userId ? currentName() : 'Community member')
-                });
+                                  const member = { ...profile, accountId: String(profile.accountId || ''), name: profile.name || (event.uuid === state.userId ? currentName() : 'Community member') };
+                  members.set(event.uuid, member);
+                  cacheMember(event.uuid, member);
               }
               renderOnline();
             },
@@ -5856,10 +5930,9 @@ ducky-clicker\tI_am_me\t609450`;
                 pubnub.hereNow({ channels, includeUUIDs: true, includeState: true }).then(result => {
                   Object.values(result.channels || {}).forEach(detail => (detail.occupants || []).forEach(person => {
                     const profile = person.state || {};
-                    members.set(person.uuid, {
-                      ...profile,
-                      name: profile.name || (person.uuid === state.userId ? currentName() : 'Community member')
-                    });
+                    const member = { ...profile, accountId: String(profile.accountId || ''), name: profile.name || (person.uuid === state.userId ? currentName() : 'Community member') };
+                    members.set(person.uuid, member);
+                    cacheMember(person.uuid, member);
                   }));
                   renderOnline();
                 }).catch(() => {});
@@ -5938,7 +6011,7 @@ ducky-clicker\tI_am_me\t609450`;
         catch (error) { imageData = ''; byId('image-name').textContent = ''; toast(error.message); }
       });
       function postChatMessage(text, game = null) {
-        const message = { id: state.userId + '-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), channel: active, text: text.slice(0, 1500), name: currentName(), avatar: localChatAvatar, userId: state.userId, timestamp: Date.now(), ...(game ? { game } : {}) };
+        const message = { id: state.userId + '-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), channel: active, text: text.slice(0, 1500), name: currentName(), avatar: localChatAvatar, userId: state.userId, accountId, ...currentCosmetic(), timestamp: Date.now(), ...(game ? { game } : {}) };
         receive(message);
         if (pubnub) pubnub.publish({ channel: key(active), message }).catch(reportPublishFailure);
       }
@@ -6029,7 +6102,7 @@ ducky-clicker\tI_am_me\t609450`;
           byId('input').value = '';
           return;
         }
-        const message = { id: state.userId + '-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), channel: active, text: text.slice(0, 1500), image: imageData, name, avatar: localChatAvatar, userId: state.userId, timestamp: Date.now() };
+        const message = { id: state.userId + '-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7), channel: active, text: text.slice(0, 1500), image: imageData, name, avatar: localChatAvatar, userId: state.userId, accountId, ...currentCosmetic(), timestamp: Date.now() };
         receive(message);
         if (pubnub) pubnub.publish({ channel: key(active), message }).catch(reportPublishFailure);
         byId('input').value = ''; imageData = ''; byId('image-name').textContent = '';
@@ -6160,6 +6233,7 @@ ducky-clicker\tI_am_me\t609450`;
         document.querySelector('#profile-shop-coins').textContent = coins;
         decorateAvatars();
         refreshPreview(preview);
+        window.dispatchEvent(new Event('kitsune-cosmetic-updated'));
       }
       let activeShopType = 'Decorations';
       let activeShopCategory = 'All';
@@ -6242,8 +6316,37 @@ ducky-clicker\tI_am_me\t609450`;
       document.querySelector('#profile-avatar-file')?.addEventListener('change', () => setTimeout(() => refreshPreview(preview), 300));
       decorateAvatars();
       renderShop();
+      document.querySelector('#kc-shop-open')?.addEventListener('click', () => {
+        document.querySelector('#open-profile')?.click();
+        if (document.querySelector('#profile-shop')?.hidden) document.querySelector('#profile-shop-toggle')?.click();
+      });
     })();
   </script>
+  <style>
+    /* Roomier Discord-inspired community chat, member roster, and visible shared cosmetics. */
+    .kc-app{grid-template-columns:minmax(220px,250px) minmax(0,1fr) minmax(210px,250px);font-size:14px;background:#313338;color:#f2f3f5}
+    .kc-sidebar{padding:18px 12px 14px;background:#2b2d31;border-right:1px solid #202127}
+    .kc-sidebar-head{min-height:54px;margin-bottom:8px;padding:4px 7px 15px}.kc-sidebar-head strong{font-size:15px}.kc-sidebar-head small{font-size:11px}
+    .kc-mark{width:40px;height:40px;border-radius:14px;background:#5865f2;color:white}
+    .kc-section-title{padding:18px 9px 9px;color:#b5bac1;font-size:11px}.kc-channel{min-height:42px;padding-inline:13px;font-size:13px}
+    .kc-profile-button{margin-top:auto;padding:11px;border-radius:12px;background:#232428}
+    .kc-shop-open{width:100%;margin-top:8px;padding:10px 9px;border:1px solid #5865f266;border-radius:10px;color:#e4e7ff;background:#5865f21b;text-align:left;font:inherit;font-size:12px;font-weight:700;cursor:pointer}.kc-shop-open:hover{background:#5865f233}
+    .kc-main{background:#313338}.kc-toolbar{min-height:72px;padding:12px 20px;background:#313338;border-bottom:1px solid #26272c}.kc-channel-heading{flex:1 1 auto}.kc-channel-heading strong{font-size:16px}.kc-channel-heading small{font-size:11px}
+    .kc-actions{flex:1 1 100%;gap:8px;padding:8px 0 2px}.kc-actions input{height:39px;border-color:#202127;border-radius:8px;background:#1e1f22;font-size:13px}
+    .kc-actions button{min-height:37px!important;border:0!important;border-radius:8px!important;color:#f2f3f5!important;background:#4e5058!important;font-size:12px!important}.kc-actions .kc-voice-button.joined{background:#3ba55d!important}.kc-actions #kc-clear{background:#b8404a!important}.kc-connection-state{padding:3px 19px;font-size:11px}
+    .kc-topic{margin:12px 20px 0;padding:11px 14px;background:#2b2d31;font-size:12px}.kc-feed{padding:18px 20px 14px}
+    .kc-message{gap:13px;margin-bottom:12px;padding:11px 14px;border-radius:10px;background:#2b2d31}.kc-message-avatar{width:42px;height:42px;flex-basis:42px}.kc-message-head{flex-wrap:wrap;gap:7px;margin:2px 0 5px}.kc-message-head strong{font-size:13px}.kc-message-text{font-size:14px;line-height:1.65}
+    .kc-message-id{color:#8e9299;font-size:10px}.kc-message-cosmetic{padding:2px 7px;border:1px solid #c5a5ff45;border-radius:999px;color:#dfd0ff;background:#a879f812;font-size:10px}
+    .kc-compose{margin:8px 20px 0;padding:9px 10px 9px 13px;border:0;border-radius:11px;background:#383a40;box-shadow:none}.kc-compose input[type=text]{font-size:14px}.kc-attach{width:36px;height:36px;font-size:22px}.kc-send{width:40px;height:38px;background:#5865f2;color:#fff}.kc-footnote{padding:10px 18px 13px;color:#949ba4;font-size:10px}
+    .kc-online{padding:20px 13px;background:#2b2d31;border-left:1px solid #202127}.kc-member-section+.kc-member-section{margin-top:22px;padding-top:18px;border-top:1px solid #ffffff12}.kc-online-title{justify-content:flex-start;gap:7px;padding:2px 5px 13px;color:#b5bac1;font-size:11px}.kc-online-title span:last-child{margin-left:auto}
+    .kc-member-dot{width:8px;height:8px;border-radius:50%;background:#3ba55d;box-shadow:0 0 7px #3ba55d66}.kc-member-dot.offline-dot{background:#777b84;box-shadow:none}
+    .kc-online-member{gap:9px;margin-bottom:5px;padding:8px 6px}.kc-online-member .kc-avatar{width:34px;height:34px;flex-basis:34px}.kc-online-member strong{max-width:100%;font-size:12px}.kc-online-member small{font-size:10px}.kc-online-member.offline{opacity:.65}.kc-online-member.offline .kc-avatar img{filter:grayscale(.65)}
+    .kc-online-member.offline .kc-avatar::after{position:absolute;right:-1px;bottom:-1px;width:10px;height:10px;border:2px solid #2b2d31;border-radius:50%;background:#777b84;content:""}.kc-online-member .kc-avatar.has-chat-cosmetic{outline:2px solid #c5a5ff;outline-offset:2px}.kc-member-cosmetic{color:#d6c5ff!important}.kc-offline-empty{padding:4px 6px;color:#92969e;font-size:11px;line-height:1.5}.kc-avatar{position:relative}
+    .profile-panel .profile-shop-button{display:inline-block!important}.profile-panel .profile-shop:not([hidden]){display:block!important}.profile-panel .profile-shop[hidden]{display:none!important}
+    @media(max-width:850px){.kc-app{grid-template-columns:190px minmax(0,1fr)}.kc-online{display:block;grid-column:1/-1;max-height:210px;overflow:auto;border-top:1px solid #202127;border-left:0}.kc-online-list{display:flex;flex-wrap:wrap;gap:4px}.kc-online-member{width:min(210px,48%)}.kc-main{grid-column:2;grid-row:1}.kc-sidebar{grid-column:1;grid-row:1}.kc-offline-section{margin-top:10px!important;padding-top:10px!important}}
+    @media(max-width:600px){.kc-app{grid-template-columns:58px minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.kc-sidebar{grid-column:1;grid-row:1;min-height:0}.kc-main{grid-column:2;grid-row:1;min-height:0}.kc-online{grid-column:1/-1;grid-row:2;max-height:150px;padding:9px 12px}.kc-member-section{min-width:0}.kc-online-title{padding-bottom:7px}.kc-online-member{width:calc(50% - 5px);padding:5px}.kc-online-member .kc-avatar{width:29px;height:29px;flex-basis:29px}.kc-message{padding:9px 7px}.kc-feed{padding:10px 8px}.kc-topic{margin:8px}.kc-compose{margin:6px 8px 0}.kc-toolbar{padding:8px}.kc-connection-state{padding:0 8px}.kc-actions{flex-wrap:wrap!important}.kc-actions input{flex:1 1 100%}.kc-shop-open{padding:8px 3px;font-size:9px;text-align:center}}
+    @media(prefers-reduced-motion:reduce){.kc-shop-open{transition:none}}
+  </style>
   <script>
     (() => {
       const q = selector => document.querySelector(selector);
@@ -7445,7 +7548,7 @@ ducky-clicker\tI_am_me\t609450`;
       for (let i = 0; i < 38; i += 1) {
         const flake = document.createElement('span');
         flake.className = 'stark-snowflake';
-        flake.textContent = i % 3 === 0 ? '❄' : '✦';
+        flake.textContent = i % 3 === 0 ? '❄' : '😭';
         flake.style.setProperty('--snow-x', (Math.random() * 100).toFixed(2) + '%');
         flake.style.setProperty('--snow-size', (8 + Math.random() * 12).toFixed(1) + 'px');
         flake.style.setProperty('--snow-time', (12 + Math.random() * 15).toFixed(1) + 's');
