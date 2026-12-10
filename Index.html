@@ -1683,6 +1683,20 @@
     @media(max-width:760px){.music-panel{grid-template-columns:180px minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) 64px!important;gap:6px!important}.music-main{padding:13px!important}.music-playerbar{grid-template-columns:minmax(0,1fr) minmax(180px,360px) minmax(0,1fr)!important;padding-inline:8px!important}.music-ui-volume{width:42px!important}}
     @media(max-width:560px){.music-panel{inset:5px!important;grid-template-columns:140px minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) 66px!important;gap:5px!important}.music-sidebar{grid-template-columns:1fr!important;grid-template-rows:96px minmax(0,1fr)!important}.music-top-panel{grid-template-columns:23px minmax(0,1fr)!important;grid-template-rows:31px 31px!important;padding:5px!important}.music-sidebar-collapse{position:static!important;grid-column:1!important;grid-row:1/span 2!important;width:22px!important;height:22px!important}.music-top-panel .music-nav{grid-column:2!important;height:31px!important;min-height:31px!important;gap:5px!important;padding-inline:5px!important;font-size:10px!important}.music-library-panel{padding:8px 6px!important}.music-library-filters{gap:3px!important}.music-library-filters .music-nav{padding:4px 6px!important;font-size:9px!important}.music-main{padding:10px!important}.music-playerbar{grid-template-columns:minmax(0,1fr) minmax(145px,1fr) minmax(0,1fr)!important;gap:3px!important;padding:3px 5px!important}.music-ui-extra{gap:1px!important}.music-ui-volume{width:32px!important}.music-ui-extra button{width:18px!important}.music-panel.sidebar-collapsed{grid-template-columns:48px minmax(0,1fr)!important}}
          @media(max-width:380px){.music-panel{grid-template-columns:126px minmax(0,1fr)!important}.music-library-filters .music-nav{font-size:8px!important}.music-ui-extra button[aria-label="Lyrics"]{display:none!important}.music-ui-volume{width:25px!important}}
+     .tag.tg-starlight{color:#fff;border-color:#e5e7eb;background:linear-gradient(110deg,#27233a,#7561a8,#27233a);background-size:220% 100%;animation:gflow 4s linear infinite}
+     .tag.tg-wildfire{color:#ffe2c1;border-color:#fb923c;background:linear-gradient(100deg,#431407,#ea580c,#7c2d12);background-size:250% 100%;animation:gflow 3.5s linear infinite}
+     .tag.tg-mint{color:#d1fae5;border-color:#34d399;background:linear-gradient(110deg,#064e3b,#10b981,#064e3b);background-size:250% 100%;animation:gflow 4s linear infinite}
+     .tag.tg-rose{color:#ffe4e6;border-color:#fb7185;background:linear-gradient(110deg,#4c0519,#e11d48,#4c0519);background-size:250% 100%;animation:gflow 3.8s linear infinite}
+     .tag.tg-glitch{color:#e0f2fe;border-color:#67e8f9;background:linear-gradient(90deg,#082f49,#86198f,#082f49);background-size:250% 100%;animation:gflow 2.8s linear infinite}
+     .tag.tg-aurora{color:#dcfce7;border-color:#86efac;background:linear-gradient(100deg,#064e3b,#6d28d9,#059669);background-size:250% 100%;animation:gflow 4.5s linear infinite}
+     .kc-message.bb-cloud{background:linear-gradient(120deg,#20232b,#34313f,#191a20)}
+     .kc-message.bb-lavender{background:linear-gradient(120deg,#21182e,#4c3670,#21182e);background-size:220% 100%;animation:gflow 8s linear infinite}
+     .kc-message.bb-ocean{background:linear-gradient(120deg,#082f49,#164e63,#111827);background-size:250% 100%;animation:gflow 7s linear infinite}
+     .kc-message.bb-ember{background:linear-gradient(120deg,#431407,#9a3412,#1c1917);background-size:250% 100%;animation:gflow 6s linear infinite}
+     .kc-message.bb-glitch::before{background:linear-gradient(90deg,transparent 0 48%,#22d3ee20 49% 51%,transparent 52%),linear-gradient(0deg,transparent 0 48%,#e879f920 49% 51%,transparent 52%);background-size:18px 18px}
+     .kc-message.bb-sakura::before{background:radial-gradient(circle,#f9a8d455 0 2px,transparent 3px) 0 0/27px 25px,radial-gradient(circle,#fff1 0 1px,transparent 2px) 12px 10px/36px 33px}
+     .kc-message.bb-aurora{background:linear-gradient(120deg,#052e2b,#164e63,#312e81,#052e2b);background-size:300% 100%;animation:gflow 8s linear infinite}
+     @media(prefers-reduced-motion:reduce){.tag.tg-starlight,.tag.tg-wildfire,.tag.tg-mint,.tag.tg-rose,.tag.tg-glitch,.tag.tg-aurora,.kc-message.bb-lavender,.kc-message.bb-ocean,.kc-message.bb-ember,.kc-message.bb-aurora{animation:none!important}}
      .music-home-tracks{display:grid;gap:4px;width:min(560px,100%);margin-top:15px}
      .music-home-track{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;min-height:48px;padding:7px 11px;border:1px solid transparent;border-radius:9px;color:#ededf0;background:transparent;text-align:left;cursor:pointer}
      .music-home-track:hover,.music-home-track.active{border-color:#ffffff12;background:#ffffff0b}
@@ -1890,12 +1904,35 @@
     .kc-sidebar,.kc-online{background:#0a0a0c}
     .kc-toolbar{padding:12px 16px;background:#111113}
     .kc-topic{border-radius:10px;background:#18181b}
-    .kc-message{border-color:#ffffff0b;background:#141416}
-    .kc-message:hover{border-color:#ffffff20;background:#19191c}
-    .kc-compose{border-radius:12px;background:#171719}
-    .kc-send{border-radius:9px;background:#e6e6e9}
-    @media(prefers-reduced-motion:reduce){.kc-message{transition:none}}
-  </style>
+          .kc-message{border-color:#ffffff0b;background:#141416}
+      .kc-message:hover{border-color:#ffffff20;background:#19191c}
+      .kc-compose{border-radius:12px;background:#171719}
+      .kc-send{border-radius:9px;background:#e6e6e9}
+      .shop-art-label{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px}
+      .profile-shop-title.tag{display:inline-block;width:max-content;max-width:100%;padding:4px 9px;border:1px solid currentColor;border-radius:999px;font-size:11px;line-height:1.2}
+      .profile-shop-title.bbp{display:block;width:max-content;max-width:100%;padding:7px 10px;border:1px solid #ffffff25;border-radius:10px;color:#fff;font-size:11px}
+      .profile-shop-title.fx-sakura,.profile-shop-title.fx-toxicglow,.profile-shop-title.fx-cyanpulse,.profile-shop-title.fx-molten,.profile-shop-title.fx-holo,.profile-shop-title.fx-blaugrana,.profile-shop-title.fx-borealis,.profile-shop-title.fx-quantum{font-weight:800}
+      .pack-ring{position:relative;outline:2px solid var(--pack-ring-color,#fff);outline-offset:2px;animation:pack-ring-pulse 2s ease-in-out infinite}
+      .ring-neonpink{--pack-ring-color:#f472b6}.ring-ember,.ring-lava{--pack-ring-color:#f97316}.ring-tidal,.ring-ocean{--pack-ring-color:#22d3ee}.ring-stormcell{--pack-ring-color:#93c5fd}.ring-rosegold{--pack-ring-color:#fda4af}.ring-blaugrana{--pack-ring-color:#a50044}.ring-quantum,.ring-grape,.ring-void{--pack-ring-color:#a855f7}.ring-emerald,.ring-mint,.ring-aurora,.ring-trueowner{--pack-ring-color:#34d399}.ring-slate{--pack-ring-color:#cbd5e1}.ring-sand,.ring-solar,.ring-goat,.ring-divine{--pack-ring-color:#fde68a}.ring-coral{--pack-ring-color:#fb7185}.ring-sunset{--pack-ring-color:#ec4899}.ring-frost{--pack-ring-color:#7dd3fc}.ring-galaxy{--pack-ring-color:#7c3aed}.ring-prism{--pack-ring-color:#fff}
+      @keyframes pack-ring-pulse{50%{box-shadow:0 0 15px 3px var(--pack-ring-color,#fff)}}
+      @keyframes gp{50%{box-shadow:0 0 17px 5px var(--g,#fff)}}
+      @keyframes bp{50%{box-shadow:0 0 15px 4px var(--g,#be185d)}}
+      @keyframes gflow{to{background-position:150% 0}}
+      @keyframes hue{to{filter:hue-rotate(360deg)}}
+      @keyframes zap{0%,100%{opacity:1}6%{opacity:.35}9%{opacity:1}52%{opacity:1}55%{opacity:.5}58%{opacity:1}}
+      @keyframes bgs{to{background-position:36px 0}}
+      @keyframes bsh{0%,55%{left:-60%}100%{left:140%}}
+      @keyframes bbMove{from{background-position:0 0,0 0}to{background-position:40px 0,0 0}}
+      @keyframes bbTw{0%,100%{opacity:.35}50%{opacity:1}}
+      @keyframes bbSheen{from{background-position:160% 0}to{background-position:-70% 0}}
+      .tag{position:relative;overflow:hidden;padding:3px 8px;border:1px solid #ffffff35;border-radius:999px;color:#fff;background:#17131f;font:800 10px/1.25 ui-sans-serif,system-ui,sans-serif;white-space:nowrap;text-shadow:0 1px 4px #0008}
+      .tag.tg-cozy{background:#1c1109;color:#fdba74;border-color:#7c2d12;text-shadow:0 0 6px #fb923c88}.tag.tg-glacier{background:linear-gradient(90deg,#0c4a6e,#38bdf8,#e0f2fe,#38bdf8,#0c4a6e);background-size:300% 100%;color:#082f49;border-color:#bae6fd;animation:gflow 4s linear infinite}.tag.tg-synth{background:linear-gradient(90deg,#be185d,#f472b6,#22d3ee,#f472b6,#be185d);background-size:300% 100%;border-color:#f0abfc;animation:gflow 3s linear infinite}.tag.tg-pixel{background:#0b1b0b;color:#86efac;border:2px solid #22c55e;border-radius:3px;font-family:ui-monospace,monospace;letter-spacing:1px;animation:zap 1.8s steps(2) infinite}.tag.tg-voltage{--g:#60a5fa;background:#050b1f;color:#bfdbfe;border-color:#3b82f6;text-shadow:0 0 8px #60a5fa;animation:zap 2.2s steps(1) infinite,gp 1.2s ease-in-out infinite}.tag.tg-magma{background:linear-gradient(90deg,#450a0a,#dc2626,#f97316,#fde047,#f97316,#dc2626,#450a0a);background-size:300% 100%;border-color:#fb923c;animation:gflow 3.2s linear infinite}.tag.tg-sakura{background:linear-gradient(90deg,#831843,#f472b6,#fbcfe8,#f472b6,#831843);background-size:300% 100%;border-color:#fbcfe8;animation:gflow 4s linear infinite}.tag.tg-hologram{background:linear-gradient(110deg,#a5f3fc,#c4b5fd,#fbcfe8,#fde68a,#86efac,#a5f3fc);background-size:300% 100%;color:#0f172a;border-color:#fff;animation:gflow 2.6s linear infinite,gp 2s ease-in-out infinite}.tag.tg-blackhole{--g:#8b5cf6;background:radial-gradient(circle,#000 35%,#2e1065 70%,#6d28d9);color:#ddd6fe;border-color:#7c3aed;text-shadow:0 0 8px #8b5cf6;animation:gp 1.6s ease-in-out infinite}.tag.tg-blaugrana{color:#fff;border-color:#edbb00;background:repeating-linear-gradient(90deg,#004d98 0 9px,#a50044 9px 18px);background-size:36px 100%;animation:bgs 1.4s linear infinite,bp 3s ease-in-out infinite}.tag.tg-borealis{--g:#34d399;background:linear-gradient(100deg,#022c22,#059669,#2dd4bf,#a78bfa,#34d399,#022c22);background-size:300% 100%;color:#ecfdf5;border-color:#6ee7b7;animation:gflow 4s linear infinite,gp 2.4s ease-in-out infinite}.tag.tg-quantum{--g:#d946ef;background:#0a0014;border-color:#a855f7;text-shadow:0 0 6px #d946ef,1px 0 #22d3ee,-1px 0 #ec4899;animation:hue 3s linear infinite,gp 1.5s ease-in-out infinite}.tag.tg-moonlight{color:#fff;border:1px solid #fff;background:linear-gradient(120deg,#121e3d,#fff,#121e3d);background-size:300% 300%;animation:gflow 2.5s linear infinite}.tag.tg-codev{color:#4ade80;border-color:#16a34a;background:#04100a;font-family:ui-monospace,monospace;text-shadow:0 0 6px #22c55e;animation:gp 2.2s ease-in-out infinite}.tag.tg-bugfinder{color:#fbbf24;border-color:#fbbf24;background:repeating-linear-gradient(135deg,#130a02 0 6px,#3b2607 6px 12px);animation:zap 2.2s steps(1) infinite}
+      .fx-sakura{color:#f9a8d4;text-shadow:0 0 8px #ec489966}.fx-toxicglow{--g:#84cc16;color:#bef264;animation:gp 1.6s ease-in-out infinite}.fx-cyanpulse{--g:#22d3ee;color:#67e8f9;animation:gp 1.2s ease-in-out infinite}.fx-molten{font-weight:800;background:linear-gradient(90deg,#fde047,#f97316,#ef4444,#f97316,#fde047);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gflow 2s linear infinite}.fx-holo{font-weight:800;background:linear-gradient(90deg,#a5f3fc,#c4b5fd,#fbcfe8,#fde68a,#86efac,#a5f3fc);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gflow 2.4s linear infinite}.fx-blaugrana{font-weight:800;background:linear-gradient(90deg,#3b82f6,#60a5fa,#e11d6a,#f472b6,#edbb00,#3b82f6);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gflow 2.2s linear infinite}.fx-borealis{font-weight:800;background:linear-gradient(90deg,#34d399,#2dd4bf,#a78bfa,#6ee7b7,#34d399);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gflow 3s linear infinite}.fx-quantum{color:#e879f9;animation:hue 3s linear infinite,gp 1.5s ease-in-out infinite}
+      :is(.kc-message,.bbp)[class*="bb-"]{position:relative;isolation:isolate;overflow:hidden}.kc-message[class*="bb-"]::before,.kc-message[class*="bb-"]::after{position:absolute;inset:0;border-radius:inherit;content:"";pointer-events:none}.kc-message[class*="bb-"]::before{z-index:-1}.kc-message[class*="bb-"]::after{z-index:0;background:linear-gradient(105deg,transparent 38%,#ffffff25 50%,transparent 62%) 0 0/260% 100%;animation:bbSheen 6s linear infinite}.kc-message[class*="bb-"]>.kc-message-avatar,.kc-message[class*="bb-"]>.kc-message-body{position:relative;z-index:1}
+      .kc-message.bb-ash::before{background:radial-gradient(circle,#ffffff66 0 1px,transparent 1.7px) 0 0/22px 22px,radial-gradient(circle,#ffffff3a 0 1px,transparent 1.6px) 9px 7px/30px 30px;animation:bbMove 7s linear infinite}.kc-message.bb-midnight::before,.kc-message.bb-nebula::before{background:radial-gradient(circle,#fff 0 .8px,transparent 1.3px) 0 0/37px 29px,radial-gradient(circle,#93c5fd 0 .7px,transparent 1.2px) 14px 11px/43px 31px;animation:bbTw 3.2s ease-in-out infinite}.kc-message.bb-forest::before,.kc-message.bb-goldleaf::before,.kc-message.bb-goat::before{background:radial-gradient(circle,#fde047 0 1.3px,transparent 5px) 0 0/46px 40px,radial-gradient(circle,#bef264 0 1px,transparent 4.5px) 20px 14px/61px 52px;animation:bbTw 3s ease-in-out infinite}.kc-message.bb-berry,.kc-message.bb-amber,.kc-message.bb-teal,.kc-message.bb-neonblue,.kc-message.bb-steel,.kc-message.bb-ghosty{background:linear-gradient(120deg,#24131f,#171719,#202028)}.kc-message.bb-amber{background:linear-gradient(120deg,#1a1305,#3d2807,#1a1305);background-size:300% 100%;animation:gflow 7s linear infinite}.kc-message.bb-teal::before{background:linear-gradient(135deg,#0d948844 25%,transparent 25% 50%,#0d948844 50% 75%,transparent 75%) 0 0/24px 24px;animation:bbMove 3s linear infinite}.kc-message.bb-neonblue{box-shadow:0 0 14px #3b82f655}.kc-message.bb-bubblegum::before{background:radial-gradient(circle,transparent 0 3px,#f9a8d477 3.5px 4.6px,transparent 5px) 0 0/34px 34px}.kc-message.bb-matrix::before{background:linear-gradient(180deg,transparent,#22c55e77 70%,transparent) 0 0/7px 54px,linear-gradient(180deg,transparent,#4ade8055 70%,transparent) 3px 20px/11px 86px;animation:bbMove 2.4s linear infinite}.kc-message.bb-retro{background:repeating-linear-gradient(0deg,#17131f 0 2px,#ff2bd614 2px 4px)}.kc-message.bb-storm::before{background:linear-gradient(100deg,transparent 44%,#93c5fd55 50%,transparent 56%) 0 0/14px 26px;animation:bbMove .8s linear infinite}.kc-message.bb-sunset,.kc-message.bb-synthwave,.kc-message.bb-borealis{background:linear-gradient(120deg,#1e1b4b,#86198f,#0e7490,#86198f,#1e1b4b);background-size:300% 100%;animation:gflow 8s linear infinite}.kc-message.bb-emeraldgrid::before{background:linear-gradient(#0000 9px,#16a34a44 10px),linear-gradient(90deg,#0000 9px,#16a34a44 10px);background-size:10px 10px;animation:bbMove 2s linear infinite}.kc-message.bb-inferno{background:linear-gradient(0deg,#450a0a,#b91c1c 50%,#7c2d12);background-size:100% 300%;animation:gflow 2.2s ease-in-out infinite alternate}.kc-message.bb-divine::before,.kc-message.bb-trueowner::before{background:radial-gradient(ellipse at 50% 50%,#fff3,#fde68a22 45%,transparent 75%);animation:bbTw 2.4s ease-in-out infinite}
+      @media(prefers-reduced-motion:reduce){.pack-ring,.tag,.fx-molten,.fx-holo,.fx-blaugrana,.fx-borealis,.fx-quantum,.kc-message[class*="bb-"]::before,.kc-message[class*="bb-"]::after{animation:none!important}}
+      @media(max-width:390px){.profile-shop-grid{grid-template-columns:1fr}}
+    </style>
 </head>
 <body>
   <section id="academy-intro" aria-label="Stark sign in" aria-live="polite">
@@ -2069,17 +2106,17 @@
         <h2 id="profile-heading">Your Profile</h2>
         <p id="profile-description">Choose a display name for this browser.</p>
         <p class="profile-account-meta" id="profile-account-meta">Local profile · saved only in this browser</p>
-        <section class="profile-stats" aria-label="Your game progress"><div class="profile-stat"><strong id="profile-rank">Rookie</strong><small>Rank</small></div><div class="profile-stat"><strong id="profile-total-playtime">0 min</strong><small>Total playtime</small></div><div class="profile-stat"><strong id="profile-progress-coins">500</strong><small>Demo coins</small></div><div class="profile-stat"><strong id="profile-games-played">0</strong><small>Games played</small></div><div class="profile-stat"><strong id="profile-most-played">—</strong><small>Most played</small></div><div class="profile-stat"><strong id="profile-progress-level">Level 1</strong><small>Progress</small></div></section>
+        <section class="profile-stats" aria-label="Your game progress"><div class="profile-stat"><strong id="profile-rank">Rookie</strong><small>Rank</small></div><div class="profile-stat"><strong id="profile-total-playtime">0 min</strong><small>Total playtime</small></div><div class="profile-stat"><strong id="profile-progress-coins">100000</strong><small>Stars</small></div><div class="profile-stat"><strong id="profile-games-played">0</strong><small>Games played</small></div><div class="profile-stat"><strong id="profile-most-played">—</strong><small>Most played</small></div><div class="profile-stat"><strong id="profile-progress-level">Level 1</strong><small>Progress</small></div></section>
         <p class="equipped-profile-phrase" id="equipped-profile-phrase" hidden></p>
         <label class="settings-label" id="profile-name-wrap">Display name<input id="profile-name" type="text" maxlength="24" autocomplete="nickname" placeholder="Your name"></label>
         <label class="settings-label profile-avatar-field">Profile picture<input id="profile-avatar-file" type="file" accept="image/*"><p class="profile-avatar-note">Choose an image up to 1 MB. It stays in this browser.</p></label>
-        <label class="settings-label profile-avatar-field">Profile banner<input id="profile-banner-file" type="file" accept="image/*"><p class="profile-avatar-note">Choose an image up to 2 MB. It stays in this browser.</p></label><label class="settings-label profile-status-field">Profile status<input id="profile-status-input" type="text" maxlength="60" placeholder="What are you up to?"></label>
+        <label class="settings-label profile-avatar-field">Profile banner<input id="profile-banner-file" type="file" accept="image/*"><p class="profile-avatar-note">Choose an image up to 2 MB. It stays in this browser.</p></label><label class="settings-label profile-status-field">Profile status<input id="profile-status-input" type="text" maxlength="60" placeholder="What are you up to?"></label><label class="settings-label profile-bio-field">Chat bio<textarea id="profile-bio-input" maxlength="240" placeholder="A little about you" rows="3"></textarea></label>
         <div class="profile-actions"><button class="profile-action primary" id="profile-sign-in" type="button">Sign In</button><button class="profile-action" id="profile-edit-name" type="button" hidden>Edit name</button><button class="profile-action" id="profile-sign-out" type="button" hidden>Sign Out</button><button class="profile-action" id="profile-home" type="button">Home</button></div>
         <button class="profile-shop-button" id="profile-shop-toggle" type="button" aria-expanded="false">✨ Open the Stark cosmetics shop</button>
         <section class="profile-shop" id="profile-shop" aria-label="Stark cosmetics shop" hidden>
-          <div class="profile-shop-head"><h3>✨ Stark Shop</h3><span class="profile-shop-balance"><span id="profile-shop-coins">500</span> demo coins</span></div>
-          <p class="profile-shop-note">Get 100 free demo coins each day you visit. Use them for cosmetics or chat games; no real-money purchases.</p>
-          <nav class="shop-type-tabs" id="shop-type-tabs" aria-label="Shop item type"><button class="active" type="button" data-shop-type="Decorations">Decorations</button><button type="button" data-shop-type="Effects">Effects</button><button type="button" data-shop-type="Nameplates">Nameplates</button><button type="button" data-shop-type="Tags">Tags</button></nav>
+          <div class="profile-shop-head"><h3>✨ Stark Shop</h3><span class="profile-shop-balance"><span id="profile-shop-coins">100000</span> ⭐ stars</span></div>
+          <p class="profile-shop-note">Start with 100,000 ⭐ stars. Earn more through play and spend them on cosmetics or chat games; stars are a local demo currency.</p>
+          <nav class="shop-type-tabs" id="shop-type-tabs" aria-label="Shop item type"><button class="active" type="button" data-shop-type="Decorations">Rings</button><button type="button" data-shop-type="Effects">Chat bubbles</button><button type="button" data-shop-type="Tags">Tags &amp; name styles</button></nav>
           <div class="shop-filter-row"><button class="active" id="shop-show-all" type="button">All</button><button id="shop-show-owned" type="button">Owned</button><input class="shop-search" id="shop-search" type="search" placeholder="Search the shop" aria-label="Search the shop"></div>
           <div class="shop-categories" id="shop-categories" aria-label="Shop categories"></div>
           <p class="profile-shop-limit" id="profile-shop-limit" role="status" aria-live="polite"></p>
@@ -2090,6 +2127,7 @@
       </div>
     </section>
     <section class="global-chat-panel" id="global-chat-panel" aria-label="Global chat" aria-hidden="true">
+      <a class="chat-panic-button" href="https://classroom.google.com/h/st" aria-label="Panic button — go to Google Classroom">Panic</a>
       <div class="global-chat-card global-chat-embed">
         <iframe class="chat-embed-frame" id="remote-chat-frame" title="Stark community chat" loading="lazy" sandbox="allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation" hidden></iframe>
         <header class="global-chat-head"><div><h2>Global Chat</h2><p>Community chat · profile, shop, and channels</p></div><button class="global-chat-close" id="global-chat-close" type="button">Close</button></header>
@@ -2097,8 +2135,8 @@
           <div class="kc-app">
             <aside class="kc-sidebar" aria-label="Chat channels">
               <div class="kc-sidebar-head"><span class="kc-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2h9A3.5 3.5 0 0 1 20 5.5v7a3.5 3.5 0 0 1-3.5 3.5H11l-5.5 4v-4.4A3.5 3.5 0 0 1 4 12.5z"/><path d="M8 9h.01M12 9h.01M16 9h.01"/></svg></span><div><strong>Community chat</strong><small>Stark</small></div><button id="kc-close" type="button" aria-label="Close chat">×</button></div>
-              <div class="kc-section-title">TEXT CHANNELS <button id="kc-add-channel" type="button" aria-label="Create channel">＋</button></div>
-              <nav id="kc-channels" class="kc-channels" aria-label="Text channels"></nav>
+              <div class="kc-section-title">CHATROOMS <button id="kc-add-channel" type="button" aria-label="Create channel">＋</button></div>
+              <nav id="kc-channels" class="kc-channels" aria-label="Chatrooms"></nav>
               <button class="kc-profile-button" id="kc-profile" type="button"><span class="kc-avatar" id="kc-avatar">狐</span><span><strong id="kc-profile-name">Guest</strong><small>Online · profile</small></span><span class="kc-profile-edit" aria-hidden="true">⚙</span></button>
               <button class="kc-shop-open" id="kc-shop-open" type="button">✦ Open the community cosmetics shop</button>
             </aside>
@@ -2107,11 +2145,11 @@
               <div class="kc-call-stage" id="kc-call-stage" hidden aria-label="Video call participants"><div class="kc-call-local"><video id="kc-local-video" autoplay playsinline muted></video><span>You</span></div><div class="kc-call-remote" id="kc-call-remote"></div></div>
               <div class="kc-topic" id="kc-topic"><span class="kc-topic-dot"></span><span>Welcome! Be kind, keep it friendly, and enjoy your time here.</span></div>
               <div class="kc-feed" id="kc-feed" aria-live="polite"><div id="kc-message-list"></div></div>
-              <form class="kc-compose" id="kc-form"><button class="kc-attach" id="kc-attach" type="button" aria-label="Attach image" title="Attach image">＋</button><input id="kc-image" type="file" accept="image/*" hidden><span id="kc-image-name" class="kc-image-name"></span><input id="kc-input" type="text" maxlength="1500" autocomplete="off" placeholder="Message #global-chat" aria-label="Write a message"><button class="kc-send" type="submit" aria-label="Send message">↑</button></form>
+              <form class="kc-compose" id="kc-form"><button class="kc-compose-tool" id="kc-emoji" type="button" aria-label="Add an emoji" title="Add an emoji">😊</button><button class="kc-compose-tool" id="kc-star" type="button" aria-label="Add a star" title="Add a star">🌟</button><button class="kc-attach" id="kc-attach" type="button" aria-label="Attach image" title="Attach image">🖼</button><input id="kc-image" type="file" accept="image/*" hidden><span id="kc-image-name" class="kc-image-name"></span><input id="kc-input" type="text" maxlength="1500" autocomplete="off" placeholder="Message… type @ to ping" aria-label="Write a message"><button class="kc-send" type="submit" aria-label="Send message">Send</button></form>
               <div class="kc-footnote">Messages are shared live when connected. #rules is read-only. Try /games for coin games.</div>
               <div id="kc-voice-audio" hidden></div>
             </section>
-            <aside class="kc-online" aria-label="Community members"><section class="kc-member-section"><div class="kc-online-title"><span class="kc-member-dot"></span> ONLINE <span id="kc-online-count">0</span></div><div id="kc-online-list" class="kc-online-list"><p>Connecting to chat…</p></div></section><section class="kc-member-section kc-offline-section"><div class="kc-online-title"><span class="kc-member-dot offline-dot"></span> OFFLINE <span id="kc-offline-count">0</span></div><div id="kc-offline-list" class="kc-online-list"></div></section></aside>
+                         <aside class="kc-online" aria-label="Community members"><section class="kc-member-section kc-staff-section"><div class="kc-online-title">🛡️ COMMUNITY TEAM</div><div class="kc-role-group"><strong>Owners <span>2</span></strong><div class="kc-role-member"><i>Ｓ</i> Stark_1</div><div class="kc-role-member"><i>Ｖ</i> VUS</div></div><div class="kc-role-group"><strong>Co-Owners</strong><div class="kc-role-member"><i>Ｂ</i> Black man</div></div><div class="kc-role-group"><strong>Admins</strong><small class="kc-role-empty">No admins listed</small></div></section><section class="kc-member-section"><div class="kc-online-title"><span class="kc-member-dot"></span> ONLINE <span id="kc-online-count">0</span></div><div id="kc-online-list" class="kc-online-list"><p>Connecting to chat…</p></div></section><section class="kc-member-section kc-offline-section"><div class="kc-online-title"><span class="kc-member-dot offline-dot"></span> OFFLINE <span id="kc-offline-count">0</span></div><div id="kc-offline-list" class="kc-online-list"></div></section></aside>
           </div>
           <div id="kc-toast" class="kc-toast" role="status" aria-live="polite"></div>
         </div>
@@ -2228,8 +2266,8 @@
   </main>
   <aside class="visit-announcement" id="visit-announcement" aria-labelledby="visit-announcement-title" role="status" aria-live="polite" hidden>
     <button class="visit-announcement-close" id="visit-announcement-close" type="button" aria-label="Dismiss notification">×</button>
-    <h2 id="visit-announcement-title">chat update/h2>
-    <p>Bro.. why aint no one on chat like only poopypants is on gng pls and yea i fixed it.😭✌</p>
+    <h2 id="visit-announcement-title">Quick update</h2>
+    <p>Sorry 😭 I had to update the site, so most of your saved data may have been erased. I’m really sorry.</p>
   </aside>
   <script>
     const homeTagline = document.querySelector('#home-tagline');
@@ -4098,10 +4136,10 @@ ducky-clicker\tI_am_me\t609450`;
       const rank = level >= 20 ? 'Legend' : level >= 10 ? 'Champion' : level >= 5 ? 'Veteran' : level >= 2 ? 'Explorer' : 'Rookie';
       const mostPlayed = entries.sort((a, b) => (Number(b[1].seconds) || 0) - (Number(a[1].seconds) || 0))[0];
       const gameName = mostPlayed ? (games.find(game => game.file === mostPlayed[0])?.name || mostPlayed[1].name || 'Game') : '—';
-      const coins = Number(localStorage.getItem('kitsune-shop-coins') || 500);
+             const coins = Number(localStorage.getItem('kitsune-shop-coins') || 100000);
       const summary = {
         '#profile-rank': rank, '#profile-total-playtime': formatPlaytime(totalSeconds),
-        '#profile-progress-coins': String(coins), '#profile-games-played': String(entries.length),
+                 '#profile-progress-coins': String(coins), '#profile-games-played': String(entries.length),
         '#profile-most-played': gameName, '#profile-progress-level': 'Level ' + level,
         '#refract-playtime': totalMinutes + ' min played'
       };
@@ -5212,7 +5250,8 @@ ducky-clicker\tI_am_me\t609450`;
   <script>
     (() => {
       const storageKey = 'violet-community-v1';
-      const baseChannels = ['rules', 'announcements', 'updates', 'global-chat', 'economy', 'suggestions-and-bugs', 'links'];
+             const baseChannels = ['rules', 'announcements', 'updates', 'global-chat', 'economy', 'suggestions-and-bugs', 'links', 'vip', 'dms', '3458', 'cosmetics', 'pets', 'achievements', 'season-pass', 'quests', 'market', 'boards', 'polls', 'reports', 'clans', 'play'];
+       const channelLabels = { 'global-chat': '💎 Chatroom', vip: '💎 VIP', dms: '✉ DMs', '3458': '🍃 3458', cosmetics: '✨ Cosmetics', pets: '🐾 Pets', achievements: '🏅 Achievements', 'season-pass': '🎟️ Season Pass', quests: '🎯 Quests', market: '🛒 Market', boards: '🏆 Boards', polls: '📊 Polls', reports: '🚩 Reports', clans: '🛡️ Clans', play: '🎮 Play' };
       const visitorChannel = 'violet-site-visitors';
       function showVisitorCount(count) {
         const output = document.querySelector('#home-online-users');
@@ -5229,7 +5268,10 @@ ducky-clicker\tI_am_me\t609450`;
       };
       const readState = () => { try { return JSON.parse(localStorage.getItem(storageKey)) || {}; } catch { return {}; } };
       const state = Object.assign({ userId: 'kitsune-' + Math.random().toString(36).slice(2, 10), profile: {}, messages: {}, clearAt: {}, customChannels: [], chatDate: '' }, readState());
-      state.profile = Object.assign({ name: '', bio: '', music: '', avatar: '', banner: '' }, state.profile || {});
+             state.profile = Object.assign({ name: '', bio: '', music: '', avatar: '', banner: '', friendIds: [] }, state.profile || {});
+       try { state.profile.bio = localStorage.getItem('kitsune-chat-bio') || state.profile.bio || ''; } catch {}
+       state.profile.friendIds = Array.isArray(state.profile.friendIds) ? state.profile.friendIds.filter(id => typeof id === 'string') : [];
+       const GLOBAL_CHAT = 'global-chat';
       state.messages = state.messages || {};
       state.clearAt = Object.assign({}, state.clearAt || {});
       Object.keys(state.messages).forEach(channel => {
@@ -5303,18 +5345,29 @@ ducky-clicker\tI_am_me\t609450`;
         });
       }
       function currentCosmetic() {
-        let cosmeticId = '';
-        try { cosmeticId = JSON.parse(localStorage.getItem('kitsune-shop-equipped') || '""') || ''; } catch {}
-        return { cosmeticId, cosmeticTitle: document.querySelector('#equipped-profile-phrase')?.textContent.replace(/^✦\\s*/, '') || '' };
+        let cosmeticId = '', cosmeticStyle = '', cosmeticTarget = '';
+        try {
+          cosmeticId = JSON.parse(localStorage.getItem('kitsune-shop-equipped') || '""') || '';
+          cosmeticStyle = JSON.parse(localStorage.getItem('kitsune-shop-equipped-style') || '""') || '';
+          cosmeticTarget = JSON.parse(localStorage.getItem('kitsune-shop-equipped-target') || '""') || '';
+        } catch {}
+        if (!/^(ring|tg|fx|bb)-[a-z0-9-]+$/.test(cosmeticStyle)) cosmeticStyle = '';
+        if (!['ring','tag','name','bubble'].includes(cosmeticTarget)) cosmeticTarget = '';
+        return { cosmeticId, cosmeticTitle: document.querySelector('#equipped-profile-phrase')?.textContent.replace(/^✦\\s*/, '') || '', cosmeticStyle, cosmeticTarget };
       }
-      function cacheMember(id, profile) {
-        if (!id || !profile) return;
-        const previous = knownMembers.get(id) || {};
-        const member = { ...previous, ...profile, name: profile.name || previous.name || 'Community member', id: String(profile.accountId || previous.id || '') };
-        knownMembers.set(id, member);
-        while (knownMembers.size > 100) knownMembers.delete(knownMembers.keys().next().value);
-        try { localStorage.setItem('stark-known-chat-members', JSON.stringify([...knownMembers])); } catch {}
-      }
+             function cacheMember(id, profile) {
+         if (!id || !profile) return;
+         const previous = knownMembers.get(id) || {};
+         const member = { ...previous, ...profile, name: profile.name || previous.name || 'Community member', id: String(profile.accountId || previous.id || '') };
+         knownMembers.set(id, member);
+         while (knownMembers.size > 100) knownMembers.delete(knownMembers.keys().next().value);
+         try { localStorage.setItem('stark-known-chat-members', JSON.stringify([...knownMembers])); } catch {}
+       }
+       function friendIds() { return [...new Set(state.profile.friendIds || [])].filter(id => typeof id === 'string' && id !== state.userId); }
+       function publishGlobalProfile() {
+         if (!pubnub) return;
+         refreshPresenceProfile();
+       }
       async function refreshPresenceProfile() {
         const [avatar, banner] = await Promise.all([
           compressChatImage(profileImage('kitsune-profile-avatar')),
@@ -5323,12 +5376,12 @@ ducky-clicker\tI_am_me\t609450`;
         localChatAvatar = avatar;
         localChatBanner = banner;
         const cosmetic = currentCosmetic();
-        const profile = { name: currentName() || 'Choose a name', avatar, banner, accountId, ...cosmetic };
+                          const profile = { name: currentName() || 'Choose a name', bio: String(state.profile.bio || '').slice(0, 240), friendIds: friendIds(), lastOnline: Date.now(), avatar, banner, accountId, starBalance: Math.max(0, Number(localStorage.getItem('kitsune-shop-coins') ?? 100000) || 0), ...cosmetic };
         cacheMember(state.userId, profile);
         members.set(state.userId, profile);
         if (pubnub) {
           pubnub.setState({ channels: channelNames.map(key), state: profile }).catch(() => {});
-          pubnub.publish({ channel: key('global-chat'), message: { type: 'profile-card', userId: state.userId, ...profile, timestamp: Date.now() } }).catch(() => {});
+          pubnub.publish({ channel: key(GLOBAL_CHAT), message: { type: 'profile-card', userId: state.userId, ...profile, timestamp: Date.now() } }).catch(() => {});
         }
         renderOnline();
       }
@@ -5369,7 +5422,7 @@ ducky-clicker\tI_am_me\t609450`;
           const hash = document.createElement('span');
           hash.className = 'kc-hash'; hash.textContent = '#';
           const label = document.createElement('span');
-          label.className = 'kc-channel-label'; label.textContent = name;
+          label.className = 'kc-channel-label'; label.textContent = channelLabels[name] || name;
           button.append(hash, label);
           if (name === 'rules') {
             const lock = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -5461,8 +5514,12 @@ ducky-clicker\tI_am_me\t609450`;
         if (!message || !message.id) return null;
         const article = document.createElement('article');
         article.className = 'kc-message';
+        const validCosmeticStyle = /^(ring|tg|fx|bb)-[a-z0-9-]+$/.test(message.cosmeticStyle || '') ? message.cosmeticStyle : '';
+        const cosmeticTarget = ['ring','tag','name','bubble'].includes(message.cosmeticTarget) ? message.cosmeticTarget : '';
+        if (validCosmeticStyle && cosmeticTarget === 'bubble') article.classList.add('bbp', validCosmeticStyle);
         const avatar = document.createElement('span');
         avatar.className = 'kc-avatar kc-message-avatar' + (message.cosmeticId ? ' has-chat-cosmetic' : '');
+        if (validCosmeticStyle && cosmeticTarget === 'ring') avatar.classList.add('pack-ring', validCosmeticStyle);
         const own = message.userId === state.userId;
         const name = message.name || 'Community member';
         const avatarUrl = safeChatImage(own ? (localChatAvatar || message.avatar) : message.avatar);
@@ -5475,8 +5532,10 @@ ducky-clicker\tI_am_me\t609450`;
         const body = document.createElement('div'); body.className = 'kc-message-body';
         const head = document.createElement('div'); head.className = 'kc-message-head';
         const author = document.createElement('strong'); author.textContent = name;
+        if (validCosmeticStyle && cosmeticTarget === 'name') author.classList.add(validCosmeticStyle);
         const userId = document.createElement('small'); userId.className = 'kc-message-id'; userId.textContent = 'ID ' + (message.accountId || '—');
         const cosmeticBadge = document.createElement('span'); cosmeticBadge.className = 'kc-message-cosmetic'; cosmeticBadge.textContent = message.cosmeticTitle ? '✦ ' + message.cosmeticTitle : '';
+        if (validCosmeticStyle && cosmeticTarget === 'tag') cosmeticBadge.classList.add('tag', validCosmeticStyle);
         const time = document.createElement('time');
         const date = new Date(message.timestamp || Date.now());
         time.dateTime = date.toISOString();
@@ -5543,10 +5602,10 @@ ducky-clicker\tI_am_me\t609450`;
       }
       function switchChannel(name) {
         active = name;
-        byId('channel-title').textContent = name;
-        byId('channel-description').textContent = descriptions[name] || 'A space for the community.';
-        byId('lock').hidden = name !== 'rules';
-        byId('input').placeholder = name === 'rules' ? 'This channel is read-only' : 'Message #' + name;
+                 byId('channel-title').textContent = channelLabels[name] || name;
+         byId('channel-description').textContent = descriptions[name] || 'A space for the community.';
+         byId('lock').hidden = name !== 'rules';
+         byId('input').placeholder = name === 'rules' ? 'This channel is read-only' : 'Message… type @ to ping';
         byId('input').disabled = name === 'rules';
         byId('attach').disabled = name === 'rules';
         renderChannels(); renderMessages();
@@ -5752,7 +5811,7 @@ ducky-clicker\tI_am_me\t609450`;
       });
       function receive(message, silent = false) {
         if (message?.type === 'profile-card' && message.userId) {
-          const profile = { name: message.name, avatar: safeChatImage(message.avatar), banner: safeChatImage(message.banner), accountId: String(message.accountId || ''), cosmeticId: String(message.cosmeticId || ''), cosmeticTitle: String(message.cosmeticTitle || '') };
+          const profile = { name: message.name, bio: String(message.bio || '').slice(0, 240), friendIds: Array.isArray(message.friendIds) ? message.friendIds.filter(id => typeof id === 'string') : [], lastOnline: Number(message.lastOnline) || Date.now(), avatar: safeChatImage(message.avatar), banner: safeChatImage(message.banner), accountId: String(message.accountId || ''), starBalance: Math.max(0, Number(message.starBalance ?? 100000) || 0), cosmeticId: String(message.cosmeticId || ''), cosmeticTitle: String(message.cosmeticTitle || ''), cosmeticStyle: String(message.cosmeticStyle || ''), cosmeticTarget: String(message.cosmeticTarget || '') };
           cacheMember(message.userId, profile);
           if (members.has(message.userId)) members.set(message.userId, { ...members.get(message.userId), ...profile });
           renderOnline();
@@ -5798,7 +5857,10 @@ ducky-clicker\tI_am_me\t609450`;
         const list = state.messages[message.channel] || (state.messages[message.channel] = []);
         if (list.some(item => item.id === message.id)) return;
         if (!silent && message.userId !== state.userId) window.kitsuneNotifyChatMessage?.(message);
-        list.push(message); save();
+        list.push(message);
+        const sender = knownMembers.get(message.userId) || members.get(message.userId) || {};
+        if (message.userId) cacheMember(message.userId, { ...sender, lastMessage: String(message.text || (message.image ? 'Shared an image' : '')).slice(0, 180), lastMessageAt: Number(message.timestamp) || Date.now() });
+        save();
         if (message.channel === active) { const node = renderMessage(message); if (node) byId('message-list').append(node); byId('feed').scrollTop = byId('feed').scrollHeight; }
       }
       let historyLoaded = false;
@@ -5852,7 +5914,7 @@ ducky-clicker\tI_am_me\t609450`;
         if (!historyAvailable) setChatConnectionState('Live chat connected · history unavailable; enable PubNub message persistence', 'error');
       }
       function renderOnline() {
-        const ownProfile = { name: currentName() || 'Choose a name', avatar: localChatAvatar, banner: localChatBanner, accountId, ...currentCosmetic() };
+        const ownProfile = { name: currentName() || 'Choose a name', bio: String(state.profile.bio || ''), friendIds: friendIds(), avatar: localChatAvatar, banner: localChatBanner, accountId, lastOnline: Date.now(), ...currentCosmetic() };
         members.set(state.userId, { ...(members.get(state.userId) || {}), ...ownProfile });
         cacheMember(state.userId, ownProfile);
         const onlineHolder = byId('online-list');
@@ -5861,31 +5923,101 @@ ducky-clicker\tI_am_me\t609450`;
         offlineHolder.replaceChildren();
         const online = [...members.entries()].sort((a, b) => (a[1].name || '').localeCompare(b[1].name || ''));
         byId('online-count').textContent = String(online.length);
-        const renderMember = (holder, uuid, profile, isOnline) => {
-          const row = document.createElement('div'); row.className = 'kc-online-member' + (isOnline ? '' : ' offline');
-          const avatar = document.createElement('span'); avatar.className = 'kc-avatar' + (profile.cosmeticId ? ' has-chat-cosmetic' : '');
-          const avatarUrl = safeChatImage(profile.avatar);
-          if (avatarUrl) { const image = document.createElement('img'); image.src = avatarUrl; image.alt = ''; avatar.append(image); }
-          else avatar.textContent = (profile.name || 'C').slice(0, 1).toUpperCase();
-          const copy = document.createElement('div'); copy.className = 'kc-online-copy';
-          const title = document.createElement('strong'); title.textContent = profile.name || (uuid === state.userId ? 'Choose a name' : 'Community member');
-          const identity = document.createElement('small'); identity.textContent = 'ID ' + (profile.accountId || profile.id || '—') + (isOnline ? ' · Online' : ' · Offline');
-          const cosmetic = document.createElement('small'); cosmetic.className = 'kc-member-cosmetic'; cosmetic.textContent = profile.cosmeticTitle ? '✦ ' + profile.cosmeticTitle : '';
-          const banner = document.createElement('span'); banner.className = 'kc-online-banner';
-          const bannerUrl = safeChatImage(profile.banner);
-          banner.hidden = !bannerUrl;
-          if (bannerUrl) banner.style.backgroundImage = `url("${bannerUrl}")`;
-          copy.append(title, identity);
-          if (cosmetic.textContent) copy.append(cosmetic);
-          copy.append(banner); row.append(avatar, copy); holder.append(row);
-        };
+                 const renderMember = (holder, uuid, profile, isOnline) => {
+                       const row = document.createElement('div'); row.className = 'kc-online-member' + (isOnline ? '' : ' offline');
+            row.tabIndex = 0;
+            row.setAttribute('role', 'button');
+            row.setAttribute('aria-label', 'View profile for ' + (profile.name || 'Community member'));
+           const avatar = document.createElement('span'); avatar.className = 'kc-avatar' + (profile.cosmeticId ? ' has-chat-cosmetic' : '');
+           const avatarUrl = safeChatImage(profile.avatar);
+           if (avatarUrl) { const image = document.createElement('img'); image.src = avatarUrl; image.alt = ''; avatar.append(image); }
+           else avatar.textContent = (profile.name || 'C').slice(0, 1).toUpperCase();
+           const copy = document.createElement('div'); copy.className = 'kc-online-copy';
+           const heading = document.createElement('div'); heading.className = 'kc-online-member-heading';
+           const title = document.createElement('strong'); title.textContent = profile.name || (uuid === state.userId ? 'Choose a name' : 'Community member');
+           const cosmetic = document.createElement('small'); cosmetic.className = 'kc-member-cosmetic'; cosmetic.textContent = profile.cosmeticTitle ? '✦ ' + profile.cosmeticTitle : '';
+           cosmetic.hidden = !profile.cosmeticTitle;
+           heading.append(title, cosmetic);
+           const identity = document.createElement('small'); identity.className = 'kc-member-id'; identity.textContent = 'ID ' + (profile.accountId || profile.id || '—');
+           const details = document.createElement('div'); details.className = 'kc-member-details';
+           const stars = document.createElement('span'); stars.className = 'kc-member-stars'; stars.textContent = '⭐ ' + Math.max(0, Number(profile.starBalance ?? 100000) || 0).toLocaleString();
+           const status = document.createElement('span'); status.className = 'kc-member-status'; status.textContent = isOnline ? 'Online' : 'Offline';
+           const statusDot = document.createElement('i'); statusDot.setAttribute('aria-hidden', 'true'); status.prepend(statusDot);
+           details.append(stars, status);
+                       const banner = document.createElement('span'); banner.className = 'kc-online-banner';
+            const bannerUrl = safeChatImage(profile.banner);
+            banner.hidden = !bannerUrl;
+            if (bannerUrl) {
+              const bannerImage = document.createElement('img');
+              bannerImage.className = 'kc-online-banner-image';
+              bannerImage.src = bannerUrl;
+              bannerImage.alt = (profile.name || 'Member') + ' profile banner';
+              banner.append(bannerImage);
+            }
+            const identityRow = document.createElement('div'); identityRow.className = 'kc-online-identity';
+            copy.append(heading, identity, details);
+            identityRow.append(avatar, copy);
+            row.append(identityRow, banner);
+            row.addEventListener('click', () => openMemberCard(uuid, profile, isOnline));
+            row.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openMemberCard(uuid, profile, isOnline); } });
+            holder.append(row);
+         };
         online.forEach(([uuid, profile]) => { cacheMember(uuid, profile); renderMember(onlineHolder, uuid, profile, true); });
         const offline = [...knownMembers.entries()].filter(([uuid]) => !members.has(uuid) && uuid !== state.userId).sort((a, b) => (a[1].name || '').localeCompare(b[1].name || ''));
         byId('offline-count').textContent = String(offline.length);
         offline.slice(0, 100).forEach(([uuid, profile]) => renderMember(offlineHolder, uuid, profile, false));
         if (!offline.length) { const empty = document.createElement('p'); empty.className = 'kc-offline-empty'; empty.textContent = 'People you meet here will appear when offline.'; offlineHolder.append(empty); }
       }
-      function setChatConnectionState(message, stateName = 'pending') {
+             const memberCard = document.createElement('section');
+       memberCard.className = 'kc-member-card-overlay';
+       memberCard.hidden = true;
+       memberCard.setAttribute('role', 'dialog');
+       memberCard.setAttribute('aria-modal', 'true');
+       memberCard.setAttribute('aria-labelledby', 'kc-member-card-name');
+       memberCard.innerHTML = '<div class="kc-member-card"><button class="kc-member-card-close" type="button" aria-label="Close member profile">×</button><div class="kc-member-card-identity"><span class="kc-avatar kc-member-card-avatar"></span><div class="kc-member-card-heading"><h2 id="kc-member-card-name"></h2><span class="kc-member-card-status"></span></div></div><p class="kc-member-card-bio"></p><dl class="kc-member-card-facts"><div><dt>Last online</dt><dd class="kc-member-last-online"></dd></div><div><dt>Last message</dt><dd class="kc-member-last-message"></dd></div><div><dt>Friends</dt><dd class="kc-member-friends"></dd></div></dl><button class="kc-member-friend-toggle" type="button"></button></div>';
+       document.querySelector('#global-chat-panel .global-chat-card').append(memberCard);
+       let selectedMemberId = '';
+       function openMemberCard(id, profile, isOnline) {
+         selectedMemberId = id;
+         const saved = knownMembers.get(id) || {};
+         const current = { ...saved, ...profile };
+         const avatarHost = memberCard.querySelector('.kc-member-card-avatar');
+         avatarHost.replaceChildren();
+         const avatarUrl = safeChatImage(current.avatar);
+         if (avatarUrl) { const image = document.createElement('img'); image.src = avatarUrl; image.alt = ''; avatarHost.append(image); }
+         else avatarHost.textContent = (current.name || 'C').slice(0, 1).toUpperCase();
+         memberCard.querySelector('#kc-member-card-name').textContent = current.name || 'Community member';
+         memberCard.querySelector('.kc-member-card-status').textContent = isOnline ? '● Online' : '○ Offline';
+         const bio = memberCard.querySelector('.kc-member-card-bio');
+         bio.textContent = current.bio || 'This member has not added a bio yet.';
+         const lastSeen = memberCard.querySelector('.kc-member-last-online');
+         lastSeen.textContent = isOnline ? 'Online now' : current.lastOnline ? new Date(current.lastOnline).toLocaleString() : 'Not available yet';
+         const latest = state.messages[GLOBAL_CHAT]?.filter(item => item.userId === id).sort((a, b) => Number(b.timestamp || 0) - Number(a.timestamp || 0))[0];
+         memberCard.querySelector('.kc-member-last-message').textContent = latest?.text || current.lastMessage || 'No message recorded yet.';
+         const friends = Array.isArray(current.friendIds) ? current.friendIds : [];
+         const friendNames = friends.map(friendId => members.get(friendId)?.name || knownMembers.get(friendId)?.name).filter(Boolean);
+         memberCard.querySelector('.kc-member-friends').textContent = friendNames.length ? friendNames.join(', ') : friends.length ? friends.length + ' friend' + (friends.length === 1 ? '' : 's') : 'No friends listed yet.';
+         const friendButton = memberCard.querySelector('.kc-member-friend-toggle');
+         friendButton.hidden = id === state.userId;
+         friendButton.textContent = friendIds().includes(id) ? 'Remove friend' : 'Add friend';
+         memberCard.hidden = false;
+         memberCard.querySelector('.kc-member-card-close').focus();
+       }
+       memberCard.querySelector('.kc-member-card-close').addEventListener('click', () => { memberCard.hidden = true; selectedMemberId = ''; });
+       memberCard.addEventListener('click', event => { if (event.target === memberCard) { memberCard.hidden = true; selectedMemberId = ''; } });
+       memberCard.querySelector('.kc-member-friend-toggle').addEventListener('click', () => {
+         if (!selectedMemberId || selectedMemberId === state.userId) return;
+         const next = new Set(friendIds());
+         if (next.has(selectedMemberId)) next.delete(selectedMemberId); else next.add(selectedMemberId);
+         state.profile.friendIds = [...next];
+         save();
+         publishGlobalProfile();
+         const current = members.get(selectedMemberId) || knownMembers.get(selectedMemberId) || {};
+         openMemberCard(selectedMemberId, current, members.has(selectedMemberId));
+       });
+       document.addEventListener('keydown', event => { if (event.key === 'Escape' && !memberCard.hidden) { memberCard.hidden = true; selectedMemberId = ''; } });
+
+       function setChatConnectionState(message, stateName = 'pending') {
         const status = byId('connection-state');
         if (!status) return;
         status.textContent = message;
@@ -5909,10 +6041,14 @@ ducky-clicker\tI_am_me\t609450`;
                 showVisitorCount(event.occupancy);
                 return;
               }
-              if (event.action === 'leave' || event.action === 'timeout') members.delete(event.uuid);
-              else if (event.uuid) {
+              if (event.channel !== key(GLOBAL_CHAT)) return;
+              if (event.action === 'leave' || event.action === 'timeout') {
+                const previous = members.get(event.uuid) || knownMembers.get(event.uuid) || {};
+                cacheMember(event.uuid, { ...previous, lastOnline: Date.now() });
+                members.delete(event.uuid);
+              } else if (event.uuid) {
                 const profile = event.state || {};
-                                  const member = { ...profile, accountId: String(profile.accountId || ''), name: profile.name || (event.uuid === state.userId ? currentName() : 'Community member') };
+                                                    const member = { ...profile, accountId: String(profile.accountId || ''), name: profile.name || (event.uuid === state.userId ? currentName() : 'Community member'), lastOnline: Date.now() };
                   members.set(event.uuid, member);
                   cacheMember(event.uuid, member);
               }
@@ -5927,10 +6063,10 @@ ducky-clicker\tI_am_me\t609450`;
                 pubnub.hereNow({ channels: [visitorChannel] }).then(result => {
                   showVisitorCount(result.channels?.[visitorChannel]?.occupancy ?? 0);
                 }).catch(() => {});
-                pubnub.hereNow({ channels, includeUUIDs: true, includeState: true }).then(result => {
-                  Object.values(result.channels || {}).forEach(detail => (detail.occupants || []).forEach(person => {
+                                 pubnub.hereNow({ channels: [key(GLOBAL_CHAT)], includeUUIDs: true, includeState: true }).then(result => {
+                   Object.values(result.channels || {}).forEach(detail => (detail.occupants || []).forEach(person => {
                     const profile = person.state || {};
-                    const member = { ...profile, accountId: String(profile.accountId || ''), name: profile.name || (person.uuid === state.userId ? currentName() : 'Community member') };
+                                         const member = { ...profile, accountId: String(profile.accountId || ''), name: profile.name || (person.uuid === state.userId ? currentName() : 'Community member'), lastOnline: Date.now() };
                     members.set(person.uuid, member);
                     cacheMember(person.uuid, member);
                   }));
@@ -6002,6 +6138,8 @@ ducky-clicker\tI_am_me\t609450`;
         switchChannel(name); toast('#' + name + ' created.');
       });
       byId('attach').addEventListener('click', () => byId('image').click());
+      byId('emoji').addEventListener('click', () => { byId('input').setRangeText('😊', byId('input').selectionStart, byId('input').selectionEnd, 'end'); byId('input').focus(); });
+      byId('star').addEventListener('click', () => { byId('input').setRangeText('🌟', byId('input').selectionStart, byId('input').selectionEnd, 'end'); byId('input').focus(); });
       byId('image').addEventListener('change', async event => {
         const file = event.target.files[0]; event.target.value = '';
         if (!file) return;
@@ -6018,19 +6156,19 @@ ducky-clicker\tI_am_me\t609450`;
       function playCoinCommand(text) {
         const [command, rawBet] = text.trim().split(/\s+/);
         const game = command.toLowerCase();
-        const coins = Number((() => { try { return JSON.parse(localStorage.getItem('kitsune-shop-coins') || '500'); } catch { return 500; } })());
-        if (game === '/games') {
-          postChatMessage('Coin games: /balance, /gamble <bet>, /plinko <bet>, /blackjack <bet>, /wheel <bet>. You get 100 demo coins each day.');
+        const coins = Number((() => { try { return JSON.parse(localStorage.getItem('kitsune-shop-coins') || '100000'); } catch { return 100000; } })());
+                 if (game === '/games') {
+          postChatMessage('Star games: /balance, /gamble <bet>, /plinko <bet>, /blackjack <bet>, /wheel <bet>. Your starting balance is 100,000 stars.');
           return true;
         }
         if (game === '/balance') {
-          postChatMessage(currentName() + ' has ' + coins + ' demo coins.');
+          postChatMessage(currentName() + ' has ' + coins.toLocaleString() + ' ⭐ stars.');
           return true;
         }
         if (!['/gamble', '/plinko', '/blackjack', '/wheel'].includes(game)) return false;
         const bet = Number(rawBet);
         if (!Number.isInteger(bet) || bet < 1) { postChatMessage('Use ' + game + ' <whole-number bet>, for example: ' + game + ' 25.'); return true; }
-        if (bet > coins) { postChatMessage('Not enough demo coins. Your balance is ' + coins + '.'); return true; }
+        if (bet > coins) { postChatMessage('Not enough stars. Your balance is ' + coins.toLocaleString() + ' ⭐.'); return true; }
         let payout = 0;
         let result = '';
         let gameVisual = null;
@@ -6077,9 +6215,10 @@ ducky-clicker\tI_am_me\t609450`;
         }
         const updatedCoins = coins - bet + payout;
         try { localStorage.setItem('kitsune-shop-coins', JSON.stringify(updatedCoins)); }
-        catch { postChatMessage('Could not save your coin balance in this browser.'); return true; }
-        if (gameVisual) gameVisual.result = result + ' Net ' + (updatedCoins - coins >= 0 ? '+' : '') + (updatedCoins - coins) + ' coins.';
-        postChatMessage(currentName() + ' · ' + result + ' Net ' + (updatedCoins - coins >= 0 ? '+' : '') + (updatedCoins - coins) + ' coins. Balance: ' + updatedCoins + '.', gameVisual);
+        catch { postChatMessage('Could not save your star balance in this browser.'); return true; }
+        refreshPresenceProfile();
+        if (gameVisual) gameVisual.result = result + ' Net ' + (updatedCoins - coins >= 0 ? '+' : '') + (updatedCoins - coins) + ' stars.';
+        postChatMessage(currentName() + ' · ' + result + ' Net ' + (updatedCoins - coins >= 0 ? '+' : '') + (updatedCoins - coins) + ' ⭐. Balance: ' + updatedCoins.toLocaleString() + '.', gameVisual);
         return true;
       }
       byId('form').addEventListener('submit', async event => {
@@ -6168,35 +6307,57 @@ ducky-clicker\tI_am_me\t609450`;
         return `<svg viewBox="0 0 320 110" role="img" aria-label="${safeName} nameplate"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/><animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0;0.3 0;-0.3 0" dur="7s" repeatCount="indefinite"/></linearGradient><linearGradient id="shine-${index}" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".32"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="clip-${index}"><rect x="8" y="11" width="304" height="88" rx="20"/></clipPath></defs><rect x="4" y="7" width="312" height="96" rx="23" fill="#100d18"/><rect x="8" y="11" width="304" height="88" rx="20" fill="url(#${id})"/><g clip-path="url(#clip-${index})"><path d="M-95 11h55l130 88h-55Z" fill="url(#shine-${index})"><animateTransform attributeName="transform" type="translate" values="-230 0;550 0" dur="5s" repeatCount="indefinite"/></path><path d="M18 87 Q115 20 209 78 T315 46" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2"/><circle cx="250" cy="30" r="3" fill="#fff" opacity=".75"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="267" cy="73" r="2" fill="#fff" opacity=".6"><animate attributeName="opacity" values=".2;.9;.2" dur="3.1s" repeatCount="indefinite"/></circle></g>${motif}${uniqueAccent}<circle cx="49" cy="55" r="25" fill="#120f19" fill-opacity=".65" stroke="#fff" stroke-opacity=".8" stroke-width="2"/><text x="49" y="62" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="18" font-weight="800">${escapeSvgText(mark)}</text><text x="88" y="62" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="750">${safeName}</text></svg>`;
       };
       const nameplates = nameplateEntries.map(([name, category, price], index) => ({ id:'nameplate-' + index, name, title:name, description:'A ' + category + ' nameplate for your profile.', price, type:'Nameplates', category, art:nameplateArt(name, category, index), overlay:decorationOverlay }));
-      const catalog = [...legacyCatalog.map(item => ({ ...item, type:'Nameplates', category:'Featured' })), ...decorations, ...nameplates, ...extraItems].map(item => ({ ...item, price: Number.isFinite(item.price) ? item.price : 20 }));
+      const packedItems = [
+               ...[['neonpink','Neon Pink',120],['ember','Ember',120],['tidal','Tidal',180],['stormcell','Stormcell',180],['rosegold','Rose Gold',220],['blaugrana','Blaugrana',240],['quantum','Quantum',300],['emerald','Emerald',240],['slate','Slate',90],['sand','Sand',90],['mint','Mint',100],['coral','Coral',120],['ocean','Ocean',140],['grape','Grape',140],['sunset','Sunset',180],['aurora','Aurora',220],['frost','Frost',180],['lava','Lava',240],['galaxy','Galaxy',260],['solar','Solar',280],['void','Void',300],['prism','Prism',320],['goat','GOAT',500],['divine','Divine',600]].map(([key, label, price]) => ({ id:'ring-'+key, name:label+' Ring', title:label+' Ring', description:'Animated profile ring with a '+label.toLowerCase()+' glow.', price, type:'Decorations', category:'Rings', styleClass:'ring-'+key, styleTarget:'ring' })),
+         ...[['cozy','Cozy',70],['glacier','Glacier',140],['synth','Synth',140],['pixel','Pixel',90],['voltage','Voltage',150],['magma','Magma',160],['sakura','Sakura',140],['hologram','Hologram',200],['blackhole','Black Hole',220],['blaugrana','Blaugrana',180],['borealis','Borealis',220],['quantum','Quantum',260],['moonlight','Moonlight',400],['codev','Co-Dev',500],['bugfinder','Bug Finder',300],['starlight','Starlight',160],['wildfire','Wildfire',150],['mint','Mint',110],['rose','Rose',120],['glitch','Glitch',210],['aurora','Aurora',190]].map(([key, label, price]) => ({ id:'tag-'+key, name:label+' Tag', title:label, description:'A styled '+label.toLowerCase()+' badge shown beside your chat name.', price, type:'Tags', category:'Tags', styleClass:'tg-'+key, styleTarget:'tag' })),
+         ...[['sakura','Sakura',120],['toxicglow','Toxic Glow',140],['cyanpulse','Cyan Pulse',140],['molten','Molten',180],['holo','Holo',220],['blaugrana','Blaugrana',200],['borealis','Borealis',220],['quantum','Quantum',280]].map(([key, label, price]) => ({ id:'name-'+key, name:label+' Name Color', title:label, description:'Give your name a '+label.toLowerCase()+' animated finish in chat.', price, type:'Tags', category:'Name colors', styleClass:'fx-'+key, styleTarget:'name' })),
+         ...[['ash','Ash',80],['midnight','Midnight',100],['forest','Forest',120],['berry','Berry',120],['amber','Amber',120],['teal','Teal',120],['neonblue','Neon Blue',160],['bubblegum','Bubblegum',140],['steel','Steel',100],['ghosty','Ghost',140],['matrix','Matrix',180],['retro','Retro',180],['goldleaf','Goldleaf',220],['storm','Storm',200],['nebula','Nebula',240],['sunset','Sunset',180],['synthwave','Synthwave',200],['emeraldgrid','Emerald Grid',180],['inferno','Inferno',220],['blaugrana','Blaugrana',220],['borealis','Borealis',260],['goat','GOAT',450],['divine','Divine',600],['cloud','Cloud',120],['lavender','Lavender',140],['ocean','Ocean',150],['ember','Ember',160],['glitch','Glitch',210],['sakura','Sakura',170],['aurora','Aurora',200]].map(([key, label, price]) => ({ id:'bubble-'+key, name:label+' Chat Bubble', title:label, description:'An animated '+label.toLowerCase()+' style for your chat messages.', price, type:'Effects', category:'Chat bubbles', styleClass:'bb-'+key, styleTarget:'bubble' }))
+      ];
+      const catalog = packedItems.map(item => ({ ...item, art:`<span class="tag ${item.styleClass} shop-art-label">${item.name}</span>`, overlay:'' }));
       const read = (key, fallback) => { try { const value = localStorage.getItem(key); return value === null ? fallback : JSON.parse(value); } catch { return fallback; } };
       const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* Keep the shop usable for this visit if storage is full. */ } };
-      let coins = Number(read('kitsune-shop-coins', 500));
-      const today = new Date().toLocaleDateString();
-      const lastDailyReward = read('kitsune-daily-coins-date', '');
-      if (lastDailyReward !== today) {
+             let coins = Math.max(100000, Number(read('kitsune-shop-coins', 100000)) || 100000);
+       write('kitsune-shop-coins', coins);
+             const today = new Date().toLocaleDateString();
+       const starterRewardGranted = read('kitsune-star-starter-granted', false);
+       if (!starterRewardGranted) {
+         coins = Math.max(100000, coins || 0);
+         write('kitsune-shop-coins', coins);
+         write('kitsune-star-starter-granted', true);
+         write('kitsune-daily-coins-date', today);
+       }
+       const lastDailyReward = read('kitsune-daily-coins-date', '');
+       if (lastDailyReward !== today) {
         coins += 100;
         write('kitsune-shop-coins', coins);
         write('kitsune-daily-coins-date', today);
       }
       let owned = read('kitsune-shop-owned', []);
       if (!Array.isArray(owned)) owned = [];
-      let equipped = read('kitsune-shop-equipped', '');
-      let preview = catalog.find(item => item.id === equipped) || catalog[0];
+             let equipped = read('kitsune-shop-equipped', '');
+       if (!catalog.some(item => item.id === equipped)) equipped = '';
+       let preview = catalog.find(item => item.id === equipped) || catalog[0];
       const shop = document.querySelector('#profile-shop');
       if (!shop) return;
       const demo = document.querySelector('#profile-shop-demo');
       function refreshPreview(item) {
         preview = item;
         demo.replaceChildren();
+                 demo.className = 'profile-shop-demo';
+        if (item.styleTarget === 'ring') demo.classList.add('pack-ring', item.styleClass);
         const photo = (() => { try { return localStorage.getItem('kitsune-profile-avatar') || ''; } catch { return ''; } })();
         const name = (() => { try { return localStorage.getItem('kitsune-profile-user') || ''; } catch { return ''; } })();
         if (photo) { const image = document.createElement('img'); image.src = photo; image.alt = 'Profile picture preview'; demo.append(image); }
         else { const initial = document.createElement('span'); initial.textContent = name ? name.trim().slice(0, 2).toUpperCase() : '狐'; demo.append(initial); }
-        demo.insertAdjacentHTML('beforeend', item.overlay);
+        if (item.overlay) demo.insertAdjacentHTML('beforeend', item.overlay);
         document.querySelector('#profile-shop-name').textContent = 'stark_1';
         document.querySelector('#profile-shop-description').textContent = item.description;
-        document.querySelector('#profile-shop-title').textContent = item.type === 'Nameplates' ? item.name + (equipped === item.id ? ' · Equipped' : '') : 'Profile title: ' + item.title + (equipped === item.id ? ' · Equipped' : '');
+        const previewTitle = document.querySelector('#profile-shop-title');
+        previewTitle.className = 'profile-shop-title';
+        previewTitle.textContent = item.styleTarget === 'bubble' ? 'Chat bubble preview · ' + item.title : item.styleTarget === 'tag' ? item.title + ' tag preview' : item.styleTarget === 'name' ? 'stark_1 · name preview' : item.title + (equipped === item.id ? ' · Equipped' : '');
+        if (item.styleTarget === 'tag') previewTitle.classList.add('tag', item.styleClass);
+        else if (item.styleTarget === 'name') previewTitle.classList.add(item.styleClass);
+        else if (item.styleTarget === 'bubble') previewTitle.classList.add('bbp', item.styleClass);
         const nameplatePreview = document.querySelector('#shop-nameplate-preview');
         nameplatePreview.replaceChildren();
         if (item.type === 'Nameplates') nameplatePreview.innerHTML = item.art;
@@ -6215,8 +6376,15 @@ ducky-clicker\tI_am_me\t609450`;
         if (chatProfile && item) chatProfile.title = item.title;
         document.querySelectorAll('#side-avatar,#kc-avatar,.kc-profile-button .kc-avatar').forEach(avatar => {
           const existing = avatar.querySelector('.profile-cosmetic-overlay');
+          avatar.classList.remove('pack-ring');
+          [...avatar.classList].filter(className => className.startsWith('ring-')).forEach(className => avatar.classList.remove(className));
           avatar.classList.toggle('has-profile-cosmetic', Boolean(item));
-          if (!item) { existing?.remove(); return; }
+          if (item?.styleTarget === 'ring') {
+            existing?.remove();
+            avatar.classList.add('pack-ring', item.styleClass);
+            return;
+          }
+          if (!item?.overlay) { existing?.remove(); return; }
           if (existing?.dataset.cosmetic === item.id) return;
           existing?.remove();
           const layer = document.createElement('span');
@@ -6230,7 +6398,10 @@ ducky-clicker\tI_am_me\t609450`;
         write('kitsune-shop-coins', coins);
         write('kitsune-shop-owned', owned);
         write('kitsune-shop-equipped', equipped);
-        document.querySelector('#profile-shop-coins').textContent = coins;
+        const equippedItem = catalog.find(item => item.id === equipped);
+        write('kitsune-shop-equipped-style', equippedItem?.styleClass || '');
+        write('kitsune-shop-equipped-target', equippedItem?.styleTarget || '');
+                 document.querySelector('#profile-shop-coins').textContent = coins.toLocaleString();
         decorateAvatars();
         refreshPreview(preview);
         window.dispatchEvent(new Event('kitsune-cosmetic-updated'));
@@ -6241,8 +6412,9 @@ ducky-clicker\tI_am_me\t609450`;
       function renderShopCategories() {
         const host = document.querySelector('#shop-categories');
         host.replaceChildren();
-        const categories = activeShopType === 'Nameplates' ? nameplateCategories : decorationCategories;
-        [['All',''], ...categories].forEach(([name, count]) => {
+        const categoryCounts = new Map();
+        catalog.filter(item => item.type === activeShopType).forEach(item => categoryCounts.set(item.category, (categoryCounts.get(item.category) || 0) + 1));
+        [['All',0], ...categoryCounts].forEach(([name, count]) => {
           const button = document.createElement('button');
           button.type = 'button'; button.className = 'shop-category' + (activeShopCategory === name ? ' active' : '');
           button.dataset.shopCategory = name;
@@ -6256,7 +6428,7 @@ ducky-clicker\tI_am_me\t609450`;
         const grid = document.querySelector('#profile-shop-grid');
         grid.replaceChildren();
         coins = Number(read('kitsune-shop-coins', coins));
-        document.querySelector('#profile-shop-coins').textContent = coins;
+                 document.querySelector('#profile-shop-coins').textContent = coins.toLocaleString();
         document.querySelector('#profile-shop-limit').hidden = true;
         document.querySelector('#profile-shop-limit').textContent = '';
         document.querySelectorAll('[data-shop-type]').forEach(button => button.classList.toggle('active', button.dataset.shopType === activeShopType));
@@ -6265,7 +6437,7 @@ ducky-clicker\tI_am_me\t609450`;
         renderShopCategories();
         const query = document.querySelector('#shop-search').value.trim().toLowerCase();
         const visibleItems = catalog.filter(item => (item.type || 'Nameplates') === activeShopType)
-          .filter(item => activeShopCategory === 'All' || (activeShopCategory === 'Featured' ? item.featured : item.category === activeShopCategory))
+          .filter(item => activeShopCategory === 'All' || item.category === activeShopCategory)
           .filter(item => !showOwnedShopItems || owned.includes(item.id))
           .filter(item => !query || (item.name + ' ' + item.description + ' ' + item.category).toLowerCase().includes(query));
         visibleItems.forEach(item => {
@@ -6276,11 +6448,11 @@ ducky-clicker\tI_am_me\t609450`;
           const tryButton = document.createElement('button'); tryButton.type = 'button'; tryButton.textContent = 'Preview on profile'; tryButton.addEventListener('click', () => refreshPreview(item));
           const buyButton = document.createElement('button'); buyButton.type = 'button'; buyButton.className = 'primary';
           const isOwned = owned.includes(item.id);
-          buyButton.textContent = equipped === item.id ? 'Equipped' : isOwned ? 'Equip' : `Buy · ${item.price.toLocaleString()} coins`;
+                     buyButton.textContent = equipped === item.id ? 'Equipped' : isOwned ? 'Equip' : `Buy · ${item.price.toLocaleString()} ⭐`;
           buyButton.disabled = equipped === item.id || (!isOwned && coins < item.price);
           buyButton.addEventListener('click', () => {
             if (!owned.includes(item.id)) {
-              if (coins < item.price) { document.querySelector('#profile-status').textContent = 'Not enough demo coins for that cosmetic.'; return; }
+              if (coins < item.price) { document.querySelector('#profile-status').textContent = 'Not enough stars for that cosmetic.'; return; }
               coins -= item.price; owned.push(item.id);
             }
             equipped = item.id;
@@ -6346,7 +6518,167 @@ ducky-clicker\tI_am_me\t609450`;
     @media(max-width:850px){.kc-app{grid-template-columns:190px minmax(0,1fr)}.kc-online{display:block;grid-column:1/-1;max-height:210px;overflow:auto;border-top:1px solid #202127;border-left:0}.kc-online-list{display:flex;flex-wrap:wrap;gap:4px}.kc-online-member{width:min(210px,48%)}.kc-main{grid-column:2;grid-row:1}.kc-sidebar{grid-column:1;grid-row:1}.kc-offline-section{margin-top:10px!important;padding-top:10px!important}}
     @media(max-width:600px){.kc-app{grid-template-columns:58px minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.kc-sidebar{grid-column:1;grid-row:1;min-height:0}.kc-main{grid-column:2;grid-row:1;min-height:0}.kc-online{grid-column:1/-1;grid-row:2;max-height:150px;padding:9px 12px}.kc-member-section{min-width:0}.kc-online-title{padding-bottom:7px}.kc-online-member{width:calc(50% - 5px);padding:5px}.kc-online-member .kc-avatar{width:29px;height:29px;flex-basis:29px}.kc-message{padding:9px 7px}.kc-feed{padding:10px 8px}.kc-topic{margin:8px}.kc-compose{margin:6px 8px 0}.kc-toolbar{padding:8px}.kc-connection-state{padding:0 8px}.kc-actions{flex-wrap:wrap!important}.kc-actions input{flex:1 1 100%}.kc-shop-open{padding:8px 3px;font-size:9px;text-align:center}}
     @media(prefers-reduced-motion:reduce){.kc-shop-open{transition:none}}
-  </style>
+    /* Chatroom navigation, staff roles, and composer shortcuts. */
+    .kc-staff-section{padding-bottom:14px;border-bottom:1px solid #ffffff12}
+    .kc-staff-section>.kc-online-title{padding-bottom:10px}
+    .kc-role-group{display:grid;gap:5px;margin:0 0 10px;padding:0 5px}
+    .kc-role-group>strong{display:flex;justify-content:space-between;color:#c3c4ca;font-size:10px;font-weight:750;letter-spacing:.04em;text-transform:uppercase}
+    .kc-role-group>strong span{color:#92949b}
+    .kc-role-member{display:flex;align-items:center;gap:8px;min-height:29px;color:#e1e2e6;font-size:11px}
+    .kc-role-member i{display:grid;width:23px;height:23px;place-items:center;border:1px solid #ffffff18;border-radius:50%;color:#f5f5f7;background:#44464d;font-size:10px;font-style:normal;font-weight:700}
+    .kc-role-empty{color:#92949b;font-size:10px}
+    .kc-compose-tool{display:grid;width:32px;height:32px;flex:none;place-items:center;padding:0;border:0;border-radius:8px;color:#c8c9cf;background:transparent;font-size:16px;cursor:pointer}
+    .kc-compose-tool:hover{color:#fff;background:#ffffff12}
+    .kc-compose .kc-attach{display:grid;place-items:center;font-size:16px}
+    .kc-compose .kc-send{width:auto;min-width:58px;padding:0 12px;font-size:12px;font-weight:700}
+    @media(max-width:600px){.kc-staff-section{display:none}.kc-compose-tool{width:27px;height:29px;font-size:14px}.kc-compose .kc-attach{width:29px;height:29px}.kc-compose .kc-send{min-width:48px;padding-inline:8px;font-size:11px}}
+
+    /* Roomy, true-black community chat surfaces. */
+    .kc-app{grid-template-columns:minmax(245px,280px) minmax(0,1fr) minmax(230px,275px);gap:0;background:#080808;color:#f3f3f3}
+    .kc-sidebar,.kc-online{background:#0b0b0c;border-color:#242426}
+    .kc-sidebar{padding:24px 16px 18px}
+    .kc-sidebar-head{min-height:64px;margin-bottom:12px;padding:6px 9px 18px;border-bottom-color:#29292b}
+    .kc-mark{width:44px;height:44px;border:1px solid #39393d;background:#1a1a1d;color:#f4f4f5}
+    .kc-section-title{padding:22px 11px 11px;color:#a6a6ad;font-size:11px;letter-spacing:.1em}
+    .kc-channels{gap:7px;padding:3px 0}
+    .kc-channel{min-height:46px;padding:0 14px;border-radius:11px;color:#bdbdc3;font-size:13px}
+    .kc-channel:hover{background:#171719}
+    .kc-channel.active{border-color:#343438;color:#fff;background:#202023;box-shadow:inset 3px 0 #f1f1f2}
+    .kc-channel.active .kc-hash{color:#f1f1f2}
+    .kc-profile-button{min-height:60px;margin-top:auto;padding:12px;border:1px solid #2a2a2d;border-radius:13px;background:#151517}
+    .kc-shop-open{min-height:42px;margin-top:10px;padding:11px;border-color:#343438;color:#eee;background:#171719}
+    .kc-main{min-height:0;background:#101011}
+    .kc-toolbar{min-height:82px;gap:12px;padding:17px 24px;background:#101011;border-bottom:1px solid #29292b}
+    .kc-channel-heading strong{font-size:17px}
+    .kc-channel-heading small{font-size:12px}
+    .kc-actions{gap:9px;padding:10px 0 3px}
+    .kc-actions input{height:42px;padding-inline:13px;border-color:#343438;background:#080809}
+    .kc-actions button{min-height:40px!important;padding:9px 13px!important;border:1px solid #39393d!important;border-radius:10px!important;color:#eee!important;background:#1b1b1e!important;font-size:12px!important}
+    .kc-actions button:hover{background:#29292d!important}
+    .kc-actions #kc-clear{border-color:#4b3436!important;background:#24191a!important}
+    .kc-connection-state{padding:4px 24px;color:#aaaab1}
+    .kc-topic{margin:16px 24px 0;padding:13px 16px;border-color:#303034;border-radius:12px;color:#d7d7dc;background:#171719;font-size:12px}
+    .kc-feed{padding:22px 24px 18px}
+    .kc-message{gap:15px;margin-bottom:14px;padding:15px 16px;border:1px solid #242427;border-radius:13px;background:#171719}
+    .kc-message:hover{border-color:#3a3a3e;background:#1c1c1f}
+    .kc-message-avatar{width:44px;height:44px;flex-basis:44px;border-color:#45454a}
+    .kc-message-head{gap:9px;margin:3px 0 7px}
+    .kc-message-head strong{font-size:14px}
+    .kc-message-head time{font-size:11px}
+    .kc-message-text{color:#e0e0e4;font-size:14px;line-height:1.75}
+    .kc-message-actions,.kc-reactions{gap:7px;margin-top:9px}
+    .kc-compose{min-height:58px;gap:8px;margin:8px 24px 0;padding:10px 12px;border:1px solid #38383d;border-radius:14px;background:#1a1a1d;box-shadow:0 8px 24px #0006}
+    .kc-compose-tool{width:38px;height:38px;border-radius:10px;color:#d2d2d7;font-size:18px}
+    .kc-compose .kc-attach{width:40px;height:40px;border:1px solid #333337;border-radius:10px;background:#222225;font-size:18px}
+    .kc-compose input[type=text]{font-size:14px}
+    .kc-compose .kc-send{min-width:76px;min-height:40px;padding:0 15px;border-radius:10px;background:#e5e5e8;color:#111!important;font-size:13px;font-weight:750}
+    .kc-compose .kc-send:hover{background:#fff}
+    .kc-footnote{padding:12px 18px 15px;color:#85858c;font-size:10px}
+    .kc-online{padding:24px 17px;border-left:1px solid #242426}
+    .kc-member-section+.kc-member-section{margin-top:25px;padding-top:20px;border-top-color:#29292b}
+    .kc-online-title{padding:3px 7px 15px;color:#b6b6bd;font-size:11px}
+    .kc-role-group{gap:7px;margin-bottom:14px;padding:0 7px}
+    .kc-role-group>strong{color:#c5c5cb;font-size:11px}
+    .kc-role-member{min-height:34px;color:#e5e5e8;font-size:12px}
+    .kc-role-member i{width:26px;height:26px;border-color:#39393d;background:#202023}
+    .kc-online-member{gap:10px;margin-bottom:7px;padding:9px 7px}
+    .kc-online-member .kc-avatar{width:36px;height:36px;flex-basis:36px}
+    .kc-online-member strong{font-size:12px}
+    .kc-online-member small{font-size:10px}
+           .kc-online-member.offline .kc-avatar::after{border-color:#0b0b0c}
+       .kc-online-member{box-sizing:border-box;width:100%;min-width:0;overflow:hidden;border:1px solid #252529;border-radius:10px;background:#121214}
+       .kc-online-copy{min-width:0;flex:1;overflow:hidden}
+       .kc-online-member-heading{display:flex;min-width:0;align-items:center;gap:5px}
+       .kc-online-member-heading>strong{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+       .kc-online-member-heading .kc-member-cosmetic{max-width:42%;flex:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:2px 5px;border:1px solid #c5a5ff33;border-radius:999px;color:#ddd0f2!important;font-size:9px!important}
+       .kc-online-member-heading .kc-member-cosmetic[hidden]{display:none}
+       .kc-member-id{display:block;overflow:hidden;color:#898991;text-overflow:ellipsis;white-space:nowrap}
+       .kc-member-details{display:flex;min-width:0;align-items:center;justify-content:space-between;gap:5px;margin-top:3px}
+       .kc-member-stars,.kc-member-status{display:inline-flex;min-width:0;align-items:center;gap:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9px}
+       .kc-member-stars{color:#e7cc84;font-variant-numeric:tabular-nums}
+       .kc-member-status{flex:none;color:#9da0a5}
+       .kc-member-status i{width:6px;height:6px;flex:none;border-radius:50%;background:#51d486;box-shadow:0 0 6px #51d48666}
+       .kc-online-member.offline .kc-member-status i{background:#777b84;box-shadow:none}
+       .kc-online-member.offline .kc-member-status{color:#85858c}
+
+    @media(max-width:850px){.kc-app{grid-template-columns:205px minmax(0,1fr)}.kc-sidebar{padding:18px 10px}.kc-online{grid-column:1/-1;padding:16px}.kc-main{grid-column:2;grid-row:1}.kc-sidebar{grid-column:1;grid-row:1}}
+    @media(max-width:600px){.kc-app{grid-template-columns:58px minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.kc-sidebar{padding:12px 5px}.kc-online{grid-column:1/-1;grid-row:2;max-height:170px;padding:10px}.kc-main{grid-column:2;grid-row:1}.kc-toolbar{padding:10px}.kc-feed{padding:12px 9px}.kc-message{gap:9px;margin-bottom:9px;padding:10px 7px}.kc-message-avatar{width:34px;height:34px;flex-basis:34px}.kc-topic{margin:9px;padding:9px 10px}.kc-compose{min-height:48px;gap:3px;margin:7px 8px 0;padding:6px}.kc-compose-tool{width:30px;height:32px;font-size:15px}.kc-compose .kc-attach{width:31px;height:32px;font-size:15px}.kc-compose input[type=text]{font-size:12px}.kc-compose .kc-send{min-width:52px;min-height:34px;padding-inline:8px;font-size:11px}.kc-footnote{padding:8px}.kc-staff-section{display:none}}
+         @media(prefers-reduced-motion:reduce){.kc-channel,.kc-message{transition:none}}
+
+     /* Full-screen community chat with an always-visible panic link. */
+     #global-chat-panel.open{position:fixed!important;z-index:95!important;inset:0!important;display:block!important;padding:0!important;border:0!important;border-radius:0!important;overflow:hidden!important;background:#080808!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+     #global-chat-panel .global-chat-card.global-chat-embed{display:flex!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;border:0!important;border-radius:0!important;overflow:hidden!important}
+     #global-chat-panel .chat-embed-frame:not(iframe){position:relative;display:flex;min-height:0;flex:1;width:100%;overflow:hidden;border-radius:0;background:#080808}
+     #global-chat-panel .kc-app{width:100%;height:100%;min-height:0}
+     .chat-panic-button{position:absolute;z-index:110;top:14px;right:16px;display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 15px;border:1px solid #ff777788;border-radius:10px;color:#fff;background:#b4232f;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.04em;box-shadow:0 4px 16px #0009;transition:background .16s,transform .16s}
+     .chat-panic-button:hover{background:#d92f3e;transform:translateY(-1px)}
+     .chat-panic-button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+     @media(max-width:600px){.chat-panic-button{top:7px;right:8px;min-height:34px;padding-inline:12px}}
+     @media(prefers-reduced-motion:reduce){.chat-panic-button{transition:none}}
+
+     /* Give chat the full viewport and protect its message area on small screens. */
+     #global-chat-panel.open{position:fixed!important;inset:0!important;padding:0!important;overflow:hidden!important}
+     #global-chat-panel .global-chat-card.global-chat-embed{width:100%!important;height:100%!important;max-height:none!important;min-height:0!important}
+     #global-chat-panel .chat-embed-frame:not(iframe),#global-chat-panel .kc-app{min-width:0!important;min-height:0!important;width:100%!important;height:100%!important}
+     #global-chat-panel .kc-app{grid-template-columns:minmax(220px,260px) minmax(0,1fr) minmax(200px,240px)!important;grid-template-rows:minmax(0,1fr)!important}
+     #global-chat-panel .kc-main{min-width:0!important;min-height:0!important;grid-column:2!important;grid-row:1!important}
+     #global-chat-panel .kc-feed{min-height:0!important;overscroll-behavior:contain}
+     @media(max-width:760px){
+       #global-chat-panel .kc-app{grid-template-columns:58px minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
+       #global-chat-panel .kc-sidebar{grid-column:1!important;grid-row:1!important;min-height:0!important;overflow-y:auto!important}
+       #global-chat-panel .kc-main{grid-column:2!important;grid-row:1!important}
+       #global-chat-panel .kc-online{display:none!important}
+       #global-chat-panel .kc-toolbar{max-height:34vh;overflow-y:auto;overscroll-behavior:contain}
+       #global-chat-panel .kc-feed{flex:1 1 0!important}
+     }
+     @media(max-width:420px){
+       #global-chat-panel .kc-app{grid-template-columns:48px minmax(0,1fr)!important}
+       #global-chat-panel .kc-sidebar{padding-inline:3px!important}
+       #global-chat-panel .kc-channel{width:38px!important;min-width:38px!important}
+       #global-chat-panel .kc-toolbar{max-height:38vh;padding:7px!important}
+       #global-chat-panel .kc-topic{margin:7px!important}
+       #global-chat-panel .kc-compose{margin-inline:5px!important}
+     }
+     /* Keep the full-screen chat, but size its controls and spacing to fit. */
+     #global-chat-panel .kc-app{grid-template-columns:minmax(190px,220px) minmax(0,1fr) minmax(175px,210px)!important}
+     #global-chat-panel .kc-sidebar{padding:15px 10px!important}
+     #global-chat-panel .kc-channel{min-height:38px!important;padding-inline:10px!important;font-size:12px!important}
+     #global-chat-panel .kc-toolbar{min-height:0!important;max-height:32vh!important;padding:10px 14px!important;gap:7px!important}
+     #global-chat-panel .kc-channel-heading strong{font-size:15px!important}
+     #global-chat-panel .kc-actions{gap:6px!important;padding:5px 0 2px!important}
+     #global-chat-panel .kc-actions input{height:34px!important;font-size:12px!important}
+     #global-chat-panel .kc-actions button{min-height:32px!important;padding:6px 9px!important;font-size:11px!important}
+     #global-chat-panel .kc-connection-state{padding:2px 14px!important;font-size:10px!important}
+     #global-chat-panel .kc-topic{margin:10px 14px 0!important;padding:9px 11px!important;font-size:11px!important}
+     #global-chat-panel .kc-feed{padding:13px 14px 10px!important}
+     #global-chat-panel .kc-message{gap:10px!important;margin-bottom:8px!important;padding:9px 11px!important}
+     #global-chat-panel .kc-message-avatar{width:36px!important;height:36px!important;flex-basis:36px!important}
+     #global-chat-panel .kc-message-text{font-size:13px!important;line-height:1.5!important}
+     #global-chat-panel .kc-compose{min-height:46px!important;gap:5px!important;margin:5px 14px 0!important;padding:6px 8px!important}
+     #global-chat-panel .kc-compose-tool{width:31px!important;height:32px!important;font-size:15px!important}
+     #global-chat-panel .kc-compose .kc-attach{width:32px!important;height:32px!important;font-size:15px!important}
+     #global-chat-panel .kc-compose input[type=text]{font-size:12px!important}
+     #global-chat-panel .kc-compose .kc-send{min-width:58px!important;min-height:32px!important;padding:0 9px!important;font-size:11px!important}
+     #global-chat-panel .kc-footnote{padding:7px 12px 9px!important;font-size:9px!important}
+     #global-chat-panel .kc-online{padding:16px 11px!important}
+     @media(max-width:760px){
+       #global-chat-panel .kc-app{grid-template-columns:52px minmax(0,1fr)!important}
+       #global-chat-panel .kc-toolbar{max-height:34vh!important;padding:8px!important}
+       #global-chat-panel .kc-topic{margin:8px!important}
+       #global-chat-panel .kc-feed{padding:10px 8px!important}
+       #global-chat-panel .kc-message{padding:8px 6px!important}
+       #global-chat-panel .kc-compose{margin:5px 7px 0!important}
+       #global-chat-panel .kc-connection-state{padding-inline:8px!important}
+     }
+     @media(max-width:420px){
+       #global-chat-panel .kc-toolbar{max-height:36vh!important;padding:6px!important}
+       #global-chat-panel .kc-actions{gap:4px!important}
+       #global-chat-panel .kc-actions button{min-height:30px!important;padding:5px 7px!important;font-size:10px!important}
+       #global-chat-panel .kc-topic{margin:6px!important}
+       #global-chat-panel .kc-compose{margin-inline:4px!important}
+       #global-chat-panel .kc-footnote{font-size:8px!important}
+     }
+   </style>
   <script>
     (() => {
       const q = selector => document.querySelector(selector);
@@ -6619,6 +6951,13 @@ ducky-clicker\tI_am_me\t609450`;
         if (hint && !hint.textContent.startsWith('✦')) hint.textContent = statusInput.value.trim() || (currentProfileName() ? 'Your local profile' : 'Set up your profile');
         const chatHint = q('#kc-profile small');
         if (chatHint) chatHint.textContent = statusInput.value.trim() || 'Online · profile';
+      });
+      const bioInput = q('#profile-bio-input');
+      if (bioInput) bioInput.value = storageRead('kitsune-chat-bio', '');
+      bioInput?.addEventListener('input', () => {
+        const bio = bioInput.value.trim().slice(0, 240);
+        storageWrite('kitsune-chat-bio', bio);
+        window.dispatchEvent(new Event('kitsune-profile-updated'));
       });
       q('#open-profile')?.addEventListener('click', () => { if (statusInput) statusInput.value = storageRead('kitsune-profile-status', ''); });
 
@@ -7548,7 +7887,7 @@ ducky-clicker\tI_am_me\t609450`;
       for (let i = 0; i < 38; i += 1) {
         const flake = document.createElement('span');
         flake.className = 'stark-snowflake';
-        flake.textContent = i % 3 === 0 ? '❄' : '😭';
+        flake.textContent = i % 3 === 0 ? '❄' : '✦';
         flake.style.setProperty('--snow-x', (Math.random() * 100).toFixed(2) + '%');
         flake.style.setProperty('--snow-size', (8 + Math.random() * 12).toFixed(1) + 'px');
         flake.style.setProperty('--snow-time', (12 + Math.random() * 15).toFixed(1) + 's');
@@ -7594,5 +7933,92 @@ ducky-clicker\tI_am_me\t609450`;
       }, true);
     });
   </script>
-</body>
-</html>
+  <style>
+    /* Keep pack cosmetics visible above the chat's base monochrome styling. */
+    .kc-message-head strong.fx-sakura,.kc-message-head strong.fx-toxicglow,.kc-message-head strong.fx-cyanpulse,.kc-message-head strong.fx-quantum{animation-duration:1.6s}
+    .kc-message-head strong.fx-sakura{color:#f9a8d4;text-shadow:0 0 8px #ec489966}
+    .kc-message-head strong.fx-toxicglow{color:#bef264;text-shadow:0 0 8px #84cc1688}
+    .kc-message-head strong.fx-cyanpulse{color:#67e8f9;text-shadow:0 0 8px #22d3ee99}
+    .kc-message-head strong.fx-molten,.kc-message-head strong.fx-holo,.kc-message-head strong.fx-blaugrana,.kc-message-head strong.fx-borealis{color:transparent;background-clip:text;-webkit-background-clip:text}
+    .kc-message-head .kc-message-cosmetic.tag{padding:3px 9px;border:1px solid currentColor;border-radius:999px;background-color:#111;font-size:10px;font-weight:800}
+    .profile-shop-title.fx-molten,.profile-shop-title.fx-holo,.profile-shop-title.fx-blaugrana,.profile-shop-title.fx-borealis{color:transparent!important;background-clip:text;-webkit-background-clip:text}
+    .profile-shop-title.fx-sakura{color:#f9a8d4!important}.profile-shop-title.fx-toxicglow{color:#bef264!important}.profile-shop-title.fx-cyanpulse{color:#67e8f9!important}
+         .kc-message-avatar.pack-ring{outline-offset:3px}
+
+     /* Keep the chat and roster inside the viewport; banners span only their card. */
+     html,body{width:100%;max-width:100%;overflow-x:hidden}
+     #global-chat-panel.open{width:100vw!important;max-width:100vw!important;overflow:hidden!important}
+     #global-chat-panel .global-chat-card.global-chat-embed,
+     #global-chat-panel .chat-embed-frame:not(iframe){width:100%!important;max-width:100%!important;min-width:0!important;overflow:hidden!important}
+     #global-chat-panel .kc-app{
+       display:grid!important;
+       grid-template-columns:minmax(160px,190px) minmax(0,1fr) minmax(160px,200px)!important;
+       grid-template-rows:minmax(0,1fr)!important;
+       width:100%!important;max-width:100%!important;min-width:0!important;height:100%!important;
+       overflow:hidden!important;box-sizing:border-box!important
+     }
+     #global-chat-panel .kc-sidebar,#global-chat-panel .kc-main,#global-chat-panel .kc-online{
+       min-width:0!important;max-width:100%!important;min-height:0!important;box-sizing:border-box!important
+     }
+     #global-chat-panel .kc-sidebar{grid-column:1!important;grid-row:1!important;overflow-x:hidden!important;overflow-y:auto!important}
+     #global-chat-panel .kc-main{grid-column:2!important;grid-row:1!important;width:100%!important;overflow:hidden!important}
+     #global-chat-panel .kc-online{grid-column:3!important;grid-row:1!important;display:block!important;width:100%!important;overflow-x:hidden!important;overflow-y:auto!important}
+     #global-chat-panel .kc-online-list{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:6px!important;min-width:0!important;max-width:100%!important}
+     #global-chat-panel .kc-online-member{
+       display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:0!important;
+       width:100%!important;min-width:0!important;max-width:100%!important;margin:0!important;
+       padding:8px!important;overflow:hidden!important;box-sizing:border-box!important
+     }
+     #global-chat-panel .kc-online-identity{display:flex;align-items:center;gap:9px;width:100%;min-width:0;max-width:100%;overflow:hidden}
+     #global-chat-panel .kc-online-identity>.kc-avatar{width:32px!important;height:32px!important;flex:0 0 32px!important}
+     #global-chat-panel .kc-online-copy{flex:1 1 0!important;width:0;min-width:0!important;max-width:100%;overflow:hidden}
+     #global-chat-panel .kc-online-member-heading{display:flex;align-items:center;gap:4px;width:100%;min-width:0;max-width:100%;overflow:hidden}
+     #global-chat-panel .kc-online-member-heading>strong{display:block;min-width:0!important;flex:1 1 0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+     #global-chat-panel .kc-online-member-heading .kc-member-cosmetic{min-width:0;max-width:40%;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+     #global-chat-panel .kc-member-id,#global-chat-panel .kc-member-details{width:100%;min-width:0;max-width:100%;overflow:hidden}
+     #global-chat-panel .kc-member-details{display:flex;align-items:center;justify-content:space-between;gap:4px}
+     #global-chat-panel .kc-member-stars{min-width:0;flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+     #global-chat-panel .kc-member-status{flex:0 0 auto;white-space:nowrap}
+     #global-chat-panel .kc-online-banner{display:block;width:100%;max-width:100%;height:42px;min-width:0;margin:8px 0 0;overflow:hidden;border:0;border-radius:7px;background:#171719}
+     #global-chat-panel .kc-online-banner[hidden]{display:none!important}
+     #global-chat-panel .kc-online-banner-image{display:block;width:100%;max-width:100%;height:100%;object-fit:cover;border-radius:inherit}
+     #global-chat-panel .kc-feed,#global-chat-panel .kc-message-list{min-width:0;max-width:100%;overflow-x:hidden;overflow-y:auto}
+     #global-chat-panel .kc-compose{width:auto;max-width:100%;min-width:0}
+     #global-chat-panel .kc-compose input[type=text]{min-width:0;max-width:100%;flex:1 1 0}
+     @media(max-width:760px){
+       #global-chat-panel .kc-app{grid-template-columns:52px minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
+       #global-chat-panel .kc-sidebar{grid-column:1!important;grid-row:1!important;padding-inline:4px!important}
+       #global-chat-panel .kc-main{grid-column:2!important;grid-row:1!important}
+       #global-chat-panel .kc-online{display:none!important}
+       #global-chat-panel .kc-toolbar{max-width:100%;overflow-x:hidden}
+     }
+     @media(max-width:420px){
+       #global-chat-panel .kc-app{grid-template-columns:46px minmax(0,1fr)!important}
+       #global-chat-panel .kc-sidebar{padding-inline:3px!important}
+       #global-chat-panel .kc-channel{width:38px!important;min-width:0!important;max-width:100%!important}
+       #global-chat-panel .kc-compose{gap:3px!important;padding-inline:4px!important}
+       #global-chat-panel .kc-compose-tool{width:28px!important;flex:0 0 28px!important}
+       #global-chat-panel .kc-compose .kc-attach{width:28px!important;flex:0 0 28px!important}
+       #global-chat-panel .kc-compose .kc-send{min-width:44px!important;flex:0 0 auto!important;padding-inline:7px!important}
+     }
+        /* Member profile cards stay inside the chat app and reuse the existing compact roster. */
+     #global-chat-panel .kc-online-member{cursor:pointer}
+     #global-chat-panel .kc-online-member:focus-visible{outline:2px solid #e5e5e8;outline-offset:2px}
+     .kc-member-card-overlay{position:absolute;z-index:125;inset:0;display:grid;place-items:center;padding:16px;background:#000b;backdrop-filter:blur(8px)}
+     .kc-member-card-overlay[hidden]{display:none!important}
+     .kc-member-card{position:relative;width:min(390px,100%);padding:22px;border:1px solid #3b3b40;border-radius:16px;color:#eee;background:#151517;box-shadow:0 20px 70px #000c}
+     .kc-member-card-close{position:absolute;top:10px;right:10px;width:30px;height:30px;border:1px solid #ffffff20;border-radius:8px;color:#eee;background:#ffffff08;font-size:20px;cursor:pointer}
+     .kc-member-card-identity{display:flex;align-items:center;gap:12px;padding-right:30px}
+     .kc-member-card-avatar{width:48px;height:48px;flex:0 0 48px;font-size:16px}
+     .kc-member-card-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+     .kc-member-card-heading{min-width:0}.kc-member-card-heading h2{margin:0;overflow:hidden;font-size:18px;text-overflow:ellipsis;white-space:nowrap}.kc-member-card-status{display:block;margin-top:4px;color:#9bdda9;font-size:12px}
+     .kc-member-card-bio{margin:16px 0;color:#d0cfd4;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+     .kc-member-card-facts{display:grid;gap:9px;margin:0;padding:13px;border:1px solid #ffffff12;border-radius:11px;background:#ffffff04}
+     .kc-member-card-facts div{display:grid;grid-template-columns:95px minmax(0,1fr);gap:10px}.kc-member-card-facts dt{color:#929198;font-size:11px}.kc-member-card-facts dd{min-width:0;margin:0;color:#e2e1e5;font-size:12px;overflow-wrap:anywhere}
+     .kc-member-friend-toggle{width:100%;margin-top:14px;padding:10px;border:1px solid #57575e;border-radius:9px;color:#17171a;background:#eeeef0;font:inherit;font-weight:700;cursor:pointer}.kc-member-friend-toggle[hidden]{display:none}
+     .kc-member-card-close:focus-visible,.kc-member-friend-toggle:focus-visible{outline:2px solid #fff;outline-offset:2px}
+     .profile-bio-field textarea{width:100%;min-height:74px;padding:10px;border:1px solid #36363f;border-radius:9px;color:#fff;background:#08080a;font:inherit;resize:vertical}
+     @media(max-width:760px){.kc-member-card-overlay{padding:12px}.kc-member-card{padding:19px}}
+   </style>
+ </body>
+ </html>
