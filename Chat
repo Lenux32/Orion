@@ -1,6 +1,4 @@
 
-itsuki-s-chat-hub (1).html
-100%
 <!doctype html>
 <html lang="en" data-theme="dark">
 <head>
@@ -8,7 +6,7 @@ itsuki-s-chat-hub (1).html
 <script>window.ICH_BUNDLED=true;</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Itsuki's Chat Hub</title>
+<title>stark chat</title>
 <meta name="color-scheme" content="dark light">
 <meta name="ich-build" content="1.4.0 standalone rebuild">
 <!-- v1.10: scripts may only come from this page, Firebase and jsDelivr. (Inline scripts stay allowed: launch.html is one big inline bundle.) -->
