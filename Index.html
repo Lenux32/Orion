@@ -3,7 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Stark — Games</title>
+  <title>Stark — study</title>
+  <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
+  <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
+  <link rel="preconnect" href="https://cdn.pubnub.com" crossorigin>
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <script src="https://cdn.pubnub.com/sdk/javascript/pubnub.8.6.0.js"></script>
   <style>
     :root{color-scheme:dark;--bg:#100707;--panel:#251313;--line:#4d2021;--text:#f4eeee;--muted:#b79c9c;--red:#ff3346}
     *{box-sizing:border-box} body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font:15px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
@@ -1949,8 +1954,8 @@
       <footer class="academy-footer">Local demo profile · no payment or cloud account required</footer>
     </div>
   </section>
-  <header class="browser" aria-label="Browser toolbar"><div class="nav" aria-hidden="true"><svg class="toolbar-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6M9 12h11"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6M4 12h11"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-5L4 8"/><path d="M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2"/><path d="M20 20v-4h-4"/></svg></div><div class="address"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 15 .7 2.3L22 18l-2.3.7L19 21l-.7-2.3L14 18l2.3-.7L19 15Z"/></svg><span>web:games</span><kbd>Ctrl K</kbd><input class="refract-address-input" type="search" placeholder="Search or enter a website" aria-label="Search or enter a website" autocomplete="off"></div><div class="mini-player" id="mini-player" hidden><button class="mini-art-button" id="mini-open-music" type="button" title="Open music library" aria-label="Open music library"><span class="mini-vinyl"><img id="mini-art" alt=""></span></button><button class="mini-track" id="mini-track" type="button" title="Open music library"><strong id="mini-title">Nothing playing</strong><small id="mini-subtitle">Choose a song</small></button><label class="mini-progress" aria-label="Track progress"><span id="mini-current-time">0:00</span><input id="mini-seek" type="range" min="0" max="100" value="0" aria-label="Seek within track"><span id="mini-duration">0:00</span></label><div class="mini-controls"><button class="mini-control" id="mini-previous" type="button" aria-label="Previous track" title="Previous track"><svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 6 9 12l10 6z"/></svg></button><button class="mini-control mini-play" id="mini-play" type="button" aria-label="Play" title="Play"><svg class="music-icon music-icon-filled" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></button><button class="mini-control" id="mini-next" type="button" aria-label="Next track" title="Next track"><svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 6l10 6-10 6z"/></svg></button></div></div><button class="mobile-menu-button" id="mobile-menu-toggle" type="button" aria-label="Open apps menu" aria-expanded="false">☰</button><div class="mobile-menu" id="mobile-menu" aria-label="Apps menu"><button type="button" data-mobile-action="search">⌕ Search</button><button type="button" data-mobile-action="games">🎮 Games</button><button type="button" data-mobile-action="music">♫ Music</button><button type="button" data-mobile-action="ai">✦ AI chat</button><button type="button" data-mobile-action="chat">☏ Global chat</button><button type="button" data-mobile-action="tools">⚒ Tools</button><button type="button" data-mobile-action="settings">⚙ Settings</button><button type="button" data-mobile-action="profile">👤 Profile</button><button type="button" data-mobile-action="partners">♡ Partners</button></div><div class="tools"><button class="toolbar-button" id="open-library-search" type="button" title="Search games and music" aria-label="Search games and music"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></button><button class="toolbar-button" id="open-games-toolbar" type="button" title="Open Games" aria-label="Open Games"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg></button><button class="toolbar-button" id="open-music" type="button" title="Open Music player" aria-label="Open Music player"><svg class="toolbar-icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1014 17V7h4V3h-6z"/></svg></button><button class="toolbar-button" id="open-ai" type="button" title="Open AI chat" aria-label="Open AI chat"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="13" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6M3 12v4M21 12v4"/></svg></button><button class="toolbar-button" id="open-global-chat" type="button" title="Open Global Chat" aria-label="Open Global Chat"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5 8 8 0 0 1-3.3-.7L4 20l1.3-4.1A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg></button><button class="toolbar-button" id="open-notifications" type="button" title="Notifications" aria-label="Open notifications"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="notification-count" id="notification-count" hidden></span><span class="notification-dot" id="notification-dot" aria-hidden="true"></span></button><button class="toolbar-button" id="open-partners" type="button" title="Partners" aria-label="Open Partners"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0M14 15a4.5 4.5 0 0 1 6.5 4"/></svg></button><button id="open-leaderboard" type="button" hidden aria-hidden="true">Open leaderboard</button><button class="toolbar-button" id="open-tools" type="button" title="Tools" aria-label="Open Tools"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18a2.1 2.1 0 0 0 3 3l5.3-5.3a5 5 0 0 0 6.4-6.4l-3 3-3-3 3-3Z"/><path d="m17 7 2-2 2 2-2 2"/></svg></button><button class="toolbar-button" id="open-settings" type="button" title="Settings" aria-label="Settings"><svg class="toolbar-icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none" aria-hidden="true"><path d="m18.4 13 .1-1-.1-1 2-1.5-2-3.5-2.4 1a8 8 0 0 0-1.7-1L14 3h-4l-.4 2.9a8 8 0 0 0-1.7 1l-2.4-1-2 3.5 2 1.5-.1 1 .1 1-2 1.5 2 3.5 2.4-1a8 8 0 0 0 1.7 1L10 21h4l.4-2.9a8 8 0 0 0 1.7-1l2.4 1 2-3.5-2-1.5ZM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/></svg></button><button class="toolbar-button" id="open-profile" type="button" title="Profile" aria-label="Profile"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg></button></div><div class="refract-toolbar-actions"><span class="refract-playtime" id="refract-playtime" aria-live="polite">0 min played</span><button class="refract-toolbar-icon" type="button" aria-label="Bookmark" title="Bookmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></button><button class="refract-toolbar-icon" type="button" aria-label="Menu" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button><button class="refract-sign-in" id="refract-sign-in" type="button">Sign in</button></div></header>
-  <aside class="refract-sidebar" aria-label="Stark navigation"><button class="refract-new-tab" type="button"><span aria-hidden="true">＋</span> New Tab</button><button class="refract-sidebar-collapse" id="refract-sidebar-collapse" type="button" aria-label="Collapse navigation" aria-expanded="true" title="Collapse navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h11"/></svg></button><nav class="refract-side-nav" aria-label="Tabs"><button class="refract-side-item" type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span><span class="refract-tab-close" aria-hidden="true">×</span></button><button class="refract-side-item" type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button></nav><div class="refract-sidebar-spacer"></div>      <nav class="refract-app-nav" aria-label="Apps"><button class="selected" type="button" data-refract-action="music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Music</span></button><button type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span></button><button type="button" data-refract-action="friends"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0M14 15a4.5 4.5 0 0 1 6.5 4"/></svg><span>Friends</span></button><button type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button><button class="refract-add-app" id="refract-add-app" type="button" aria-label="Add an app shortcut" title="Add app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add app</span></button></nav></aside>
+  <header class="browser" aria-label="Browser toolbar"><div class="nav" aria-hidden="true"><svg class="toolbar-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6M9 12h11"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6M4 12h11"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-5L4 8"/><path d="M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2"/><path d="M20 20v-4h-4"/></svg></div><div class="address"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 15 .7 2.3L22 18l-2.3.7L19 21l-.7-2.3L14 18l2.3-.7L19 15Z"/></svg><span>web:games</span><kbd>Ctrl K</kbd><input class="refract-address-input" type="search" placeholder="Search or enter a website" aria-label="Search or enter a website" autocomplete="off"></div><div class="mini-player" id="mini-player" hidden><button class="mini-art-button" id="mini-open-music" type="button" title="Open music library" aria-label="Open music library"><span class="mini-vinyl"><img id="mini-art" alt=""></span></button><button class="mini-track" id="mini-track" type="button" title="Open music library"><strong id="mini-title">Nothing playing</strong><small id="mini-subtitle">Choose a song</small></button><label class="mini-progress" aria-label="Track progress"><span id="mini-current-time">0:00</span><input id="mini-seek" type="range" min="0" max="100" value="0" aria-label="Seek within track"><span id="mini-duration">0:00</span></label><div class="mini-controls"><button class="mini-control" id="mini-previous" type="button" aria-label="Previous track" title="Previous track"><svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 6 9 12l10 6z"/></svg></button><button class="mini-control mini-play" id="mini-play" type="button" aria-label="Play" title="Play"><svg class="music-icon music-icon-filled" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></button><button class="mini-control" id="mini-next" type="button" aria-label="Next track" title="Next track"><svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 6l10 6-10 6z"/></svg></button></div></div><button class="mobile-menu-button" id="mobile-menu-toggle" type="button" aria-label="Open apps menu" aria-expanded="false">☰</button><div class="mobile-menu" id="mobile-menu" aria-label="Apps menu"><button type="button" data-mobile-action="search">⌕ Search</button><button type="button" data-mobile-action="games">🎮 Games</button><button type="button" data-mobile-action="music">♫ Music</button><button type="button" data-mobile-action="ai">✦ AI chat</button><button type="button" data-mobile-action="tools">⚒ Tools</button><button type="button" data-mobile-action="settings">⚙ Settings</button><button type="button" data-mobile-action="profile">👤 Profile</button><button type="button" data-mobile-action="partners">♡ Partners</button></div><div class="tools"><button class="toolbar-button" id="open-library-search" type="button" title="Search games and music" aria-label="Search games and music"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></button><button class="toolbar-button" id="open-games-toolbar" type="button" title="Open Games" aria-label="Open Games"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg></button><button class="toolbar-button" id="open-music" type="button" title="Open Music player" aria-label="Open Music player"><svg class="toolbar-icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1014 17V7h4V3h-6z"/></svg></button><button class="toolbar-button" id="open-ai" type="button" title="Open AI chat" aria-label="Open AI chat"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="13" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6M3 12v4M21 12v4"/></svg></button><button class="toolbar-button" id="open-notifications" type="button" title="Notifications" aria-label="Open notifications"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="notification-count" id="notification-count" hidden></span><span class="notification-dot" id="notification-dot" aria-hidden="true"></span></button><button class="toolbar-button" id="open-partners" type="button" title="Partners" aria-label="Open Partners"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0M14 15a4.5 4.5 0 0 1 6.5 4"/></svg></button><button id="open-leaderboard" type="button" hidden aria-hidden="true">Open leaderboard</button><button class="toolbar-button" id="open-tools" type="button" title="Tools" aria-label="Open Tools"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18a2.1 2.1 0 0 0 3 3l5.3-5.3a5 5 0 0 0 6.4-6.4l-3 3-3-3 3-3Z"/><path d="m17 7 2-2 2 2-2 2"/></svg></button><button class="toolbar-button" id="open-settings" type="button" title="Settings" aria-label="Settings"><svg class="toolbar-icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none" aria-hidden="true"><path d="m18.4 13 .1-1-.1-1 2-1.5-2-3.5-2.4 1a8 8 0 0 0-1.7-1L14 3h-4l-.4 2.9a8 8 0 0 0-1.7 1l-2.4-1-2 3.5 2 1.5-.1 1 .1 1-2 1.5 2 3.5 2.4-1a8 8 0 0 0 1.7 1L10 21h4l.4-2.9a8 8 0 0 0 1.7-1l2.4 1 2-3.5-2-1.5ZM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/></svg></button><button class="toolbar-button" id="open-profile" type="button" title="Profile" aria-label="Profile"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg></button></div><div class="refract-toolbar-actions"><span class="refract-playtime" id="refract-playtime" aria-live="polite">0 min played</span><button class="refract-toolbar-icon" type="button" aria-label="Bookmark" title="Bookmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></button><button class="refract-toolbar-icon" type="button" aria-label="Menu" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button><button class="refract-sign-in" id="refract-sign-in" type="button">Sign in</button></div></header>
+  <aside class="refract-sidebar" aria-label="Stark navigation"><button class="refract-new-tab" type="button"><span aria-hidden="true">＋</span> New Tab</button><button class="refract-sidebar-collapse" id="refract-sidebar-collapse" type="button" aria-label="Collapse navigation" aria-expanded="true" title="Collapse navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h11"/></svg></button><nav class="refract-side-nav" aria-label="Tabs"><button class="refract-side-item" type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span><span class="refract-tab-close" aria-hidden="true">×</span></button><button class="refract-side-item" type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button></nav><div class="refract-sidebar-spacer"></div>      <nav class="refract-app-nav" aria-label="Apps"><button class="selected" type="button" data-refract-action="music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Music</span></button><button type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span></button><button id="refract-chat-button" type="button" aria-label="Open community chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5 8 8 0 0 1-3.3-.7L4 20l1.3-4.1A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg><span>Chat</span></button><button type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button><button class="refract-add-app" id="refract-add-app" type="button" aria-label="Add an app shortcut" title="Add app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add app</span></button></nav></aside>
   <button class="toolbar-reveal" id="toolbar-reveal" type="button" aria-label="Show top toolbar">Show toolbar</button>
   <main>
     <div class="site-background-media" id="site-background-media" aria-hidden="true" hidden><video id="site-background-video" autoplay muted loop playsinline preload="auto"></video><img id="site-background-image" alt=""></div>
@@ -1977,7 +1982,6 @@
         <button class="sidebar-link" type="button" data-sidebar-action="games" aria-label="Education" title="Education"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg></span><span>Education</span></button>
         <button class="sidebar-link" type="button" data-sidebar-action="music" aria-label="Music" title="Music"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path d="M9 8l11-2"/></svg></span><span>Music</span></button>
         <button class="sidebar-link" type="button" data-sidebar-action="proxy" aria-label="Proxy" title="Proxy"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span>Proxy</span></button>
-        <button class="sidebar-link" type="button" data-sidebar-action="chat" aria-label="Chat" title="Chat"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5 8 8 0 0 1-3.3-.7L4 20l1.3-4.1A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg></span><span>Chat</span></button>
         <button class="sidebar-link" type="button" data-sidebar-action="account" aria-label="Account" title="Account"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg></span><span>Account</span></button>
         <button class="sidebar-link" type="button" data-sidebar-action="settings" aria-label="Settings" title="Settings"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 8.25a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5Z"/><path d="m19.1 13.7 1.3 1-1.6 2.8-1.6-.6a7.6 7.6 0 0 1-1.5.9l-.3 1.7h-3.2l-.3-1.7a7.6 7.6 0 0 1-1.5-.9l-1.6.6-1.6-2.8 1.3-1a7.2 7.2 0 0 1 0-1.8l-1.3-1 1.6-2.8 1.6.6a7.6 7.6 0 0 1 1.5-.9l.3-1.7h3.2l.3 1.7a7.6 7.6 0 0 1 1.5.9l1.6-.6 1.6 2.8-1.3 1a7.2 7.2 0 0 1 0 1.8Z"/></svg></span><span>Settings</span></button>
       </nav>
@@ -2126,35 +2130,6 @@
         <p class="profile-status" id="profile-status" role="status" aria-live="polite"></p>
       </div>
     </section>
-    <section class="global-chat-panel" id="global-chat-panel" aria-label="Global chat" aria-hidden="true">
-      <a class="chat-panic-button" href="https://classroom.google.com/h/st" aria-label="Panic button — go to Google Classroom">Panic</a>
-      <div class="global-chat-card global-chat-embed">
-        <iframe class="chat-embed-frame" id="remote-chat-frame" title="Stark community chat" loading="lazy" sandbox="allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation" hidden></iframe>
-        <header class="global-chat-head"><div><h2>Global Chat</h2><p>Community chat · profile, shop, and channels</p></div><button class="global-chat-close" id="global-chat-close" type="button">Close</button></header>
-        <div class="chat-embed-frame">
-          <div class="kc-app">
-            <aside class="kc-sidebar" aria-label="Chat channels">
-              <div class="kc-sidebar-head"><span class="kc-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2h9A3.5 3.5 0 0 1 20 5.5v7a3.5 3.5 0 0 1-3.5 3.5H11l-5.5 4v-4.4A3.5 3.5 0 0 1 4 12.5z"/><path d="M8 9h.01M12 9h.01M16 9h.01"/></svg></span><div><strong>Community chat</strong><small>Stark</small></div><button id="kc-close" type="button" aria-label="Close chat">×</button></div>
-              <div class="kc-section-title">CHATROOMS <button id="kc-add-channel" type="button" aria-label="Create channel">＋</button></div>
-              <nav id="kc-channels" class="kc-channels" aria-label="Chatrooms"></nav>
-              <button class="kc-profile-button" id="kc-profile" type="button"><span class="kc-avatar" id="kc-avatar">狐</span><span><strong id="kc-profile-name">Guest</strong><small>Online · profile</small></span><span class="kc-profile-edit" aria-hidden="true">⚙</span></button>
-              <button class="kc-shop-open" id="kc-shop-open" type="button">✦ Open the community cosmetics shop</button>
-            </aside>
-            <section class="kc-main" aria-label="Chat">
-              <header class="kc-toolbar"><div class="kc-channel-heading"><span class="kc-hash">#</span><div><strong id="kc-channel-title">global-chat</strong><small id="kc-channel-description">A little bit of everything. Be kind, stay curious.</small></div><svg id="kc-lock" class="kc-lock" viewBox="0 0 16 16" aria-label="Read-only channel" hidden><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2M3.5 7h9v7h-9z"/><path d="M8 9.5v2"/></svg></div><span class="kc-connection-state" id="kc-connection-state" role="status" aria-live="polite">Connecting to live chat…</span><div class="kc-actions"><input id="kc-search" type="search" aria-label="Search chat messages" placeholder="⌕ Search"><button id="kc-clear" type="button" title="Clear this channel on this device and notify connected users">Clear channel</button><button class="kc-voice-button" id="kc-voice" type="button" aria-pressed="false">Join voice call</button><button class="kc-voice-button" id="kc-mute" type="button" aria-pressed="false" disabled>Mute microphone</button><button class="kc-voice-button" id="kc-video" type="button" aria-pressed="false" disabled>Start video</button><span class="kc-voice-status" id="kc-voice-status" role="status" aria-live="polite">Voice off</span></div></header>
-              <div class="kc-call-stage" id="kc-call-stage" hidden aria-label="Video call participants"><div class="kc-call-local"><video id="kc-local-video" autoplay playsinline muted></video><span>You</span></div><div class="kc-call-remote" id="kc-call-remote"></div></div>
-              <div class="kc-topic" id="kc-topic"><span class="kc-topic-dot"></span><span>Welcome! Be kind, keep it friendly, and enjoy your time here.</span></div>
-              <div class="kc-feed" id="kc-feed" aria-live="polite"><div id="kc-message-list"></div></div>
-              <form class="kc-compose" id="kc-form"><button class="kc-compose-tool" id="kc-emoji" type="button" aria-label="Add an emoji" title="Add an emoji">😊</button><button class="kc-compose-tool" id="kc-star" type="button" aria-label="Add a star" title="Add a star">🌟</button><button class="kc-attach" id="kc-attach" type="button" aria-label="Attach image" title="Attach image">🖼</button><input id="kc-image" type="file" accept="image/*" hidden><span id="kc-image-name" class="kc-image-name"></span><input id="kc-input" type="text" maxlength="1500" autocomplete="off" placeholder="Message… type @ to ping" aria-label="Write a message"><button class="kc-send" type="submit" aria-label="Send message">Send</button></form>
-              <div class="kc-footnote">Messages are shared live when connected. #rules is read-only. Try /games for coin games.</div>
-              <div id="kc-voice-audio" hidden></div>
-            </section>
-                         <aside class="kc-online" aria-label="Community members"><section class="kc-member-section kc-staff-section"><div class="kc-online-title">🛡️ COMMUNITY TEAM</div><div class="kc-role-group"><strong>Owners <span>2</span></strong><div class="kc-role-member"><i>Ｓ</i> Stark_1</div><div class="kc-role-member"><i>Ｖ</i> VUS</div></div><div class="kc-role-group"><strong>Co-Owners</strong><div class="kc-role-member"><i>Ｂ</i> Black man</div></div><div class="kc-role-group"><strong>Admins</strong><small class="kc-role-empty">No admins listed</small></div></section><section class="kc-member-section"><div class="kc-online-title"><span class="kc-member-dot"></span> ONLINE <span id="kc-online-count">0</span></div><div id="kc-online-list" class="kc-online-list"><p>Connecting to chat…</p></div></section><section class="kc-member-section kc-offline-section"><div class="kc-online-title"><span class="kc-member-dot offline-dot"></span> OFFLINE <span id="kc-offline-count">0</span></div><div id="kc-offline-list" class="kc-online-list"></div></section></aside>
-          </div>
-          <div id="kc-toast" class="kc-toast" role="status" aria-live="polite"></div>
-        </div>
-      </div>
-    </section>
     <section class="partners-panel" id="partners-panel" aria-label="Partners" aria-hidden="true">
       <div class="partners-inner">
         <header class="partners-head"><div><h2>Our Partners</h2><p>Good things are better together.</p></div><button class="partners-close" id="partners-close" type="button">Close</button></header>
@@ -2218,6 +2193,17 @@
       <div class="music-playerbar"><div class="music-legacy-controls"><div class="music-now" id="music-now">Nothing playing<small>Pick a track to start</small></div><audio id="music-audio" preload="metadata"></audio><div class="music-extra-controls"><button class="music-control" id="music-previous" type="button" aria-label="Previous track" title="Previous track"><svg class="music-icon" viewBox="0 0 24 24"><path d="M6 5v14M19 6 9 12l10 6z"/></svg></button><button class="music-control" id="music-next" type="button" aria-label="Next track" title="Next track"><svg class="music-icon" viewBox="0 0 24 24"><path d="M18 5v14M5 6l10 6-10 6z"/></svg></button><button class="music-control" id="music-shuffle" type="button" aria-label="Toggle shuffle" aria-pressed="false">Shuffle</button><button class="music-control" id="music-repeat" type="button" aria-label="Toggle repeat" aria-pressed="false">Repeat</button><button class="music-control" id="music-save-track" type="button"><span id="music-save-label">Save</span></button><input id="music-volume" type="range" min="0" max="1" step="0.05" value="1"></div></div><div class="music-player-center"><div class="music-ui-transport"><button id="music-ui-shuffle" type="button" aria-label="Shuffle"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M4 4l5 5m4 4 8 8"/></svg></button><button id="music-ui-previous" type="button" aria-label="Previous track"><svg viewBox="0 0 24 24"><path d="M6 5v14M19 6 9 12l10 6z"/></svg></button><button class="music-ui-play" id="music-ui-play" type="button" aria-label="Play"><svg viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></svg></button><button id="music-ui-next" type="button" aria-label="Next track"><svg viewBox="0 0 24 24"><path d="M18 5v14M5 6l10 6-10 6z"/></svg></button><button id="music-ui-repeat" type="button" aria-label="Repeat"><svg viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg></button></div><div class="music-ui-progress"><span id="music-ui-current">0:00</span><input id="music-ui-seek" type="range" min="0" max="100" value="0" aria-label="Track progress"><span id="music-ui-duration">0:00</span></div></div><div class="music-ui-extra"><button type="button" aria-label="Lyrics"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 9h11M4 13h16M4 17h11"/></svg></button><button type="button" aria-label="Audio output"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h10M9 9h6"/></svg></button><button type="button" aria-label="Queue"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button><button type="button" aria-label="Volume"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7m3-10a9 9 0 0 1 0 13"/></svg></button><input class="music-ui-volume" id="music-ui-volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume"></div></div>
     </section>
     <section class="ai-panel" id="ai-panel" aria-label="AI chat" aria-hidden="true"><aside class="ai-sidebar"><button class="ai-new-chat" id="ai-new-chat" type="button">＋ New chat</button><label class="ai-history-title" for="ai-history-search">Search chats</label><input class="ai-history-search" id="ai-history-search" type="search" placeholder="Search chats…" aria-label="Search chats"><div class="ai-history-title">Recent chats</div><nav class="ai-history" id="ai-history" aria-label="Recent chats"></nav><div class="ai-sidebar-settings"><label for="ai-temperature">Temperature <output id="ai-temperature-value">0.7</output></label><input id="ai-temperature" type="range" min="0" max="2" step="0.1" value="0.7"><label class="ai-key-label" for="ai-api-key">Groq API key</label><input class="ai-api-key" id="ai-api-key" type="password" autocomplete="off" placeholder="Enter your Groq key"><button class="ai-key-save" id="ai-key-save" type="button">Save key on this device</button><small class="ai-key-status" id="ai-key-status" role="status" aria-live="polite"></small></div></aside><div class="ai-main"><div class="ai-head"><div class="ai-brand"><span class="ai-brand-copy"><strong id="ai-greeting-title">Good day!</strong></span></div><button class="ai-close" id="ai-close" type="button">Close</button></div><div class="ai-messages" id="ai-messages" aria-live="polite"><section class="ai-welcome" id="ai-welcome"><h2 id="ai-welcome-message">How can I help you today?</h2><p>Choose a suggestion or ask anything.</p><div class="ai-welcome-prompts" id="ai-welcome-prompts"><button type="button">Solve math</button><button type="button">Write</button><button type="button">Explain</button><button type="button">Code</button></div></section></div><p class="ai-session-empty" id="ai-session-empty" hidden>Start a new chat or choose a recent chat.</p><div class="ai-attachments" id="ai-attachments" aria-label="Image attachments"></div><form class="ai-compose" id="ai-form"><input id="ai-image-input" type="file" accept="image/*" multiple hidden><button class="ai-attach" id="ai-attach" type="button" aria-label="Attach images">＋ Image</button><textarea id="ai-input" rows="1" placeholder="Message the AI…" aria-label="Message the AI"></textarea><button class="ai-send" id="ai-send" type="submit">Send</button></form></div></section>
+    <section class="global-chat-panel" id="global-chat-panel" aria-label="Community chat" aria-hidden="true">
+      <div class="global-chat-card global-chat-embed" style="position:relative;width:100%;height:100%;min-height:0;overflow:hidden;background:#080809">
+        <div id="remote-chat-loading" role="status" aria-live="polite" style="position:absolute;z-index:2;inset:0;display:grid;place-content:center;gap:12px;padding:24px;background:#080809;color:#eee;text-align:center">
+          <strong id="remote-chat-loading-title">Loading community chat…</strong>
+          <span id="remote-chat-loading-message">Fetching the chat from GitHub.</span>
+          <button id="remote-chat-retry" type="button" hidden style="justify-self:center;padding:8px 12px;border:1px solid #555;border-radius:8px;color:#fff;background:#222;cursor:pointer">Try again</button>
+        </div>
+        <iframe class="chat-embed-frame" id="remote-chat-frame" title="Community chat" allow="camera; microphone; clipboard-read; clipboard-write; fullscreen" referrerpolicy="no-referrer" hidden></iframe>
+        <button class="remote-chat-close" id="global-chat-close" type="button" aria-label="Close community chat" title="Close chat" style="position:absolute;z-index:4;top:10px;right:10px;width:36px;height:36px;border:1px solid #ffffff30;border-radius:10px;color:#fff;background:#111c;font-size:22px;cursor:pointer">×</button>
+      </div>
+    </section>
     <section class="library-search-overlay" id="library-search-overlay" aria-label="Search games and music" aria-hidden="true" hidden>
       <div class="library-search-dialog" role="dialog" aria-modal="true" aria-labelledby="library-search-title">
         <header class="library-search-head"><div><h2 id="library-search-title">Search your library</h2><p>Find a game or a track.</p></div><button class="library-search-close" id="library-search-close" type="button" aria-label="Close search">×</button></header>
@@ -3086,7 +3072,7 @@
     const settingsPanel = document.querySelector('#settings-panel');
     const settingsStatus = document.querySelector('#settings-status');
     function closeAllPanels() {
-      document.querySelectorAll('.settings-panel, .profile-panel, .global-chat-panel, .partners-panel, .leaderboard-panel, .toolbox-panel, .games-panel, .game-player, .music-panel, .ai-panel, .proxy-panel').forEach(panel => {
+      document.querySelectorAll('.settings-panel, .profile-panel, .partners-panel, .leaderboard-panel, .toolbox-panel, .games-panel, .game-player, .music-panel, .ai-panel, .proxy-panel, .global-chat-panel').forEach(panel => {
         panel.classList.remove('open');
         panel.setAttribute('aria-hidden', 'true');
       });
@@ -3426,12 +3412,6 @@
       try {
         const image = await prepareProfileImage(file);
         localStorage.setItem(key, image);
-        try {
-          const chatState = JSON.parse(localStorage.getItem('violet-community-v1') || '{}');
-          chatState.profile = Object.assign({}, chatState.profile || {});
-          chatState.profile[key === 'kitsune-profile-avatar' ? 'avatar' : 'banner'] = image;
-          localStorage.setItem('violet-community-v1', JSON.stringify(chatState));
-        } catch (error) { /* The Stark profile image remains saved even if chat storage is full. */ }
         updateSidebarProfile();
         window.dispatchEvent(new Event('kitsune-profile-updated'));
         status.textContent = label + ' saved on this device.';
@@ -3442,24 +3422,10 @@
     document.querySelector('#profile-avatar-file').addEventListener('change', event => {
       saveProfileImage(event.currentTarget, 'kitsune-profile-avatar', 'Profile picture');
     });
-    document.querySelector('#profile-banner-file').addEventListener('change', event => {
+          document.querySelector('#profile-banner-file').addEventListener('change', event => {
       saveProfileImage(event.currentTarget, 'kitsune-profile-banner', 'Profile banner');
     });
 
-    const globalChatPanel = document.querySelector('#global-chat-panel');
-    document.querySelector('#open-global-chat').addEventListener('click', () => {
-      closeAllPanels();
-      ['#updates-overlay', '#notifications-overlay'].forEach(selector => {
-        const overlay = document.querySelector(selector);
-        if (overlay) { overlay.hidden = true; overlay.setAttribute('aria-hidden', 'true'); }
-      });
-      globalChatPanel.classList.add('open');
-      globalChatPanel.setAttribute('aria-hidden', 'false');
-    });
-    document.querySelector('#global-chat-close').addEventListener('click', () => {
-      globalChatPanel.classList.remove('open');
-      globalChatPanel.setAttribute('aria-hidden', 'true');
-    });
     document.querySelectorAll('[data-launch]').forEach(button => button.addEventListener('click', () => {
       const title = button.dataset.launch === 'class2' ? 'Class2' : button.dataset.launch === 'class3' ? 'Class3' : '';
       launchPage(button.dataset.launch === 'blob' ? 'blob' : 'blank', title);
@@ -4426,7 +4392,7 @@ ducky-clicker\tI_am_me\t609450`;
       if (playableGames.length) openGame(playableGames[Math.floor(Math.random() * playableGames.length)]);
     });
     document.querySelectorAll('[data-side-action]').forEach(button => button.addEventListener('click', () => {
-      const targets = { games: '#open-games-toolbar', music: '#open-music', ai: '#open-ai', tools: '#open-tools', chat: '#open-global-chat', scores: '#open-leaderboard' };
+              const targets = { games: '#open-games-toolbar', music: '#open-music', ai: '#open-ai', tools: '#open-tools', scores: '#open-leaderboard', chat: '#refract-chat-button' };
       document.querySelector(targets[button.dataset.sideAction])?.click();
     }));
     document.querySelector('#side-profile').addEventListener('click', () => document.querySelector('#open-profile').click());
@@ -5246,8 +5212,7 @@ ducky-clicker\tI_am_me\t609450`;
       }).catch(() => {});
     }
   </script>
-  <script src="https://cdn.pubnub.com/sdk/javascript/pubnub.8.6.0.js"></script>
-  <script>
+  <script type="text/plain">
     (() => {
       const storageKey = 'violet-community-v1';
              const baseChannels = ['rules', 'announcements', 'updates', 'global-chat', 'economy', 'suggestions-and-bugs', 'links', 'vip', 'dms', '3458', 'cosmetics', 'pets', 'achievements', 'season-pass', 'quests', 'market', 'boards', 'polls', 'reports', 'clans', 'play'];
@@ -6033,7 +5998,7 @@ ducky-clicker\tI_am_me\t609450`;
         setChatConnectionState('Connecting to live chat…');
         if (!window.PubNub) { setChatConnectionState('Live chat unavailable · SDK failed to load', 'error'); renderOnline(); toast('Live chat is unavailable; local chat is ready.'); return; }
         try {
-          pubnub = new PubNub({ publishKey: 'pub-c-0226722f-5c52-4400-b1ab-c8cdc43c2e0f', subscribeKey: 'sub-c-aa80fb72-2359-4a21-a183-06f466d0b700', userId: state.userId });
+          pubnub = new PubNub({ publishKey: 'pub-c-352f0952-76c3-40fd-8216-69cb1c049387', subscribeKey: 'sub-c-04b2f592-d6e3-4cca-af1b-53af3806ea59', userId: state.userId });
           pubnub.addListener({
             message: event => receive(event.message),
             presence: event => {
@@ -6692,7 +6657,7 @@ ducky-clicker\tI_am_me\t609450`;
         const open = mobileMenu.classList.toggle('open');
         mobileToggle.setAttribute('aria-expanded', String(open));
       });
-      const mobileActions = { search: '#open-library-search', games: '#open-games-toolbar', music: '#open-music', ai: '#open-ai', chat: '#open-global-chat', tools: '#open-tools', settings: '#open-settings', profile: '#open-profile', partners: '#open-partners' };
+      const mobileActions = { search: '#open-library-search', games: '#open-games-toolbar', music: '#open-music', ai: '#open-ai', tools: '#open-tools', settings: '#open-settings', profile: '#open-profile', partners: '#open-partners' };
       mobileMenu?.addEventListener('click', event => {
         const action = event.target.closest('[data-mobile-action]')?.dataset.mobileAction;
         if (action) { mobileMenu.classList.remove('open'); mobileToggle.setAttribute('aria-expanded', 'false'); q(mobileActions[action])?.click(); }
@@ -6883,95 +6848,8 @@ ducky-clicker\tI_am_me\t609450`;
         if (minutes) { sleepTimer = setTimeout(() => { musicAudio.pause(); musicStatus.textContent = 'Sleep timer paused playback.'; event.target.value = '0'; }, minutes * 60000); musicStatus.textContent = 'Sleep timer set for ' + minutes + ' minutes.'; }
       });
 
-      // Chat reactions, date separators, unread channel badges, and local profile status.
-      const channelUnread = storageRead('kitsune-channel-unread', {});
-      function paintUnreadChannels() {
-        document.querySelectorAll('#kc-channels .kc-channel').forEach(button => {
-          let badge = button.querySelector('.kc-channel-unread');
-          if (!badge) { badge = document.createElement('span'); badge.className = 'kc-channel-unread'; badge.hidden = true; button.append(badge); }
-          const count = Number(channelUnread[button.dataset.channel] || 0);
-          badge.hidden = !count; badge.textContent = count > 99 ? '99+' : String(count);
-        });
-      }
-      const originalNotify = window.kitsuneNotifyChatMessage;
-      window.kitsuneNotifyChatMessage = message => {
-        const currentChannel = q('#kc-channel-title')?.textContent;
-        if (message?.channel && message.channel !== currentChannel) { channelUnread[message.channel] = (channelUnread[message.channel] || 0) + 1; storageWrite('kitsune-channel-unread', channelUnread); paintUnreadChannels(); }
-        originalNotify?.(message);
-      };
-      q('#kc-channels')?.addEventListener('click', event => {
-        const channel = event.target.closest('.kc-channel')?.dataset.channel;
-        if (channel) { channelUnread[channel] = 0; storageWrite('kitsune-channel-unread', channelUnread); setTimeout(paintUnreadChannels, 0); }
-      });
-      const reactions = storageRead('kitsune-chat-reactions', {});
-      const reactionObserver = new MutationObserver(() => {
-        const list = q('#kc-message-list');
-        if (!list) return;
-        list.querySelectorAll('.kc-message').forEach((article, index) => {
-          const time = article.querySelector('time');
-          if (time) {
-            const date = new Date(time.dateTime);
-            time.title = date.toLocaleDateString([], { year: 'numeric', month: 'long', day: 'numeric' });
-            article.dataset.messageDate = date.toLocaleDateString();
-            const previous = article.previousElementSibling;
-            if (previous?.classList.contains('kc-date-extra')) return;
-            const previousArticle = previous?.classList.contains('kc-message') ? previous : previous?.previousElementSibling;
-            if (!previousArticle || previousArticle.dataset.messageDate !== article.dataset.messageDate) {
-              const divider = document.createElement('div'); divider.className = 'kc-date kc-date-extra'; divider.textContent = date.toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric' }); article.before(divider);
-            }
-          }
-          if (article.querySelector('.kc-reactions')) return;
-          const messageText = article.querySelector('.kc-message-text')?.textContent || '';
-          const messageName = article.querySelector('.kc-message-head strong')?.textContent || '';
-          const id = messageName + ':' + (time?.dateTime || '') + ':' + messageText.slice(0, 50) + ':' + index;
-          article.dataset.reactionId = id;
-          const bar = document.createElement('div'); bar.className = 'kc-reactions';
-          ['❤️', '😂', '👍', '🎉'].forEach(emoji => {
-            const button = document.createElement('button'); button.type = 'button'; button.textContent = emoji + (reactions[id]?.[emoji] ? ' ' + reactions[id][emoji] : '');
-            button.setAttribute('aria-label', 'React with ' + emoji);
-            button.addEventListener('click', () => {
-              reactions[id] ||= {}; reactions[id][emoji] = reactions[id][emoji] ? 0 : 1;
-              storageWrite('kitsune-chat-reactions', reactions); button.classList.toggle('active', Boolean(reactions[id][emoji])); button.textContent = emoji + (reactions[id][emoji] ? ' 1' : '');
-            });
-            if (reactions[id]?.[emoji]) button.classList.add('active');
-            bar.append(button);
-          });
-          article.querySelector('.kc-message-body')?.append(bar);
-        });
-        paintUnreadChannels();
-      });
-      if (q('#kc-message-list')) reactionObserver.observe(q('#kc-message-list'), { childList: true, subtree: true });
-      const statusInput = q('#profile-status-input');
-      const profileStatus = storageRead('kitsune-profile-status', '');
-      if (statusInput) statusInput.value = profileStatus;
-      if (profileStatus) { const chatHint = q('#kc-profile small'); if (chatHint) chatHint.textContent = profileStatus; }
-      statusInput?.addEventListener('input', () => {
-        storageWrite('kitsune-profile-status', statusInput.value.trim());
-        const hint = q('#side-profile-hint');
-        if (hint && !hint.textContent.startsWith('✦')) hint.textContent = statusInput.value.trim() || (currentProfileName() ? 'Your local profile' : 'Set up your profile');
-        const chatHint = q('#kc-profile small');
-        if (chatHint) chatHint.textContent = statusInput.value.trim() || 'Online · profile';
-      });
-      const bioInput = q('#profile-bio-input');
-      if (bioInput) bioInput.value = storageRead('kitsune-chat-bio', '');
-      bioInput?.addEventListener('input', () => {
-        const bio = bioInput.value.trim().slice(0, 240);
-        storageWrite('kitsune-chat-bio', bio);
-        window.dispatchEvent(new Event('kitsune-profile-updated'));
-      });
-      q('#open-profile')?.addEventListener('click', () => { if (statusInput) statusInput.value = storageRead('kitsune-profile-status', ''); });
 
       // Local moderation helpers and a confirmation for clearing saved data.
-      const privacyCard = q('#clear-kitsune-data')?.closest('.settings-card');
-      if (privacyCard) {
-        const manageBlocks = document.createElement('button'); manageBlocks.type = 'button'; manageBlocks.className = 'settings-action'; manageBlocks.textContent = 'Manage blocked chat users';
-        manageBlocks.addEventListener('click', () => {
-          const ids = storageRead('kitsune-chat-blocked', []);
-          const action = window.prompt('Blocked user IDs on this device:\n' + (ids.length ? ids.join('\n') : '(none)') + '\n\nEnter an ID to unblock it, or leave blank to close:');
-          if (action && ids.includes(action.trim())) { const next = ids.filter(id => id !== action.trim()); storageWrite('kitsune-chat-blocked', next); alert('User unblocked on this device. Refresh chat to show their messages.'); }
-        });
-        privacyCard.querySelector('.settings-actions')?.append(manageBlocks);
-      }
       q('#clear-kitsune-data')?.addEventListener('click', event => {
         if (!event.defaultPrevented) { /* The existing handler performs the confirmation before clearing. */ }
       });
@@ -7186,46 +7064,76 @@ ducky-clicker\tI_am_me\t609450`;
         proxyNavToggle.setAttribute('aria-pressed', 'false');
       });
 
-      const sourceUrl = 'https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/Chat';
-      const frame = document.querySelector('#remote-chat-frame');
-      let loading;
-
-      async function loadRemoteChat() {
-        if (frame.dataset.loaded === 'true') {
-          frame.hidden = false;
-          return;
-        }
-        if (loading) return loading;
-
-        loading = (async () => {
-          try {
-            const response = await fetch(sourceUrl, { cache: 'no-cache' });
-            if (!response.ok) throw new Error('GitHub returned ' + response.status);
-            const source = await response.text();
-            if (!source.trim()) throw new Error('The source file is empty.');
-
-            const baseTag = '<base href="' + new URL('.', sourceUrl).href + '">';
-            const html = /<head\b[^>]*>/i.test(source)
-              ? source.replace(/<head\b[^>]*>/i, head => head + baseTag)
-              : '<!doctype html><head>' + baseTag + '</head>' + source;
-            frame.srcdoc = html;
-            frame.dataset.loaded = 'true';
-            frame.hidden = false;
-          } catch (error) {
-            const toast = document.querySelector('#global-chat-toast');
-            if (toast) {
-              toast.textContent = 'Could not load the GitHub chat source (' + (error.message || 'network or CORS error') + '). The built-in chat is still available.';
-              toast.classList.add('show');
-              setTimeout(() => toast.classList.remove('show'), 6000);
-            }
-          } finally {
-            loading = null;
+             const sourceUrl = 'https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/Chat.html';
+       const frame = document.querySelector('#remote-chat-frame');
+       const loadingPanel = document.querySelector('#remote-chat-loading');
+       const loadingTitle = document.querySelector('#remote-chat-loading-title');
+       const loadingMessage = document.querySelector('#remote-chat-loading-message');
+       const retryButton = document.querySelector('#remote-chat-retry');
+               let loading;
+        let sourcePromise;
+        function fetchChatSource() {
+          if (!sourcePromise) {
+            sourcePromise = fetch(sourceUrl, { cache: 'force-cache' })
+              .then(response => {
+                if (!response.ok) throw new Error('GitHub returned HTTP ' + response.status);
+                return response.text();
+              })
+              .then(source => {
+                if (!source.trim()) throw new Error('The source file is empty.');
+                return source;
+              })
+              .catch(error => {
+                sourcePromise = null;
+                throw error;
+              });
           }
-        })();
-        return loading;
-      }
+          return sourcePromise;
+        }
 
-      // Keep the built-in chat visible; the remote iframe can obscure it and is not required.
+        // Fetch in the background during page startup so Chat opens without its first network wait.
+        fetchChatSource().catch(() => {});
+
+        async function loadRemoteChat() {
+          if (!frame) return;
+          if (frame.dataset.loaded === 'true') {
+            frame.hidden = false;
+            return;
+          }
+          if (loading) return loading;
+
+          loadingTitle.textContent = 'Loading community chat…';
+          loadingMessage.textContent = 'Preparing the chat…';
+          retryButton.hidden = true;
+          loadingPanel.hidden = false;
+          loading = (async () => {
+            try {
+              const source = await fetchChatSource();
+              const baseTag = '<base href="' + new URL('.', sourceUrl).href + '">';
+              const html = /<head\b[^>]*>/i.test(source)
+                ? source.replace(/<head\b[^>]*>/i, head => head + baseTag)
+                : '<!doctype html><head>' + baseTag + '</head>' + source;
+              frame.hidden = false;
+              frame.srcdoc = html;
+              frame.dataset.loaded = 'true';
+            } catch (error) {
+              loadingTitle.textContent = 'Community chat could not load';
+              loadingMessage.textContent = error.message || 'Check your connection and try again.';
+              retryButton.hidden = false;
+            } finally {
+              loading = null;
+            }
+          })();
+          return loading;
+        }
+
+
+       frame?.addEventListener('load', () => { loadingPanel.hidden = true; });
+       retryButton?.addEventListener('click', () => {
+         if (frame) delete frame.dataset.loaded;
+         loadRemoteChat();
+       });
+       window.loadRemoteChat = loadRemoteChat;
     })();
   </script>
   <script>
@@ -7287,7 +7195,7 @@ ducky-clicker\tI_am_me\t609450`;
       });
       syncSidebarToggle();
       const navViews = {
-        games: '#games-panel', music: '#music-panel', ai: '#ai-panel', chat: '#global-chat-panel',
+        games: '#games-panel', music: '#music-panel', ai: '#ai-panel',
         account: '#profile-panel', settings: '#settings-panel', proxy: '#proxy-panel'
       };
       const navLinks = [...document.querySelectorAll('.sidebar-nav [data-sidebar-action]')];
@@ -7337,7 +7245,7 @@ ducky-clicker\tI_am_me\t609450`;
         try { localStorage.setItem(customLinksKey, JSON.stringify(links)); } catch { window.alert('Could not save this shortcut in your browser.'); return; }
         renderCustomSidebarLinks();
       });
-      const actions = { ai: '#open-ai', games: '#open-games-toolbar', music: '#open-music', chat: '#open-global-chat', account: '#open-profile', settings: '#open-settings', proxy: '#open-proxy' };
+      const actions = { ai: '#open-ai', games: '#open-games-toolbar', music: '#open-music', account: '#open-profile', settings: '#open-settings', proxy: '#open-proxy' };
       document.querySelectorAll('[data-sidebar-action]').forEach(button => button.addEventListener('click', () => {
         const action = button.dataset.sidebarAction;
         if (action === 'home') {
@@ -7375,7 +7283,7 @@ ducky-clicker\tI_am_me\t609450`;
       let searchTimer;
       const viewButtons = {
         games: '#open-games-toolbar', music: '#open-music', ai: '#open-ai',
-        chat: '#open-global-chat', tools: '#open-tools', settings: '#open-settings',
+        tools: '#open-tools', settings: '#open-settings',
         profile: '#open-profile', partners: '#open-partners', leaderboard: '#open-leaderboard', proxy: '#open-proxy'
       };
       const viewTitles = { games: 'Games', music: 'Music', ai: 'AI chat', chat: 'Chat', tools: 'Tools', settings: 'Settings', profile: 'Account', partners: 'Partners', leaderboard: 'Scores', proxy: 'Proxy' };
@@ -7383,7 +7291,7 @@ ducky-clicker\tI_am_me\t609450`;
       function currentView() {
         const views = [
           ['games', '#games-panel'], ['music', '#music-panel'], ['ai', '#ai-panel'],
-          ['chat', '#global-chat-panel'], ['tools', '#toolbox-panel'], ['settings', '#settings-panel'],
+          ['tools', '#toolbox-panel'], ['settings', '#settings-panel'],
           ['profile', '#profile-panel'], ['partners', '#partners-panel'], ['leaderboard', '#leaderboard-panel'], ['proxy', '#proxy-panel']
         ];
         return views.find(([, selector]) => document.querySelector(selector)?.classList.contains('open'))?.[0] || 'home';
@@ -7543,6 +7451,29 @@ ducky-clicker\tI_am_me\t609450`;
   </script>
   <script>
     (() => {
+      const chatPanel = document.querySelector('#global-chat-panel');
+      const chatLauncher = document.querySelector('#refract-chat-button');
+             const openChat = () => {
+        closeAllPanels();
+        closeGameLaunchDialog(false);
+        document.querySelectorAll('#library-search-overlay, #notifications-overlay, #updates-overlay').forEach(overlay => {
+          overlay.hidden = true;
+          overlay.setAttribute('aria-hidden', 'true');
+        });
+        document.querySelector('#mobile-menu')?.classList.remove('open');
+                 chatPanel.classList.add('open');
+         chatPanel.setAttribute('aria-hidden', 'false');
+         window.loadRemoteChat?.();
+      };
+            const closeChat = () => {
+        chatPanel.classList.remove('open');
+        chatPanel.setAttribute('aria-hidden', 'true');
+        chatLauncher?.focus();
+      };
+      chatLauncher?.addEventListener('click', openChat);
+      document.querySelector('#side-games')?.closest('section')?.querySelector('[data-side-action="chat"]')?.addEventListener('click', openChat);
+      document.querySelector('#global-chat-close')?.addEventListener('click', closeChat);
+      document.querySelector('#music-search')?.addEventListener('focus', () => {});
       const musicSearch = document.querySelector('#music-search');
       document.querySelector('#music-sidebar-search')?.addEventListener('click', () => musicSearch?.focus());
       document.querySelector('#music-library-add')?.addEventListener('click', () => document.querySelector('#music-files')?.click());
@@ -7635,7 +7566,7 @@ ducky-clicker\tI_am_me\t609450`;
         renderRefractApps();
       });
       renderRefractApps();
-      const openers = { ai: '#open-ai', music: '#open-music', games: '#open-games-toolbar', profile: '#open-profile', settings: '#open-settings', watch: '#open-games-toolbar', friends: '#open-global-chat' };
+      const openers = { ai: '#open-ai', music: '#open-music', games: '#open-games-toolbar', profile: '#open-profile', settings: '#open-settings', watch: '#open-games-toolbar' };
       document.querySelectorAll('[data-refract-action]').forEach(button => button.addEventListener('click', () => {
         const action = button.dataset.refractAction;
         if (action === 'newtab') { document.querySelector('#workspace-new-tab')?.click(); return; }
@@ -7646,7 +7577,6 @@ ducky-clicker\tI_am_me\t609450`;
         if (button.closest('.refract-app-nav')) {
           if (action === 'games') showGamesLibrary();
           else if (action === 'music') openMusic();
-          else if (action === 'friends') document.querySelector('#open-global-chat')?.click();
           else document.querySelector(openers[action])?.click();
           return;
         }
@@ -7933,7 +7863,7 @@ ducky-clicker\tI_am_me\t609450`;
       }, true);
     });
   </script>
-  <style>
+  <style type="text/plain">
     /* Keep pack cosmetics visible above the chat's base monochrome styling. */
     .kc-message-head strong.fx-sakura,.kc-message-head strong.fx-toxicglow,.kc-message-head strong.fx-cyanpulse,.kc-message-head strong.fx-quantum{animation-duration:1.6s}
     .kc-message-head strong.fx-sakura{color:#f9a8d4;text-shadow:0 0 8px #ec489966}
@@ -8019,6 +7949,312 @@ ducky-clicker\tI_am_me\t609450`;
      .kc-member-card-close:focus-visible,.kc-member-friend-toggle:focus-visible{outline:2px solid #fff;outline-offset:2px}
      .profile-bio-field textarea{width:100%;min-height:74px;padding:10px;border:1px solid #36363f;border-radius:9px;color:#fff;background:#08080a;font:inherit;resize:vertical}
      @media(max-width:760px){.kc-member-card-overlay{padding:12px}.kc-member-card{padding:19px}}
+
+     /* Discord-inspired chat surfaces, preserving the site's existing chat features. */
+     #global-chat-panel .kc-app{grid-template-columns:minmax(205px,230px) minmax(0,1fr) minmax(195px,230px)!important;background:#313338!important;color:#dbdee1!important;font-family:'Noto Sans',Inter,ui-sans-serif,system-ui,sans-serif!important}
+     #global-chat-panel .kc-sidebar,#global-chat-panel .kc-online{background:#2b2d31!important;border-color:#202127!important}
+     #global-chat-panel .kc-main{background:#313338!important}
+     #global-chat-panel .kc-sidebar{padding:15px 10px!important}
+     #global-chat-panel .kc-sidebar-head{min-height:50px;margin-bottom:8px;padding:4px 7px 12px;border-bottom-color:#202127}
+     #global-chat-panel .kc-mark{width:38px;height:38px;border-radius:13px;background:#5865f2;color:#fff}
+     #global-chat-panel .kc-section-title{padding:16px 9px 8px;color:#949ba4;font-size:11px;letter-spacing:.04em}
+     #global-chat-panel .kc-channels{gap:3px}
+     #global-chat-panel .kc-channel{min-height:38px;padding-inline:11px;border-radius:7px;color:#949ba4;font-size:12px}
+     #global-chat-panel .kc-channel:hover{color:#dbdee1;background:rgba(79,84,92,.16)}
+     #global-chat-panel .kc-channel.active{border-color:transparent;color:#fff;background:rgba(79,84,92,.32);box-shadow:none}
+     #global-chat-panel .kc-channel.active::before{display:none}
+     #global-chat-panel .kc-profile-button{min-height:52px;padding:8px;border:0;border-radius:7px;background:#232428}
+     #global-chat-panel .kc-shop-open{border-color:#5865f255;border-radius:7px;background:#5865f21a;color:#e2e5ff}
+     #global-chat-panel .kc-toolbar{min-height:64px;gap:8px;padding:10px 17px;background:#313338;border-bottom:1px solid #26272c}
+     #global-chat-panel .kc-channel-heading strong{font-size:15px}
+     #global-chat-panel .kc-channel-heading small{color:#b5bac1;font-size:11px}
+     #global-chat-panel .kc-actions{gap:6px;padding:5px 0 2px}
+     #global-chat-panel .kc-actions input{height:34px;border-color:#202127;border-radius:7px;background:#1e1f22;color:#dbdee1}
+     #global-chat-panel .kc-actions button{min-height:32px!important;padding:6px 9px!important;border:0!important;border-radius:7px!important;color:#dbdee1!important;background:#4e5058!important;font-size:11px!important}
+     #global-chat-panel .kc-actions #kc-clear{background:#a83d45!important}
+     #global-chat-panel .kc-topic{margin:11px 17px 0;padding:9px 12px;border-color:#ffffff0c;border-radius:8px;background:#2b2d31;color:#dbdee1;font-size:11px}
+     #global-chat-panel .kc-feed{padding:14px 16px 10px}
+     #global-chat-panel .kc-message{gap:11px;margin-bottom:7px;padding:8px 10px;border:1px solid transparent;border-radius:8px;background:transparent}
+     #global-chat-panel .kc-message:hover{border-color:transparent;background:rgba(0,0,0,.06)}
+     #global-chat-panel .kc-message-avatar{width:38px;height:38px;flex-basis:38px}
+     #global-chat-panel .kc-message-head{gap:7px;margin:1px 0 3px}
+     #global-chat-panel .kc-message-head strong{font-size:12px}
+     #global-chat-panel .kc-message-head time{font-size:10px}
+     #global-chat-panel .kc-message-text{color:#dbdee1;font-size:13px;line-height:1.55}
+     #global-chat-panel .kc-compose{min-height:48px;gap:5px;margin:6px 16px 0;padding:6px 8px;border:0;border-radius:8px;background:#383a40;box-shadow:none}
+     #global-chat-panel .kc-compose-tool{width:32px;height:32px;border-radius:7px;color:#b5bac1}
+     #global-chat-panel .kc-compose .kc-attach{width:33px;height:33px;border:0;border-radius:7px;background:transparent}
+     #global-chat-panel .kc-compose input[type=text]{font-size:13px}
+     #global-chat-panel .kc-compose .kc-send{min-width:58px;min-height:33px;padding:0 10px;border-radius:7px;background:#5865f2;color:#fff!important;font-size:11px}
+     #global-chat-panel .kc-online{padding:18px 11px}
+     #global-chat-panel .kc-online-title{color:#b5bac1;font-size:10px}
+     #global-chat-panel .kc-online-member{border-color:transparent;border-radius:7px;background:transparent}
+     #global-chat-panel .kc-online-member:hover{background:rgba(79,84,92,.16)}
+     #global-chat-panel .kc-online-member.offline .kc-avatar::after{border-color:#2b2d31}
+     #global-chat-panel .kc-connection-state{color:#b5bac1}
+     @media(max-width:760px){
+       #global-chat-panel .kc-app{grid-template-columns:52px minmax(0,1fr)!important}
+       #global-chat-panel .kc-sidebar{padding-inline:4px!important}
+       #global-chat-panel .kc-online{display:none!important}
+       #global-chat-panel .kc-toolbar{max-height:34vh;padding:8px!important}
+       #global-chat-panel .kc-feed{padding:10px 8px!important}
+       #global-chat-panel .kc-compose{margin-inline:7px!important}
+     }
+     /* Near-black chat theme. */
+     #global-chat-panel.open{background:#050506!important}
+     #global-chat-panel .kc-app{background:#09090b!important;color:#e7e7eb!important}
+     #global-chat-panel .kc-sidebar,#global-chat-panel .kc-online{background:#050506!important;border-color:#19191d!important}
+     #global-chat-panel .kc-main,#global-chat-panel .kc-toolbar{background:#09090b!important;border-color:#19191d!important}
+     #global-chat-panel .kc-channel.active{background:#1b1b20!important}
+     #global-chat-panel .kc-channel:hover,#global-chat-panel .kc-online-member:hover{background:#111115!important}
+     #global-chat-panel .kc-profile-button{background:#111114!important}
+     #global-chat-panel .kc-topic,#global-chat-panel .kc-message{background:#111114!important;border-color:#202024!important}
+     #global-chat-panel .kc-message:hover{background:#151519!important;border-color:#29292e!important}
+     #global-chat-panel .kc-compose{background:#151518!important;border:1px solid #29292e!important}
+     #global-chat-panel .kc-compose .kc-attach{background:#202024!important}
+     #global-chat-panel .kc-compose .kc-send{background:#dedee2!important;color:#111!important}
+     #global-chat-panel .kc-actions input{background:#111114!important;border-color:#29292e!important}
+     #global-chat-panel .kc-actions button{background:#1a1a1e!important;border-color:#303035!important}
+     #global-chat-panel .kc-online-member{background:#0d0d10!important;border-color:#202024!important}
    </style>
+       <style type="text/plain">
+      /* Near-black palette for the built-in chat, layered over the site's other views. */
+      #global-chat-panel.open{background:#000!important}
+      #global-chat-panel .global-chat-card,
+      #global-chat-panel .chat-embed-frame:not(iframe),
+      #global-chat-panel .kc-app,
+      #global-chat-panel .kc-main,
+      #global-chat-panel .kc-toolbar{background:#080809!important;color:#f1f1f3!important}
+      #global-chat-panel .kc-sidebar,
+      #global-chat-panel .kc-online{background:#050506!important;border-color:#19191d!important}
+      #global-chat-panel .kc-channel{color:#9999a2!important}
+      #global-chat-panel .kc-channel.active{background:#19191d!important;color:#fff!important}
+      #global-chat-panel .kc-channel:hover,
+      #global-chat-panel .kc-online-member:hover{background:#111114!important}
+      #global-chat-panel .kc-topic,
+      #global-chat-panel .kc-message{background:#101012!important;border-color:#222226!important}
+      #global-chat-panel .kc-message:hover{background:#161619!important;border-color:#303036!important}
+      #global-chat-panel .kc-compose{background:#141417!important;border-color:#303036!important}
+      #global-chat-panel .kc-compose input,
+      #global-chat-panel .kc-compose input::placeholder{color:#eee!important}
+      #global-chat-panel .kc-actions input{color:#f1f1f3!important;background:#101012!important;border-color:#303036!important}
+      #global-chat-panel .kc-actions button{color:#eee!important;background:#1b1b1f!important;border-color:#34343a!important}
+      #global-chat-panel .kc-profile-button,
+      #global-chat-panel .kc-online-member{background:#0c0c0e!important;border-color:#222226!important}
+      #global-chat-panel .kc-message-text,
+      #global-chat-panel .kc-channel-heading strong{color:#ededf0!important}
+      #global-chat-panel .kc-channel-heading small,
+      #global-chat-panel .kc-message-head time,
+      #global-chat-panel .kc-member-id,
+      #global-chat-panel .kc-footnote{color:#92929b!important}
+      #global-chat-panel .kc-send{background:#e3e3e7!important;color:#111!important}
+      #global-chat-panel .kc-compose-tool,
+      #global-chat-panel .kc-attach{color:#c6c6ce!important}
+    </style>
+    <style type="text/plain">
+      /* Final true-black chat palette, overriding earlier Discord-style colors. */
+      #global-chat-panel.open,
+      #global-chat-panel .global-chat-card,
+      #global-chat-panel .chat-embed-frame:not(iframe),
+      #global-chat-panel .kc-app,
+      #global-chat-panel .kc-main,
+      #global-chat-panel .kc-toolbar,
+      #global-chat-panel .kc-feed,
+      #global-chat-panel .kc-sidebar,
+      #global-chat-panel .kc-online { background:#000!important; }
+      #global-chat-panel .kc-sidebar,
+      #global-chat-panel .kc-online,
+      #global-chat-panel .kc-toolbar,
+      #global-chat-panel .kc-message,
+      #global-chat-panel .kc-topic,
+      #global-chat-panel .kc-online-member,
+      #global-chat-panel .kc-profile-button,
+      #global-chat-panel .kc-compose,
+      #global-chat-panel .kc-actions input,
+      #global-chat-panel .kc-actions button,
+      #global-chat-panel .kc-compose .kc-attach,
+      #global-chat-panel .kc-compose .kc-send { background-color:#000!important; }
+      #global-chat-panel .kc-channel.active,
+      #global-chat-panel .kc-channel:hover,
+      #global-chat-panel .kc-online-member:hover,
+      #global-chat-panel .kc-message:hover { background:#111!important; }
+      #global-chat-panel .kc-channel.active,
+      #global-chat-panel .kc-message,
+      #global-chat-panel .kc-topic,
+      #global-chat-panel .kc-online-member,
+      #global-chat-panel .kc-compose,
+      #global-chat-panel .kc-actions input,
+      #global-chat-panel .kc-actions button { border-color:#222!important; }
+      #global-chat-panel .kc-send { color:#fff!important; }
+      #global-chat-panel .kc-message-text,
+      #global-chat-panel .kc-channel-heading strong,
+      #global-chat-panel .kc-compose input { color:#f1f1f3!important; }
+    </style>
+    <style type="text/plain">
+      /* Replacement community-chat layout: server rail, channel list, conversation, and roster. */
+      #global-chat-panel.open{position:fixed!important;z-index:95!important;inset:0!important;display:block!important;padding:0!important;border:0!important;border-radius:0!important;overflow:hidden!important;background:#202127!important}
+      #global-chat-panel .global-chat-card.stark-chat-card{display:flex!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;border:0!important;border-radius:0!important;overflow:hidden!important;background:#313338!important}
+      #global-chat-panel .kc-app.stark-chat-app{position:relative;display:grid!important;grid-template-columns:72px 240px minmax(0,1fr) 240px!important;grid-template-rows:minmax(0,1fr)!important;gap:0!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;overflow:hidden!important;background:#313338!important;color:#dbdee1!important;font:14px/1.45 Inter,ui-sans-serif,system-ui,sans-serif!important}
+      #global-chat-panel .stark-chat-servers{display:flex;grid-column:1;grid-row:1;flex-direction:column;align-items:center;gap:9px;overflow:auto;padding:13px 0;background:#1e1f22}
+      #global-chat-panel .stark-chat-servers>span{width:30px;height:2px;border-radius:2px;background:#3f4147}
+      #global-chat-panel .stark-chat-server{display:grid;width:48px;height:48px;flex:none;place-items:center;border-radius:50%;color:#dbdee1;background:#313338;font-size:17px;font-weight:700;cursor:pointer;transition:border-radius .15s,background .15s}
+      #global-chat-panel .stark-chat-server:hover,#global-chat-panel .stark-chat-server.active{border-radius:16px;color:#fff;background:#5865f2}
+      #global-chat-panel .stark-chat-server.add{color:#23a559;font-size:24px}
+      #global-chat-panel .stark-chat-sidebar{grid-column:2;grid-row:1;display:flex!important;min-width:0;min-height:0;flex-direction:column;padding:0 8px 10px;overflow:hidden;background:#2b2d31!important;border:0!important}
+      #global-chat-panel .stark-chat-server-head{display:flex;align-items:center;justify-content:space-between;min-height:48px;margin:0 -8px 8px;padding:0 16px;border-bottom:1px solid #202127;color:#f2f3f5;font-size:14px;font-weight:700;box-shadow:0 1px 0 #0002}
+      #global-chat-panel .stark-chat-server-head button{width:28px;height:28px;border-radius:5px;color:#b5bac1;background:transparent;font-size:21px;cursor:pointer}
+      #global-chat-panel .stark-chat-server-head button:hover{color:#fff;background:#ffffff12}
+      #global-chat-panel .stark-chat-sidebar .kc-section-title{display:flex;align-items:center;justify-content:space-between;padding:14px 8px 7px;color:#949ba4;font-size:11px;font-weight:750;letter-spacing:.04em}
+      #global-chat-panel .stark-chat-sidebar .kc-section-title button{color:#b5bac1;font-size:18px}
+      #global-chat-panel .stark-chat-sidebar .kc-channels{display:grid;align-content:start;gap:3px;min-height:0;flex:1;overflow-y:auto;padding:0 0 10px}
+      #global-chat-panel .stark-chat-sidebar .kc-channel{position:relative;display:flex;align-items:center;gap:8px;min-height:36px;padding:0 10px;border:0;border-radius:5px;color:#949ba4;background:transparent;font-size:13px}
+      #global-chat-panel .stark-chat-sidebar .kc-channel:hover{color:#dbdee1;background:#ffffff0c}
+      #global-chat-panel .stark-chat-sidebar .kc-channel.active{color:#fff;background:#404249}
+      #global-chat-panel .stark-chat-sidebar .kc-channel .kc-hash{width:auto;color:#949ba4;font-size:19px}
+      #global-chat-panel .stark-chat-sidebar .kc-channel.active .kc-hash{color:#dbdee1}
+      #global-chat-panel .stark-chat-sidebar .kc-channel .kc-lock{margin-left:auto}
+      #global-chat-panel .stark-chat-sidebar .kc-profile-button{min-height:52px;margin:0 -8px;padding:8px;border:0;border-radius:0;background:#232428!important}
+      #global-chat-panel .stark-chat-sidebar .kc-shop-open{margin-top:7px;border-radius:6px;text-align:center}
+      #global-chat-panel .stark-chat-main{grid-column:3;grid-row:1}
+      #global-chat-panel .kc-main{grid-column:3!important;grid-row:1!important;display:flex!important;min-width:0!important;min-height:0!important;flex-direction:column!important;overflow:hidden!important;background:#313338!important}
+      #global-chat-panel .stark-chat-toolbar{display:flex;flex:none;align-items:center;gap:10px;min-height:54px;max-height:34vh;overflow:auto;padding:8px 16px!important;border-bottom:1px solid #26272c;background:#313338!important}
+      #global-chat-panel .stark-chat-toolbar .kc-channel-heading{flex:1 1 100%;min-width:0}
+      #global-chat-panel .stark-chat-toolbar .kc-channel-heading strong{color:#f2f3f5;font-size:15px}
+      #global-chat-panel .stark-chat-toolbar .kc-channel-heading small{color:#b5bac1}
+      #global-chat-panel .stark-chat-close{flex:none;min-height:30px;padding:5px 10px;border:1px solid #ffffff18;border-radius:6px;color:#dbdee1;background:#232428;font-size:11px}
+      #global-chat-panel .stark-chat-toolbar .kc-actions{display:flex;flex:1 1 100%;flex-wrap:wrap;gap:6px;padding:4px 0}
+      #global-chat-panel .stark-chat-toolbar .kc-actions input{flex:1 1 100%;height:34px;border:1px solid #202127;border-radius:6px;color:#dbdee1;background:#1e1f22}
+      #global-chat-panel .stark-chat-toolbar .kc-actions button{min-height:31px!important;padding:5px 9px!important;border:0!important;border-radius:6px!important;color:#dbdee1!important;background:#4e5058!important;font-size:10px!important}
+      #global-chat-panel .stark-chat-toolbar .kc-actions #kc-clear{background:#a83d45!important}
+      #global-chat-panel .stark-chat-toolbar .kc-connection-state{flex:1 0 100%;padding:2px 0;color:#b5bac1;font-size:10px}
+      #global-chat-panel .stark-chat-feed{min-height:0!important;flex:1 1 0!important;overflow:auto!important;padding:12px 16px!important;background:#313338!important}
+      #global-chat-panel #kc-message-list{max-width:100%;overflow-wrap:anywhere}
+      #global-chat-panel .kc-topic{margin:10px 16px 0;padding:9px 12px;border:1px solid #ffffff0c;border-radius:7px;color:#dbdee1;background:#2b2d31!important;font-size:11px}
+      #global-chat-panel .kc-message{margin-bottom:7px;padding:8px 10px;border:1px solid transparent;border-radius:7px;background:transparent!important}
+      #global-chat-panel .kc-message:hover{background:#00000010!important;border-color:transparent!important}
+      #global-chat-panel .kc-message-avatar{width:38px;height:38px;flex-basis:38px}
+      #global-chat-panel .kc-message-head strong{color:#f2f3f5;font-size:12px}
+      #global-chat-panel .kc-message-text{color:#dbdee1;font-size:13px;line-height:1.55}
+      #global-chat-panel .kc-compose{min-height:46px;gap:5px;margin:6px 16px 0;padding:6px 8px;border:0;border-radius:7px;background:#383a40!important}
+      #global-chat-panel .kc-compose-tool{width:32px;height:32px;color:#b5bac1}
+      #global-chat-panel .kc-compose .kc-attach{width:32px;height:32px;border:0;background:transparent!important}
+      #global-chat-panel .kc-compose input[type=text]{min-width:0;color:#dbdee1;font-size:13px}
+      #global-chat-panel .kc-compose .kc-send{min-width:58px;min-height:32px;padding:0 10px;border-radius:6px;color:#fff!important;background:#5865f2!important;font-size:11px}
+      #global-chat-panel .kc-footnote{padding:8px 12px 10px;color:#949ba4;font-size:9px}
+      #global-chat-panel .stark-chat-members{grid-column:4;grid-row:1;display:block!important;min-width:0;max-width:none;overflow:auto;padding:16px 10px;border-left:1px solid #26272c;background:#2b2d31!important}
+      #global-chat-panel .stark-chat-members .kc-online-title{justify-content:flex-start;gap:6px;padding:4px 6px 10px;color:#b5bac1;font-size:10px}
+      #global-chat-panel .stark-chat-members .kc-role-group{margin-bottom:9px;padding:0 6px}
+      #global-chat-panel .stark-chat-members .kc-role-member{min-height:28px;font-size:11px}
+      #global-chat-panel .stark-chat-members .kc-online-list{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;min-width:0;padding:0}
+      #global-chat-panel .stark-chat-members .kc-online-member{width:100%;min-width:0;margin:0;padding:6px;border:0;border-radius:6px;background:transparent!important}
+      #global-chat-panel .stark-chat-members .kc-online-member:hover{background:#ffffff0c!important}
+      #global-chat-panel .stark-chat-members .kc-online-identity{display:flex;gap:8px;min-width:0}
+      #global-chat-panel .stark-chat-members .kc-online-copy{min-width:0;flex:1}
+      #global-chat-panel .stark-chat-members .kc-online-member-heading>strong{color:#dbdee1;font-size:11px}
+      #global-chat-panel .stark-chat-members .kc-member-id,#global-chat-panel .stark-chat-members .kc-member-details{font-size:9px}
+      #global-chat-panel .stark-chat-members .kc-online-banner{height:32px}
+      #global-chat-panel .kc-toast{z-index:130}
+      @media(max-width:900px){#global-chat-panel .kc-app.stark-chat-app{grid-template-columns:58px 190px minmax(0,1fr)!important}#global-chat-panel .stark-chat-members{display:none!important}}
+      @media(max-width:620px){#global-chat-panel .kc-app.stark-chat-app{grid-template-columns:48px minmax(0,1fr)!important}#global-chat-panel .stark-chat-servers{padding-top:8px}#global-chat-panel .stark-chat-server{width:36px;height:36px;font-size:14px}#global-chat-panel .stark-chat-sidebar{padding-inline:4px!important}#global-chat-panel .stark-chat-server-head{margin-inline:-4px;padding-inline:7px;font-size:11px}#global-chat-panel .stark-chat-server-head strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#global-chat-panel .stark-chat-sidebar .kc-channel{min-height:34px;padding-inline:5px;font-size:10px}#global-chat-panel .stark-chat-sidebar .kc-channel-label{overflow:hidden;text-overflow:ellipsis}#global-chat-panel .stark-chat-sidebar .kc-profile-button{margin-inline:-4px;padding:5px}#global-chat-panel .stark-chat-sidebar .kc-shop-open{display:none}#global-chat-panel .stark-chat-toolbar{padding:7px!important}#global-chat-panel .stark-chat-feed{padding:9px 6px!important}#global-chat-panel .kc-topic{margin:7px;padding:7px}#global-chat-panel .kc-compose{margin-inline:6px!important;padding-inline:4px!important}#global-chat-panel .kc-compose-tool,#global-chat-panel .kc-compose .kc-attach{width:28px!important;flex:0 0 28px!important}#global-chat-panel .kc-compose .kc-send{min-width:44px!important;padding-inline:7px!important}}
+      @media(prefers-reduced-motion:reduce){#global-chat-panel .stark-chat-server{transition:none!important}}
+    </style>
+  <style type="text/plain">
+    .chat-features-open{flex:none;min-height:30px;padding:5px 10px;border:1px solid #ffffff20;border-radius:7px;color:#e5e5e8;background:#111114;font:inherit;font-size:11px;cursor:pointer}
+    .chat-features-open:hover,.chat-features-open:focus-visible{border-color:#aaaab2;background:#19191d;outline:none}
+    .chat-feature-help{position:fixed;z-index:150;inset:0;display:grid;place-items:center;overflow:auto;padding:16px;background:rgba(0,0,0,.78);backdrop-filter:blur(10px)}
+    .chat-feature-help[hidden]{display:none!important}
+    .chat-feature-help-card{position:relative;width:min(620px,100%);max-height:min(82vh,760px);overflow:auto;padding:25px;border:1px solid #38383d;border-radius:16px;color:#f1f1f3;background:#101012;box-shadow:0 24px 80px #000c}
+    .chat-feature-help-card h2{margin:0 38px 6px 0;font-size:22px}
+    .chat-feature-help-intro,.chat-feature-help-note{color:#aaaab2;font-size:12px;line-height:1.5}
+    .chat-feature-help-card ul{display:grid;gap:10px;margin:17px 0;padding-left:20px;color:#dedee2;font-size:12px;line-height:1.55}
+    .chat-feature-help-card li::marker{color:#bdbdc2}
+    .chat-feature-help-card strong{color:#fff}
+    .chat-feature-help-card code{padding:2px 5px;border:1px solid #303036;border-radius:5px;background:#080809;color:#eee;font-size:11px}
+    .chat-feature-help-close{position:absolute;top:14px;right:14px;width:30px;height:30px;border:1px solid #ffffff20;border-radius:8px;color:#eee;background:#ffffff08;font-size:20px;cursor:pointer}
+    .chat-feature-help-note{margin-top:14px;padding-top:12px;border-top:1px solid #ffffff14}
+    @media(max-width:600px){.chat-features-open{min-height:29px;padding:4px 7px;font-size:10px}.chat-feature-help-card{padding:20px}.chat-feature-help-card ul{gap:8px}}
+  </style>
+  <script type="text/plain" data-disabled-chat-help>
+    (() => {
+      const openButton = document.querySelector('#chat-features-open');
+      const dialog = document.querySelector('#chat-feature-help');
+      const closeButton = document.querySelector('#chat-feature-help-close');
+      if (!openButton || !dialog || !closeButton) return;
+      const close = () => {
+        dialog.hidden = true;
+        openButton.setAttribute('aria-expanded', 'false');
+        openButton.focus();
+      };
+      openButton.addEventListener('click', () => {
+        dialog.hidden = false;
+        openButton.setAttribute('aria-expanded', 'true');
+        closeButton.focus();
+      });
+      closeButton.addEventListener('click', close);
+      dialog.addEventListener('click', event => { if (event.target === dialog) close(); });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && !dialog.hidden) close();
+      });
+    })();
+  </script>
+  <style type="text/plain">
+    /* Clear, responsive messenger layout for the built-in community chat. */
+    #global-chat-panel.open{position:fixed!important;z-index:95!important;inset:0!important;display:block!important;padding:0!important;overflow:hidden!important;background:#08080a!important}
+    #global-chat-panel .global-chat-card.stark-chat-card{width:100%!important;height:100%!important;max-height:none!important;border:0!important;border-radius:0!important;background:#111114!important}
+    #global-chat-panel .kc-app.stark-chat-app{display:grid!important;grid-template-columns:60px 220px minmax(0,1fr) 210px!important;grid-template-rows:minmax(0,1fr)!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;overflow:hidden!important;background:#111114!important;color:#ededf2!important}
+    #global-chat-panel .stark-chat-servers{grid-column:1;grid-row:1;display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px 0;background:#08080a}
+    #global-chat-panel .stark-chat-server{width:42px;height:42px;border-radius:14px;color:#ddd;background:#202024;font-weight:700}
+    #global-chat-panel .stark-chat-server.active,#global-chat-panel .stark-chat-server:hover{background:#7256c7;color:#fff}
+    #global-chat-panel .stark-chat-sidebar{grid-column:2;grid-row:1;display:flex!important;min-width:0;min-height:0;flex-direction:column;padding:0 9px 10px;overflow:hidden;background:#0d0d10!important;border-right:1px solid #25252a!important}
+    #global-chat-panel .stark-chat-server-head{min-height:54px;margin:0 -9px 8px;padding:0 13px;border-bottom:1px solid #25252a;color:#f3f1f6}
+    #global-chat-panel .stark-chat-server-head button{width:30px;height:30px;border-radius:8px;color:#aaa;background:#ffffff08;font-size:21px}
+    #global-chat-panel .stark-chat-sidebar .kc-section-title{padding:14px 7px 7px;color:#8f8e99;font-size:10px;letter-spacing:.08em}
+    #global-chat-panel .stark-chat-sidebar .kc-channels{display:grid;align-content:start;gap:3px;min-height:0;flex:1;overflow:auto;padding-bottom:8px}
+    #global-chat-panel .stark-chat-sidebar .kc-channel{min-height:37px;padding:0 9px;border:1px solid transparent;border-radius:8px;color:#aaa8b3;background:transparent;font-size:12px}
+    #global-chat-panel .stark-chat-sidebar .kc-channel:hover{color:#fff;background:#ffffff09}
+    #global-chat-panel .stark-chat-sidebar .kc-channel.active{border-color:#ffffff12;color:#fff;background:#222127}
+    #global-chat-panel .stark-chat-sidebar .kc-profile-button{min-height:48px;margin:0 -3px;padding:7px;border:1px solid #ffffff10;border-radius:9px;background:#18181c!important}
+    #global-chat-panel .stark-chat-sidebar .kc-shop-open{margin-top:7px;border-radius:8px}
+    #global-chat-panel .kc-main{grid-column:3!important;grid-row:1!important;display:flex!important;min-width:0!important;min-height:0!important;flex-direction:column!important;overflow:hidden!important;background:#111114!important}
+    #global-chat-panel .stark-chat-toolbar{display:flex;flex:none;align-items:center;gap:9px;min-height:0;max-height:34vh;overflow:auto;padding:12px 16px!important;border-bottom:1px solid #25252a;background:#111114!important}
+    #global-chat-panel .stark-chat-toolbar .kc-channel-heading{flex:1 1 100%;min-width:0;padding:2px 0 4px}
+    #global-chat-panel .stark-chat-toolbar .kc-channel-heading .kc-hash{color:#b69cff}
+    #global-chat-panel .stark-chat-toolbar .kc-channel-heading strong{color:#f5f3f8;font-size:15px}
+    #global-chat-panel .stark-chat-toolbar .kc-channel-heading small{color:#96939f;font-size:11px}
+    #global-chat-panel .stark-chat-close,#global-chat-panel .chat-features-open{min-height:30px;padding:5px 9px;border:1px solid #ffffff18;border-radius:8px;color:#d8d5df;background:#1b1b20;font-size:11px}
+    #global-chat-panel .stark-chat-toolbar .kc-actions{display:flex;flex:1 1 100%;flex-wrap:wrap;gap:6px;padding:3px 0}
+    #global-chat-panel .stark-chat-toolbar .kc-actions input{flex:1 1 100%;height:34px;padding:0 10px;border:1px solid #303036;border-radius:8px;color:#eee;background:#09090b}
+    #global-chat-panel .stark-chat-toolbar .kc-actions button{min-height:31px!important;padding:5px 8px!important;border:1px solid #303036!important;border-radius:8px!important;color:#ddd!important;background:#1b1b20!important;font-size:10px!important}
+    #global-chat-panel .stark-chat-toolbar .kc-actions #kc-clear{border-color:#503235!important;background:#241719!important}
+    #global-chat-panel .stark-chat-toolbar .kc-connection-state{flex:1 0 100%;padding:1px 0;color:#92909b;font-size:10px}
+    #global-chat-panel .stark-chat-feed{min-height:0!important;flex:1 1 0!important;overflow:auto!important;padding:16px 18px!important;background:#111114!important}
+    #global-chat-panel .kc-topic{margin:0 0 12px;padding:10px 12px;border:1px solid #29282e;border-radius:9px;color:#d4d1da;background:#18181d!important;font-size:11px}
+    #global-chat-panel .kc-date{color:#777580}
+    #global-chat-panel .kc-message{gap:11px;margin:0 0 7px;padding:10px;border:1px solid transparent;border-radius:9px;background:transparent!important}
+    #global-chat-panel .kc-message:hover{border-color:#ffffff0c;background:#ffffff05!important}
+    #global-chat-panel .kc-message-avatar{width:36px;height:36px;flex-basis:36px}
+    #global-chat-panel .kc-message-head strong{color:#f2eff6;font-size:12px}
+    #global-chat-panel .kc-message-head time{color:#85828e;font-size:10px}
+    #global-chat-panel .kc-message-text{color:#dedbe3;font-size:13px;line-height:1.55}
+    #global-chat-panel .kc-compose{min-height:48px;gap:5px;margin:7px 16px 0;padding:6px 8px;border:1px solid #303036;border-radius:10px;background:#1a1a1f!important}
+    #global-chat-panel .kc-compose-tool{width:31px;height:32px;color:#c3bfcc}
+    #global-chat-panel .kc-compose .kc-attach{width:32px;height:32px;border-radius:8px;background:#25252b!important}
+    #global-chat-panel .kc-compose input[type=text]{min-width:0;color:#eee;font-size:13px}
+    #global-chat-panel .kc-compose input::placeholder{color:#85828e}
+    #global-chat-panel .kc-compose .kc-send{min-width:56px;min-height:32px;padding:0 10px;border-radius:8px;color:#fff!important;background:#7256c7!important;font-size:11px}
+    #global-chat-panel .kc-footnote{padding:8px 12px 10px;color:#797783;font-size:9px}
+    #global-chat-panel .stark-chat-members{grid-column:4;grid-row:1;display:block!important;min-width:0;overflow:auto;padding:15px 10px;border-left:1px solid #25252a;background:#0d0d10!important}
+    #global-chat-panel .stark-chat-members .kc-online-title{justify-content:flex-start;gap:6px;padding:4px 6px 10px;color:#aaa7b2;font-size:10px}
+    #global-chat-panel .stark-chat-members .kc-role-group{margin-bottom:8px;padding:0 6px}
+    #global-chat-panel .stark-chat-members .kc-online-list{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;min-width:0;padding:0}
+    #global-chat-panel .stark-chat-members .kc-online-member{width:100%;min-width:0;margin:0;padding:6px;border:1px solid transparent;border-radius:8px;background:transparent!important}
+    #global-chat-panel .stark-chat-members .kc-online-member:hover{background:#ffffff08!important}
+    #global-chat-panel .stark-chat-members .kc-online-member-heading>strong{color:#e7e4ec;font-size:11px}
+    #global-chat-panel .stark-chat-members .kc-member-id,#global-chat-panel .stark-chat-members .kc-member-details{font-size:9px}
+    #global-chat-panel .stark-chat-members .kc-online-banner{height:30px}
+    @media(max-width:900px){#global-chat-panel .kc-app.stark-chat-app{grid-template-columns:54px 190px minmax(0,1fr)!important}#global-chat-panel .stark-chat-members{display:none!important}}
+    @media(max-width:620px){#global-chat-panel .kc-app.stark-chat-app{grid-template-columns:48px minmax(0,1fr)!important}#global-chat-panel .stark-chat-servers{padding-top:8px}#global-chat-panel .stark-chat-server{width:36px;height:36px;font-size:14px}#global-chat-panel .stark-chat-sidebar{padding-inline:4px!important}#global-chat-panel .stark-chat-server-head{margin-inline:-4px;padding-inline:7px}#global-chat-panel .stark-chat-server-head strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#global-chat-panel .stark-chat-sidebar .kc-channel{min-height:34px;padding-inline:5px;font-size:10px}#global-chat-panel .stark-chat-sidebar .kc-channel-label{overflow:hidden;text-overflow:ellipsis}#global-chat-panel .stark-chat-sidebar .kc-profile-button{margin-inline:-4px;padding:5px}#global-chat-panel .stark-chat-sidebar .kc-shop-open{display:none}#global-chat-panel .stark-chat-toolbar{padding:8px!important}#global-chat-panel .stark-chat-feed{padding:9px 6px!important}#global-chat-panel .kc-topic{margin-bottom:7px;padding:7px}#global-chat-panel .kc-compose{margin-inline:6px!important;padding-inline:4px!important}#global-chat-panel .kc-compose-tool,#global-chat-panel .kc-compose .kc-attach{width:27px!important;flex:0 0 27px!important}#global-chat-panel .kc-compose .kc-send{min-width:44px!important;padding-inline:7px!important}}
+    @media(prefers-reduced-motion:reduce){#global-chat-panel .stark-chat-server{transition:none!important}}
+  </style>
  </body>
  </html>
