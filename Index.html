@@ -2084,7 +2084,7 @@
       </nav>
     </section>
     <section class="movies-panel" id="movies-panel" aria-label="Movies" aria-hidden="true">
-      <header class="movies-header"><div><p class="movies-eyebrow">STARK MOVIES</p><h1>Movies</h1><p>Choose a movie to watch. More movies coming soon.</p></div><button class="movies-close" id="movies-close" type="button">Close</button></header>
+      <header class="movies-header"><div><p class="movies-eyebrow">STARK MOVIES</p><h1>Movies</h1><p>Choose a movie to watch. I will add more movies soon.</p></div><button class="movies-close" id="movies-close" type="button">Close</button></header>
       <div class="movies-layout">
         <div class="movie-grid" id="movie-grid" aria-label="Movie library"></div>
         <section class="movie-player" aria-label="Movie player"><div class="movie-player-empty" id="movie-player-empty">Select a movie to start watching.</div><iframe id="movie-frame" title="Movie player" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen hidden></iframe></section>
@@ -3079,7 +3079,7 @@
     const settingsPanel = document.querySelector('#settings-panel');
     const settingsStatus = document.querySelector('#settings-status');
     function closeAllPanels() {
-      document.querySelectorAll('.settings-panel, .profile-panel, .partners-panel, .leaderboard-panel, .toolbox-panel, .games-panel, .game-player, .music-panel, .ai-panel, .proxy-panel, .global-chat-panel').forEach(panel => {
+      document.querySelectorAll('.settings-panel, .profile-panel, .partners-panel, .leaderboard-panel, .toolbox-panel, .games-panel, .movies-panel, .game-player, .music-panel, .ai-panel, .proxy-panel, .global-chat-panel').forEach(panel => {
         panel.classList.remove('open');
         panel.setAttribute('aria-hidden', 'true');
       });
@@ -7848,6 +7848,62 @@ ducky-clicker\tI_am_me\t609450`;
     @media(max-width:820px){.all-games-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
     @media(max-width:620px){.all-games-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
     @media(max-width:420px){.all-games-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+  </style>
+  <script>
+    (() => {
+      const movies = [
+        { title: 'Flow', image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgR577HGGe67y_CRan-8hU8BxBxMsTITB259kiGixNG5K_CD2n4JSb5DDv:soundtrackfest.com/wp-content/uploads/2025/05/MN-2025-05-17-Pelicula-%25E2%2580%2598Flow-en-concierto-con-la-Seattle-Symphony-ESTRENO-MUNDIAL.jpg&s=10', embed: 'https://gosusd-my.sharepoint.com/personal/235323_susd_org/_layouts/15/embed.aspx?UniqueId=8985dd68-c973-4d19-9d05-0fee2ddfe766&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create' },
+        { title: 'Minions', image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkAOBGdw-e2X8UPC7_QFD77U4BmrCE1fIxa4_pRaOg3edgnYaUtEuu0bY:https://jbseaviqxripjmslpkcc.supabase.co/storage/v1/render/image/public/entertainment/poster/rechQHd7jfVW1Auzx%3Fwidth%3D800%26height%3D1200%26resize%3Dcontain%26quality%3D100%26v%3D2026-08-24T08%253A25%253A11.817153%252B00%253A00&s=10', embed: 'https://gosusd-my.sharepoint.com/personal/235323_susd_org/_layouts/15/embed.aspx?UniqueId=e431037c-24a8-4eaa-815c-969d8406bd95&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create' },
+        { title: 'Avengers: Age of Ultron', image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXwKSaztEiExazlgHGUOLh9U3hvjaQq-brP5CiAJERVv38bcQBZ05CV3M:https://www.disneyinyourday.com/wp-content/uploads/2015/05/Avengers-age-of-Ultron-poster-the-avengers-37434953-1024-1453.jpg&s=10', embed: 'https://gosusd-my.sharepoint.com/personal/235323_susd_org/_layouts/15/embed.aspx?UniqueId=c3d4aba1-37b4-47b2-af9c-d40ff1cba703&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create' },
+        { title: 'Kung Fu Panda 4', image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0etobM1eJC7yt-6FYX3-6OcZ-Z3ho73TadXs5BTIq3qIkzyhi0ctAv6Mo:https://childrenandmedia.org.au/assets/images/movie-reviews/kung_fu_panda_4.jpg&s=10', embed: 'https://gosusd-my.sharepoint.com/personal/235323_susd_org/_layouts/15/embed.aspx?UniqueId=56174265-888d-4967-b998-29841c462c0b&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create' },
+        { title: 'Transformers One', image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVNC-YFha31hqLfEJUJF1_ICxfCFyO3zrOQn15hkDD3EAk4cTeLITo37I:https://brookhavencourier.com/wp-content/uploads/2024/10/Transformers-817x1200.png&s=10', embed: 'https://gosusd-my.sharepoint.com/personal/235323_susd_org/_layouts/15/embed.aspx?UniqueId=10d8d607-d1c4-4f55-b6c4-c30571923d45&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create' }
+      ];
+      const panel = document.querySelector('#movies-panel');
+      const grid = document.querySelector('#movie-grid');
+      const frame = document.querySelector('#movie-frame');
+      const empty = document.querySelector('#movie-player-empty');
+      if (!panel || !grid || !frame || !empty) return;
+
+      movies.forEach(movie => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'movie-card';
+        card.setAttribute('aria-label', 'Watch ' + movie.title);
+        const image = document.createElement('img');
+        image.src = movie.image;
+        image.alt = '';
+        image.loading = 'eager';
+        image.referrerPolicy = 'no-referrer';
+        image.addEventListener('error', () => {
+          image.hidden = true;
+          card.classList.add('movie-card-no-image');
+        }, { once: true });
+        const title = document.createElement('span');
+        title.textContent = movie.title;
+        card.append(image, title);
+        card.addEventListener('click', () => {
+          frame.src = movie.embed;
+          frame.title = movie.title + ' player';
+          frame.hidden = false;
+          empty.hidden = true;
+          grid.querySelectorAll('.movie-card').forEach(item => item.setAttribute('aria-pressed', String(item === card)));
+        });
+        card.setAttribute('aria-pressed', 'false');
+        grid.append(card);
+      });
+
+      document.querySelector('#movies-close')?.addEventListener('click', () => {
+        panel.classList.remove('open');
+        panel.setAttribute('aria-hidden', 'true');
+      });
+    })();
+  </script>
+  <style>
+    .movie-card-no-image{background:linear-gradient(145deg,#28282e,#101012)}
+    .movie-card[aria-pressed="true"]{outline:2px solid #bdbdc2;outline-offset:2px}
+    .movie-card img[hidden]{display:none}
+    .movie-card-no-image::before{position:absolute;inset:0;display:grid;place-items:center;content:"▶";color:#aaa;font-size:28px}
+    .movie-card-no-image span{z-index:1}
   </style>
   <script>
     // Give the visible app shortcuts a direct route, independent of toolbar visibility.
