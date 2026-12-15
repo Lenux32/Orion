@@ -2085,10 +2085,21 @@
     </section>
     <section class="movies-panel" id="movies-panel" aria-label="Movies" aria-hidden="true">
       <header class="movies-header"><div><p class="movies-eyebrow">STARK MOVIES</p><h1>Movies</h1><p>Choose a movie to watch. I will add more movies soon.</p></div><button class="movies-close" id="movies-close" type="button">Close</button></header>
-      <div class="movies-layout">
+      <div class="movies-layout movies-library-only">
         <div class="movie-grid" id="movie-grid" aria-label="Movie library"></div>
-        <section class="movie-player" aria-label="Movie player"><div class="movie-player-empty" id="movie-player-empty">Select a movie to start watching.</div><iframe id="movie-frame" title="Movie player" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen hidden></iframe></section>
       </div>
+      <section class="movie-launch-dialog" id="movie-launch-dialog" aria-hidden="true" aria-labelledby="movie-launch-title">
+        <div class="movie-launch-card" role="dialog" aria-modal="true" aria-labelledby="movie-launch-title">
+          <button class="movie-launch-close" id="movie-launch-close" type="button" aria-label="Close movie options">×</button>
+          <p class="movies-eyebrow">OPEN WITH</p>
+          <h2 id="movie-launch-title">Choose a launch method</h2>
+          <p class="movie-launch-name" id="movie-launch-name"></p>
+          <div class="movie-launch-actions">
+            <button type="button" data-movie-launch="blank">Open in about:blank</button>
+            <button type="button" data-movie-launch="blob">Open with Blob URL</button>
+          </div>
+        </div>
+      </section>
     </section>
     <section class="proxy-panel" id="proxy-panel" aria-label="Proxy app" aria-hidden="true" hidden>
       <div class="proxy-loading" id="proxy-loading" role="status" aria-live="polite">
@@ -7860,15 +7871,43 @@ ducky-clicker\tI_am_me\t609450`;
       ];
       const panel = document.querySelector('#movies-panel');
       const grid = document.querySelector('#movie-grid');
-      const frame = document.querySelector('#movie-frame');
-      const empty = document.querySelector('#movie-player-empty');
-      if (!panel || !grid || !frame || !empty) return;
+      const launchDialog = document.querySelector('#movie-launch-dialog');
+      const launchName = document.querySelector('#movie-launch-name');
+      if (!panel || !grid || !launchDialog) return;
+      let selectedMovie = null;
+
+      function closeMovieDialog() {
+        launchDialog.classList.remove('open');
+        launchDialog.setAttribute('aria-hidden', 'true');
+        selectedMovie = null;
+      }
+      function escapeAttribute(value) {
+        return String(value).replace(/[&<>\"]/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;' }[character]));
+      }
+      function launchMovie(mode) {
+        if (!selectedMovie) return;
+        const movie = selectedMovie;
+        closeMovieDialog();
+        const page = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + escapeAttribute(movie.title) + '</title><style>html,body{width:100%;height:100%;margin:0;background:#000}iframe{width:100%;height:100%;border:0}</style></head><body><iframe src="' + escapeAttribute(movie.embed) + '" title="' + escapeAttribute(movie.title) + '" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></body></html>';
+        if (mode === 'blob') {
+          const url = URL.createObjectURL(new Blob([page], { type: 'text/html' }));
+          const tab = window.open(url, '_blank');
+          if (!tab) URL.revokeObjectURL(url);
+          else setTimeout(() => URL.revokeObjectURL(url), 60000);
+          return;
+        }
+        const tab = window.open('about:blank', '_blank');
+        if (!tab) return;
+        tab.document.open();
+        tab.document.write(page);
+        tab.document.close();
+      }
 
       movies.forEach(movie => {
         const card = document.createElement('button');
         card.type = 'button';
         card.className = 'movie-card';
-        card.setAttribute('aria-label', 'Watch ' + movie.title);
+        card.setAttribute('aria-label', 'Choose how to watch ' + movie.title);
         const image = document.createElement('img');
         image.src = movie.image;
         image.alt = '';
@@ -7882,16 +7921,20 @@ ducky-clicker\tI_am_me\t609450`;
         title.textContent = movie.title;
         card.append(image, title);
         card.addEventListener('click', () => {
-          frame.src = movie.embed;
-          frame.title = movie.title + ' player';
-          frame.hidden = false;
-          empty.hidden = true;
-          grid.querySelectorAll('.movie-card').forEach(item => item.setAttribute('aria-pressed', String(item === card)));
+          selectedMovie = movie;
+          launchName.textContent = movie.title;
+          launchDialog.classList.add('open');
+          launchDialog.setAttribute('aria-hidden', 'false');
+          launchDialog.querySelector('[data-movie-launch="blank"]').focus();
         });
         card.setAttribute('aria-pressed', 'false');
         grid.append(card);
       });
 
+      launchDialog.querySelectorAll('[data-movie-launch]').forEach(button => button.addEventListener('click', () => launchMovie(button.dataset.movieLaunch)));
+      document.querySelector('#movie-launch-close')?.addEventListener('click', closeMovieDialog);
+      launchDialog.addEventListener('click', event => { if (event.target === launchDialog) closeMovieDialog(); });
+      document.addEventListener('keydown', event => { if (event.key === 'Escape' && launchDialog.classList.contains('open')) closeMovieDialog(); });
       document.querySelector('#movies-close')?.addEventListener('click', () => {
         panel.classList.remove('open');
         panel.setAttribute('aria-hidden', 'true');
@@ -7899,11 +7942,24 @@ ducky-clicker\tI_am_me\t609450`;
     })();
   </script>
   <style>
+    .movies-library-only{display:block;max-width:1120px}
+    .movie-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));max-width:900px}
+    .movie-launch-dialog{position:fixed;z-index:130;inset:0;display:none;place-items:center;padding:18px;background:rgba(0,0,0,.78);backdrop-filter:blur(12px)}
+    .movie-launch-dialog.open{display:grid}
+    .movie-launch-card{position:relative;width:min(380px,100%);padding:26px;border:1px solid #38383d;border-radius:16px;color:#f1f1f3;background:#111114;box-shadow:0 24px 80px #000c}
+    .movie-launch-close{position:absolute;top:10px;right:10px;width:30px;height:30px;border:1px solid #ffffff20;border-radius:8px;color:#eee;background:#ffffff08;font-size:20px;cursor:pointer}
+    .movie-launch-card .movies-eyebrow{margin:0 0 6px}
+    .movie-launch-card h2{margin:0 30px 12px 0;font-size:22px}
+    .movie-launch-name{margin:0 0 16px;color:#aaaab2;font-size:13px}
+    .movie-launch-actions{display:grid;gap:9px}
+    .movie-launch-actions button{min-height:44px;padding:10px 12px;border:1px solid #38383d;border-radius:9px;color:#f1f1f3;background:#202024;text-align:left;font:inherit;font-weight:650;cursor:pointer}
+    .movie-launch-actions button:hover,.movie-launch-actions button:focus-visible{border-color:#aaaab2;background:#29292e;outline:2px solid #bdbdc2;outline-offset:2px}
     .movie-card-no-image{background:linear-gradient(145deg,#28282e,#101012)}
-    .movie-card[aria-pressed="true"]{outline:2px solid #bdbdc2;outline-offset:2px}
     .movie-card img[hidden]{display:none}
     .movie-card-no-image::before{position:absolute;inset:0;display:grid;place-items:center;content:"▶";color:#aaa;font-size:28px}
     .movie-card-no-image span{z-index:1}
+    @media(max-width:760px){.movie-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:420px){.movie-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   </style>
   <script>
     // Give the visible app shortcuts a direct route, independent of toolbar visibility.
