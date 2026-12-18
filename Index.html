@@ -7002,7 +7002,7 @@ ducky-clicker\tI_am_me\t609450`;
           let html = await response.text();
           if (!html.trim()) throw new Error('Chat.html was empty.');
           const baseTag = '<base href="https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/">';
-          if (/<head\\b[^>]*>/i.test(html)) html = html.replace(/<head\\b[^>]*>/i, head => head + baseTag);
+          if (/<head\b[^>]*>/i.test(html)) html = html.replace(/<head\b[^>]*>/i, head => head + baseTag);
           else html = '<head>' + baseTag + '</head>' + html;
           if (attempt !== chatLoadAttempt) return;
           proxyFrame.onload = () => {
@@ -7847,6 +7847,13 @@ ducky-clicker\tI_am_me\t609450`;
     document.querySelectorAll('.refract-app-nav [data-refract-action]').forEach(button => {
       button.addEventListener('click', event => {
         const action = button.dataset.refractAction;
+        if (action === 'proxy') {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          document.querySelectorAll('.refract-app-nav button').forEach(item => item.classList.toggle('selected', item === button));
+          document.querySelector('#open-proxy')?.click();
+          return;
+        }
         const panelSelector = { music: '#music-panel', games: '#games-panel', movies: '#movies-panel' }[action];
         if (!panelSelector) return;
         event.preventDefault();
