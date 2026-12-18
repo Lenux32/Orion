@@ -67,7 +67,7 @@ input,textarea{font-family:inherit;border:none;outline:none;color:var(--tn)}
 .ci-c{background:var(--ib);border-radius:8px;display:flex;align-items:flex-end;position:relative}
 .ci-b{width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--tm);flex-shrink:0;cursor:pointer}.ci-b:hover{color:var(--ch)}
 .ci{flex:1;background:transparent;border:none;padding:11px 0;font-size:15px;color:var(--tn);resize:none;line-height:1.375;max-height:200px;min-height:44px}.ci::placeholder{color:var(--tm)}
-.ti{font-size:12px;color:var(--tm);padding:4px 16px 0;height:24px;flex-shrink:0}
+.ti{font-size:12px;color:var(--tm);padding:4px 16px 0;height:24px;flex-shrink:0;transition:color .15s}.ti:empty{visibility:hidden}.ti strong{color:var(--ch);font-weight:600}.td{display:inline-flex;align-items:center;gap:3px;margin-right:6px;vertical-align:middle}.td span{width:5px;height:5px;border-radius:50%;background:var(--br);animation:pulse 1.2s infinite}.td span:nth-child(2){animation-delay:.18s}.td span:nth-child(3){animation-delay:.36s}
 .img-preview{display:none;padding:8px 16px;flex-shrink:0}
 .img-preview.vis{display:flex;align-items:flex-start;gap:8px}
 .img-preview-thumb{position:relative;border-radius:8px;overflow:hidden;background:var(--bs);padding:8px;max-width:200px}
@@ -218,14 +218,32 @@ input,textarea{font-family:inherit;border:none;outline:none;color:var(--tn)}
 .cmd-row:hover{background:rgba(88,101,242,.18)!important}
 .mg-ghost{font-size:15px;color:var(--tm);font-style:italic;opacity:.6;word-wrap:break-word;white-space:pre-wrap}
 .dm-prompt{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:400;display:none;align-items:center;justify-content:center}.dm-prompt.vis{display:flex}
-.dm-box{background:var(--bs);border-radius:8px;max-width:300px;width:90%;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.5)}
-.dm-card-banner{height:60px;background:linear-gradient(135deg,var(--br) 0%,#7c3aed 100%)}
-.dm-card-body{padding:0 16px 16px}
-.dm-card-av{width:68px;height:68px;border-radius:50%;border:4px solid var(--bs);margin-top:-34px;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;color:#fff;background-size:cover;background-position:center;flex-shrink:0}
-.dm-card-name{font-size:16px;font-weight:700;color:var(--hp);margin-top:10px;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
-.dm-card-bio{font-size:13px;color:var(--ct);margin:8px 0 14px;min-height:18px;line-height:1.5;border-top:1px solid var(--sep);padding-top:10px;word-break:break-word;white-space:pre-wrap}
-.dm-btn{width:100%;padding:9px;background:var(--br);color:#fff;border:none;border-radius:4px;font-size:14px;font-weight:600;cursor:pointer;margin-bottom:6px;font-family:inherit}.dm-btn:hover{background:var(--bd)}
-.dm-close{width:100%;padding:7px;background:transparent;color:var(--ct);border:1px solid var(--sep);border-radius:4px;font-size:13px;cursor:pointer;font-family:inherit}.dm-close:hover{color:var(--ch);background:var(--mh)}
+.dm-box{background:#101014;border:1px solid #292932;border-radius:12px;max-width:360px;width:min(360px,calc(100vw - 28px));overflow:hidden;box-shadow:0 18px 55px rgba(0,0,0,.65)}
+.dm-card-banner{height:112px;position:relative;overflow:hidden;background:linear-gradient(135deg,#20233a,#1a3a36)}
+.dm-card-banner svg{width:100%;height:100%;display:block}
+.dm-card-body{padding:0 18px 18px}
+.dm-profile-top{display:flex;align-items:flex-end;justify-content:space-between;margin-top:-36px;position:relative}
+.dm-card-av{width:76px;height:76px;border-radius:50%;border:5px solid #101014;display:flex;align-items:center;justify-content:center;font-size:25px;font-weight:700;color:#fff;background-size:cover;background-position:center;flex-shrink:0;position:relative}
+.dm-card-av::after{content:'';position:absolute;right:0;bottom:1px;width:14px;height:14px;border:3px solid #101014;border-radius:50%;background:#71717a}
+.dm-card-av.is-online::after{background:#23a559}
+.dm-card-presence{font-size:12px;font-weight:600;color:#a1a1aa;padding:0 0 7px}
+.dm-card-presence.is-online{color:#4ade80}
+.dm-card-name{font-size:19px;font-weight:700;color:var(--hp);margin-top:11px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.dm-card-handle{font-size:12px;color:#9b9ba5;margin-top:2px}
+.dm-profile-tools{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 14px}
+.dm-profile-tools select,.dm-profile-tools button{min-width:0;padding:8px 9px;background:#202027;color:#e4e4e7;border:1px solid #303039;border-radius:7px;font:600 12px inherit}
+.dm-profile-tools select{grid-column:1/-1}
+.dm-profile-tools select:focus-visible,.dm-profile-tools button:focus-visible,.dm-btn:focus-visible,.dm-close:focus-visible{outline:2px solid #818cf8;outline-offset:2px}
+.dm-profile-tools button:hover{background:#2a2a34}
+.dm-card-section-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#9b9ba5;margin-bottom:6px}
+.dm-card-bio{font-size:13px;color:#dedee3;margin:0 0 12px;min-height:18px;line-height:1.55;word-break:break-word;white-space:pre-wrap}
+.dm-activity{display:flex;align-items:center;gap:11px;padding:11px;background:#19191f;border:1px solid #292932;border-radius:9px;margin:0 0 14px}
+.dm-activity-icon{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:#292936;color:#c4b5fd;flex:none}
+.dm-activity-label{font-size:11px;color:#9b9ba5}.dm-activity-title{font-size:13px;font-weight:700;color:#eee;margin-top:2px}
+.dm-btn{width:100%;padding:9px;background:var(--br);color:#fff;border:none;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer;margin-bottom:7px;font-family:inherit}.dm-btn:hover{background:var(--bd)}
+.dm-close{width:100%;padding:8px;background:transparent;color:var(--ct);border:1px solid var(--sep);border-radius:6px;font-size:13px;cursor:pointer;font-family:inherit}.dm-close:hover{color:var(--ch);background:var(--mh)}
+.offline-summary{padding:7px 8px 2px;color:var(--tm);font-size:11px}.offline-summary strong{color:#d4d4d8}
+@media(max-width:520px){.dm-box{max-height:calc(100vh - 28px);overflow:auto}.dm-card-banner{height:96px}.dm-card-body{padding-left:15px;padding-right:15px}}
 .dm-notif{position:fixed;bottom:80px;right:20px;background:var(--bs);border:1px solid var(--sep);border-radius:8px;padding:16px;width:280px;z-index:400;display:none;box-shadow:0 4px 16px rgba(0,0,0,.4)}.dm-notif.vis{display:block}
 .dm-notif-title{font-size:14px;font-weight:700;color:var(--hp);margin-bottom:4px}.dm-notif-body{font-size:13px;color:var(--tm);margin-bottom:12px}
 .dm-notif-btns{display:flex;gap:8px}.dm-notif-btns button{flex:1;padding:7px;border-radius:4px;font-size:13px;font-weight:600;cursor:pointer;border:none}
@@ -244,6 +262,91 @@ input,textarea{font-family:inherit;border:none;outline:none;color:var(--tn)}
 /* Auth status bar */
 .auth-bar{position:fixed;bottom:0;left:0;right:0;padding:4px 12px;font-size:11px;font-weight:600;z-index:100;display:none;background:rgba(88,101,242,.15);border-top:1px solid rgba(88,101,242,.3);color:var(--br);text-align:center}
 .auth-bar.vis{display:block}
+
+/* Near-black theme */
+:root{--bt:#050506;--bs:#0b0b0e;--bp:#111115;--mh:rgba(255,255,255,.06);--ms:rgba(255,255,255,.1);--ct:#a1a1aa;--ch:#e4e4e7;--tn:#e4e4e7;--tm:#9b9ba5;--tl:#60a5fa;--hp:#fafafa;--hs:#c4c4cc;--br:#6366f1;--bd:#4f46e5;--ib:#08080a;--sep:#25252b}
+html,body{background:#08080a;color:var(--tn)}
+.srv-list{background:#050506}
+.ch-side,.mem-s{background:#0b0b0e}
+.main{background:#111115}
+.ch-hdr,.srv-hdr{box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.up,.vp{background:#08080a}
+.ci-c{background:#08080a;border:1px solid #25252b}
+.ci-c:focus-within{border-color:#6366f1;box-shadow:0 0 0 2px rgba(99,102,241,.18)}
+.modal,.ban-box,.rules-modal{background:#111115}
+.add-srv-opt,.emoji-picker,.msg-toast,.dm-box{background:#0b0b0e}
+.emoji-picker-search input,.prof-body input,.prof-body textarea{background:#08080a!important}
+#loginModal{background:#08080a!important}
+#loginAvWrap{background:#111115!important;border-color:#25252b!important}
+.mg:hover{background:rgba(255,255,255,.035)}
+.mem-i:hover,.ch-item:hover{background:rgba(255,255,255,.055)}
+.srv-sep{background:#25252b}
+@media(max-width:760px){
+  .mem-s.vis{display:block!important;position:fixed;right:0;top:48px;bottom:0;width:min(300px,82vw);z-index:30;box-shadow:-12px 0 30px rgba(0,0,0,.55)}
+  .mem-s:not(.vis){display:none!important}
+  .ch-side{width:200px;min-width:200px}
+  .ci-w{padding-left:10px;padding-right:10px}
+}
+@media(max-width:520px){
+  .srv-list{width:56px;min-width:56px}
+  .srv-ico{width:40px;height:40px}
+  .ch-side{width:154px;min-width:154px}
+  .srv-hdr{padding:0 10px;font-size:13px}
+  .mg{padding-left:58px;padding-right:10px}
+  .mg-av{left:10px;width:34px;height:34px}
+  .mg.shout-msg{padding-left:55px}
+  .welc-t{font-size:25px}
+  .ch-hdr{padding:0 10px;gap:5px}
+  .ch-hdr-t{font-size:12px}
+  .ci-w{padding-bottom:12px}
+  .emoji-picker{width:min(352px,calc(100vw - 20px));right:-4px}
+}
+.store-ico{color:#c4b5fd;font-size:17px}
+.store-ico:hover{background:#6d28d9;color:#fff;border-radius:16px}
+.mem-s{padding:12px 8px;flex-direction:column}
+.mem-s.vis{display:flex}
+.side-tabs{display:flex;gap:4px;padding:4px;background:#08080a;border-radius:8px;margin:4px 0 12px}
+.side-tab{flex:1;padding:7px 4px;border-radius:6px;color:var(--tm);font-size:11px;font-weight:700}
+.side-tab.on{background:#24242b;color:#fff}
+.side-pane{display:none;overflow:auto;min-height:0;flex:1}
+.side-pane.on{display:block}
+.side-empty{padding:14px 8px;color:var(--tm);font-size:12px;text-align:center}
+.side-row{display:flex;align-items:center;gap:9px;padding:8px;border-radius:8px;margin:3px 0;background:rgba(255,255,255,.025)}
+.side-row:hover{background:rgba(255,255,255,.06)}
+.side-row-main{flex:1;min-width:0;cursor:pointer}
+.side-row-name{font-size:13px;font-weight:600;color:var(--hp);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.side-row-sub{font-size:11px;color:var(--tm)}
+.side-action{padding:5px 8px;border-radius:5px;background:#24242b;color:#ddd;font-size:11px;font-weight:700;white-space:nowrap}
+.side-action:hover{background:#383842}
+.side-action.ok{background:#14532d;color:#bbf7d0}
+.side-action.danger{background:#3b1518;color:#fca5a5}
+.shop-o{position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:220;display:none;align-items:center;justify-content:center;padding:16px}
+.shop-o.vis{display:flex}
+.shop-box{width:min(760px,100%);max-height:min(820px,92vh);overflow:auto;background:#0d0d11;border:1px solid #292932;border-radius:16px;box-shadow:0 20px 70px #000b}
+.shop-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(13,13,17,.96);border-bottom:1px solid #25252b}
+.shop-head-copy{flex:1}.shop-head h2{font-size:21px;color:#fff}.shop-head p{font-size:12px;color:var(--tm);margin-top:3px}
+.shop-close{width:32px;height:32px;border-radius:7px;color:#aaa;font-size:22px}.shop-close:hover{background:#24242b;color:#fff}
+.shop-body{padding:16px 20px 22px}
+.shop-section{margin-bottom:22px}.shop-section h3{font-size:14px;color:#eee;margin-bottom:4px}.shop-section p{font-size:12px;color:var(--tm);margin-bottom:10px}
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}
+.shop-card{display:flex;align-items:center;gap:10px;padding:11px;background:#141419;border:1px solid #292932;border-radius:10px;text-align:left;transition:border-color .15s,transform .15s}
+.shop-card:hover{border-color:#7772ff;transform:translateY(-1px)}
+.shop-preview{width:38px;height:38px;border-radius:50%;background:#20202a;display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;flex:none}
+.shop-card-copy{flex:1;min-width:0}.shop-item-name{font-size:12px;font-weight:700;color:#eee}.shop-item-note{font-size:10px;color:var(--tm);margin-top:2px}
+.shop-equip{font-size:10px;font-weight:700;color:#a5b4fc}
+.cos-ring-aurora{box-shadow:0 0 0 3px #34d399,0 0 12px 4px #22d3ee99;animation:shopAurora 3s linear infinite}
+.cos-ring-lava{box-shadow:0 0 0 3px #f97316,0 0 13px 4px #ef444499;animation:shopLava 1.8s ease-in-out infinite}
+.cos-ring-prism{box-shadow:0 0 0 3px #bf5af2,0 0 14px 4px #32ade688;animation:shopHue 3s linear infinite}
+@keyframes shopAurora{50%{filter:hue-rotate(90deg)}}@keyframes shopLava{50%{box-shadow:0 0 0 3px #fde047,0 0 18px 6px #ef4444}}
+@keyframes shopHue{to{filter:hue-rotate(360deg)}}
+.cos-name-neon{color:#4ade80!important;text-shadow:0 0 7px #22c55e88}
+.cos-name-gold{background:linear-gradient(90deg,#b45309,#fde047,#fff,#fde047);background-clip:text;-webkit-background-clip:text;color:transparent!important;font-weight:800!important}
+.cos-name-aurora{background:linear-gradient(90deg,#34d399,#22d3ee,#a78bfa,#34d399);background-size:250% 100%;background-clip:text;-webkit-background-clip:text;color:transparent!important;animation:shopNameFlow 4s linear infinite}
+@keyframes shopNameFlow{to{background-position:250% 0}}
+.mg.cos-bubble-midnight{background:rgba(37,56,105,.16);border-left:2px solid #6366f1}
+.mg.cos-bubble-ember{background:rgba(124,45,18,.16);border-left:2px solid #f97316}
+.mg.cos-bubble-aurora{background:linear-gradient(90deg,rgba(16,185,129,.12),rgba(99,102,241,.12));border-left:2px solid #34d399}
+@media(max-width:520px){.shop-body{padding:13px}.shop-head{padding:14px}.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -320,6 +423,10 @@ input,textarea{font-family:inherit;border:none;outline:none;color:var(--tn)}
 </div>
 </div>
 
+<div class="shop-o" id="shopModal" onclick="if(event.target===this)closeStore()">
+<div class="shop-box"><div class="shop-head"><div class="shop-head-copy"><h2>Cosmetics</h2><p>Pick a look for your profile. These items are free to equip on this device.</p></div><button class="shop-close" onclick="closeStore()" aria-label="Close">×</button></div><div class="shop-body" id="shopBody"></div></div>
+</div>
+
 <div id="addSrvModal" class="modal-o hide">
 <div class="modal">
 <div class="modal-close" onclick="$('addSrvModal').classList.add('hide')">&times;</div>
@@ -356,6 +463,7 @@ input,textarea{font-family:inherit;border:none;outline:none;color:var(--tn)}
 <div class="srv-list" id="srvList">
 <div class="srv-ico on" onclick="switchSrv(0)"><svg width="28" height="20" viewBox="0 0 28 20"><path fill="currentColor" d="M23.02 1.08C21.28.28 19.4-.27 17.44-.58c-.24.42-.52.98-.72 1.42a24.44 24.44 0 00-7.3 0c-.2-.44-.48-1-.72-1.42-1.96.32-3.84.86-5.58 1.66C.47 5.42-.28 9.64.09 13.8c2.38 1.72 4.68 2.76 6.94 3.44.56-.74 1.06-1.54 1.48-2.38-.82-.3-1.6-.66-2.34-1.1.2-.14.38-.28.56-.44a16.88 16.88 0 0014.4 0c.18.16.38.3.56.44-.74.44-1.52.82-2.34 1.1.42.84.92 1.64 1.48 2.38 2.26-.68 4.56-1.72 6.94-3.44.44-4.76-.76-8.94-3.26-12.72zM9.34 11.34c-1.12 0-2.04-1.02-2.04-2.26s.9-2.26 2.04-2.26 2.06 1.02 2.04 2.26c0 1.24-.9 2.26-2.04 2.26zm7.56 0c-1.12 0-2.04-1.02-2.04-2.26s.9-2.26 2.04-2.26 2.06 1.02 2.04 2.26c0 1.24-.9 2.26-2.04 2.26z"/></svg></div>
 <div class="srv-ico profile" id="srvProfile" onclick="openProf()" title="Edit Profile"><div class="prof-av-init" id="srvProfInit" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:#fff;border-radius:50%"></div><img id="srvProfImg" style="display:none;width:100%;height:100%;object-fit:cover;border-radius:50%"></div>
+<div class="srv-ico store-ico" onclick="openStore()" title="Cosmetics Store"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 7V6a5 5 0 0 1 10 0v1h3l1 14H3L4 7h3zm2 0h6V6a3 3 0 0 0-6 0v1zm-2 3v2h2v-2H7zm8 0v2h2v-2h-2z"/></svg></div>
 <div class="srv-sep"></div>
 <div id="srvIcons"></div>
 <div class="srv-sep" id="addSep"></div>
@@ -380,7 +488,7 @@ input,textarea{font-family:inherit;border:none;outline:none;color:var(--tn)}
 <div class="ch-hdr-n" id="chN">general</div><div class="ch-hdr-d"></div><div class="ch-hdr-t" id="chT">Welcome to the server!</div>
 <div class="ch-hdr-b" onclick="togMem()"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8C14 10.2 12.2 12 10 12 7.8 12 6 10.2 6 8 6 5.8 7.8 4 10 4 12.2 4 14 5.8 14 8ZM2 19C2 15.5 5.3 13 10 13 14.7 13 18 15.5 18 19V20H2V19Z"/><path fill="currentColor" d="M18 17V20H22V17C22 14.8 20.3 13.1 17.4 12.2 18.4 13.3 19 14.7 19 16.2L18 17Z"/><path fill="currentColor" d="M18 5C19.7 5 21 6.3 21 8 21 9.7 19.7 11 18 11 17.5 11 17.1 10.9 16.7 10.7 17.3 9.9 17.6 9 17.6 8 17.6 7 17.3 6.1 16.7 5.3 17.1 5.1 17.5 5 18 5Z"/></svg></div></div>
 <div style="position:relative;flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden"><div class="msgs-w" id="mw"><div class="msgs-s"><div class="msgs-c" id="mc"></div></div></div><button class="scroll-btn" id="scrollBtn" onclick="scrollToBottom()" title="Jump to bottom">↓</button></div>
-<div class="ti" id="ti"></div>
+<div class="ti" id="ti" role="status" aria-live="polite" aria-atomic="true"></div>
 <div class="shout-hint" id="shoutHint"></div>
 <div id="cmdDropdown" style="display:none;position:absolute;bottom:72px;left:16px;right:16px;background:#2b2d31;border:1px solid #3f4147;border-radius:8px;max-height:220px;overflow-y:auto;z-index:50;box-shadow:0 -4px 16px rgba(0,0,0,.4)"></div>
 
@@ -393,17 +501,25 @@ input,textarea{font-family:inherit;border:none;outline:none;color:var(--tn)}
 <div class="emoji-grid" id="emojiGrid"></div>
 </div>
 </div></div></div>
-<div class="mem-s vis" id="memS"><div class="mem-cat" id="memC">ONLINE — 1</div><div id="memL"></div></div>
+<div class="mem-s vis" id="memS">
+<div class="mem-cat">Social</div>
+<div class="side-tabs"><button class="side-tab on" id="tabOnline" onclick="showSideTab('online')">Online</button><button class="side-tab" id="tabFriends" onclick="showSideTab('friends')">Friends</button><button class="side-tab" id="tabRequests" onclick="showSideTab('requests')">DMs<span id="requestBadge" class="reddot" style="display:none">0</span></button></div>
+<div class="side-pane on" id="paneOnline"><div class="mem-cat" id="memC">ONLINE — 1</div><div class="offline-summary" id="offlineSummary">OFFLINE — 0</div><div id="memL"></div></div>
+<div class="side-pane" id="paneFriends"><div id="friendsList"></div></div>
+<div class="side-pane" id="paneRequests"><div id="requestsList"></div></div>
+</div>
 </div>
 
-<div class="dm-prompt" id="dmPrompt">
+<div class="dm-prompt" id="dmPrompt" role="dialog" aria-modal="true" aria-label="Profile">
 <div class="dm-box">
-<div class="dm-card-banner" id="dmCardBanner"></div>
+<div class="dm-card-banner" id="dmCardBanner" aria-hidden="true"><svg viewBox="0 0 360 112" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="catBannerBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27294a"/><stop offset="1" stop-color="#174039"/></linearGradient></defs><rect width="360" height="112" fill="url(#catBannerBg)"/><circle cx="286" cy="30" r="54" fill="#ffffff" opacity=".04"/><path d="M235 73 242 33 270 51Q288 43 306 51L334 33 341 73Q345 104 288 108 231 104 235 73Z" fill="#c4b5fd" opacity=".22"/><path d="M253 55 247 42 265 52M321 52 339 42 333 58" fill="#f0abfc" opacity=".5"/><circle cx="272" cy="72" r="3" fill="#e4e4e7"/><circle cx="305" cy="72" r="3" fill="#e4e4e7"/><path d="M284 81q4 4 8 0" fill="none" stroke="#e4e4e7" stroke-width="2" stroke-linecap="round"/></svg></div>
 <div class="dm-card-body">
-<div class="dm-card-av" id="dmCardAv"></div>
-<div class="dm-card-name" id="dmCardName"></div>
-<div class="dm-card-bio" id="dmCardBio"></div>
-<button class="dm-btn" onclick="confirmDm()">💬 Direct Message</button>
+<div class="dm-profile-top"><div class="dm-card-av" id="dmCardAv"></div><div class="dm-card-presence" id="dmCardPresence">Offline</div></div>
+<div class="dm-card-name" id="dmCardName"></div><div class="dm-card-handle" id="dmCardHandle"></div>
+<div class="dm-profile-tools"><select id="profileStatusSelect" aria-label="Set your online status"><option value="online">Online</option><option value="idle">Idle</option><option value="dnd">Do Not Disturb</option><option value="invisible">Invisible</option></select><button type="button" onclick="applyProfileStatus()">Set status</button><button type="button" onclick="editProfileFromCard()">Edit profile</button><span></span></div>
+<div class="dm-card-section-title">About me</div><div class="dm-card-bio" id="dmCardBio"></div>
+<div class="dm-activity"><div class="dm-activity-icon" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24"><path fill="currentColor" d="M7 6h10a4 4 0 0 1 3.8 2.8l1.1 3.5a3 3 0 0 1-4.8 3.2L14.8 13H9.2l-2.3 2.5a3 3 0 0 1-4.8-3.2l1.1-3.5A4 4 0 0 1 7 6Zm1 2v2H6v2h2v2h2v-2h2v-2h-2V8H8Zm8 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm2 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z"/></svg></div><div><div class="dm-activity-label">Playing a game</div><div class="dm-activity-title">Candy Crush</div></div></div>
+<button class="dm-btn" id="dmActionBtn" onclick="confirmDm()">💬 Direct Message</button>
 <button class="dm-close" onclick="closeDmPrompt()">Close</button>
 </div></div></div>
 
@@ -740,20 +856,31 @@ async function sha256(str){
   return Array.from(new Uint8Array(bits)).map(function(b){return b.toString(16).padStart(2,'0')}).join('');
 }
 
-var S={u:'',ac:'',nc:'',uid:'',bio:'',_loginPic:null,
-  servers:[],si:0,mt:false,df:false,mv:true,
+var S={u:'',ac:'',nc:'',uid:'',bio:'',status:'online',_loginPic:null,
+  servers:[],si:0,mt:false,df:false,mv:true,friends:[],cosmetics:{ring:'none',name:'none',bubble:'none'},
   tu:{},tto:null,it:false,pendingImgs:[],lastSentTs:0
 };
+var COSMETIC_ITEMS={
+  ring:[{id:'none',name:'No Ring',note:'Clean and simple'},{id:'aurora',name:'Aurora Ring',note:'Animated green-blue glow'},{id:'lava',name:'Lava Ring',note:'Warm pulsing fire'},{id:'prism',name:'Prism Ring',note:'Color-shifting glow'}],
+  name:[{id:'none',name:'Default Name',note:'Your usual profile color'},{id:'neon',name:'Neon Green',note:'Bright terminal glow'},{id:'gold',name:'Gold Shine',note:'A polished gold gradient'},{id:'aurora',name:'Aurora Name',note:'Flowing spectrum'}],
+  bubble:[{id:'none',name:'Default Messages',note:'Standard chat appearance'},{id:'midnight',name:'Midnight',note:'Indigo edge and tint'},{id:'ember',name:'Ember',note:'Warm orange accent'},{id:'aurora',name:'Aurora',note:'Cool blended glow'}]
+};
+function loadCosmetics(){try{var c=JSON.parse(localStorage.getItem('dc_cosmetics')||'{}');S.cosmetics=Object.assign(S.cosmetics,c)}catch(e){}}
+function saveCosmetics(){try{localStorage.setItem('dc_cosmetics',JSON.stringify(S.cosmetics))}catch(e){}}
+function loadFriends(){try{S.friends=JSON.parse(localStorage.getItem('dc_friends_'+S.uid)||'[]')}catch(e){S.friends=[]}}
+function saveFriends(){try{localStorage.setItem('dc_friends_'+S.uid,JSON.stringify(S.friends))}catch(e){}}
 
 function CS(){return S.servers[S.si]}
 
 function checkVersion(v){
+  // A version mismatch should never prevent users from continuing to chat.
   if(typeof v==='number'&&v>CLIENT_VERSION&&v<=CLIENT_VERSION+10){
-    $('oodVer').textContent='Your version: '+CLIENT_VERSION+' — Server version: '+v;
-    $('oodScreen').classList.add('vis');
-    if(pn){clearInterval(hbTimer);try{pn.unsubscribeAll()}catch(e){}}
-    if(vcLocalStream){vcLocalStream.getTracks().forEach(function(t){t.stop()});vcLocalStream=null}
-    if(vcPeer){try{vcPeer.destroy()}catch(e){}}
+    var ab=$('authBar');
+    if(ab){
+      ab.textContent='A newer client version is available; you can keep chatting.';
+      ab.classList.add('vis');
+      setTimeout(function(){ab.classList.remove('vis')},4000);
+    }
   }
 }
 
@@ -765,13 +892,16 @@ function doJoin(){
   var storedUid=null;try{storedUid=localStorage.getItem('dc_puid')}catch(e){}
   if(!storedUid){storedUid='u'+Date.now().toString(36)+Math.random().toString(36).substr(2,6);try{localStorage.setItem('dc_puid',storedUid)}catch(e){}}
   S.uid=storedUid;
+  loadCosmetics();loadFriends();
   _finishJoin();
 }
 
 async function _finishJoin(){
   $('loginModal').style.display='none';
   $('app').style.display='flex';
+  try{S.status=localStorage.getItem('dc_status')||'online'}catch(e){}
   $('myN').textContent=S.u;$('myAv').style.background=S.ac;$('myAvL').textContent=ini(S.u);
+  $('myRankLabel').textContent=S.status==='invisible'?'Invisible':S.status==='dnd'?'Do Not Disturb':S.status==='idle'?'Idle':'Online';
   S.customPic=S._loginPic||null;
   if(S.customPic){
     $('myAv').style.backgroundImage='url('+S.customPic+')';
@@ -915,8 +1045,10 @@ function onMsg(e){
   if(ch===dmInviteChannel(S.uid)){
     if(d.t==='dm_invite'&&d.from!==S.uid){
       _pendingDmInvite={code:d.code,fromName:d.fromName,fromUid:d.from};
+      if(!_dmRequests.some(function(r){return r.fromUid===d.from&&r.code===d.code}))_dmRequests.push(_pendingDmInvite);
       $('dmNotifBody').textContent=esc(d.fromName)+' wants to start a DM with you.';
       $('dmNotif').classList.add('vis');
+      renderSocialPanel();
     }
     return;
   }
@@ -995,9 +1127,16 @@ function reapMembers(){
 }
 
 function onSig(e){
-  var d=e.message,uid=e.publisher;if(uid===S.uid)return;
-  if(d.t==='typ'){if(S.tu[uid])clearTimeout(S.tu[uid].to);S.tu[uid]={u:d.u,to:setTimeout(function(){delete S.tu[uid];updTI()},3000)};updTI()}
-  else if(d.t==='styp'){if(S.tu[uid])clearTimeout(S.tu[uid].to);delete S.tu[uid];updTI()}
+  var d=e.message,uid=e.publisher,channel=e.channel||'';if(uid===S.uid)return;
+  if(d.t==='typ'){
+    if(S.tu[uid])clearTimeout(S.tu[uid].to);
+    S.tu[uid]={u:d.u,channel:channel,to:setTimeout(function(){delete S.tu[uid];updTI()},3500)};
+    updTI();
+  }
+  else if(d.t==='styp'){
+    if(S.tu[uid])clearTimeout(S.tu[uid].to);
+    delete S.tu[uid];updTI();
+  }
 }
 
 function ss(t,x){var e=$('cst');e.className='cst '+(t==='con'?'con':'ok');e.textContent=x}
@@ -1253,6 +1392,7 @@ function render(){
     var m=ms[i];
     if(m.t==='s'){h+='<div class="sys">\u2014 '+esc(m.x)+'</div>';la=null;continue}
     var fx=m.fx||null;
+    var cosBubble=m.uid===S.uid&&S.cosmetics.bubble!=='none'?' cos-bubble-'+S.cosmetics.bubble:'';
     if(m.shout&&!fx)fx='shout';
     var ng=m.a!==la||(m.ts-lt>420000)||(fx==='shout');
     var content=buildContent(m.x,fx,i);
@@ -1266,13 +1406,16 @@ function render(){
       var avStyle=m.pic?'background-image:url('+m.pic+');background-size:cover;background-position:center;background-color:'+(m.ac||'var(--br)'):'background:'+(m.ac||'var(--br)');
       var avContent=m.pic?'':ini(m.a);
       var reqLabel=m.uid===ORION_AI_UID&&m.req?'<span style="font-size:11px;color:var(--ct);margin-left:8px">asked by <strong style="color:var(--hp);font-weight:600">'+esc(m.req)+'</strong></span>':'';
-      h+='<div class="mg hdr'+shoutCls+'">'+delBtn+'<div class="mg-av" style="'+avStyle+'" onclick="openDmPrompt(\''+m.uid+'\',\''+m.a.replace(/'/g,"\\'")+'\')" title="DM '+esc(m.a)+'">'+avContent+'</div><div class="mg-h"><span class="mg-a" style="color:'+(m.nc||'#fff')+'" onclick="openDmPrompt(\''+m.uid+'\',\''+m.a.replace(/'/g,"\\'")+'\')">'+esc(m.a)+'</span>'+badge+fxLabel+'<span class="mg-ts">'+ft(m.ts)+'</span>'+reqLabel+'</div>'+content+'</div>';
+      var ownNameClass=m.uid===S.uid&&S.cosmetics.name!=='none'?' cos-name-'+S.cosmetics.name:'';
+      var ownRingClass=m.uid===S.uid&&S.cosmetics.ring!=='none'?' cos-ring-'+S.cosmetics.ring:'';
+      h+='<div class="mg hdr'+shoutCls+cosBubble+'">'+delBtn+'<div class="mg-av'+ownRingClass+'" style="'+avStyle+'" onclick="openDmPrompt(\''+m.uid+'\',\''+m.a.replace(/'/g,"\\'")+'\')" title="DM '+esc(m.a)+'">'+avContent+'</div><div class="mg-h"><span class="mg-a'+ownNameClass+'" style="color:'+(m.nc||'#fff')+'" onclick="openDmPrompt(\''+m.uid+'\',\''+m.a.replace(/'/g,"\\'")+'\')">'+esc(m.a)+'</span>'+badge+fxLabel+'<span class="mg-ts">'+ft(m.ts)+'</span>'+reqLabel+'</div>'+content+'</div>';
     } else {
-      h+='<div class="mg'+shoutCls+'">'+delBtn+content+'</div>';
+      h+='<div class="mg'+shoutCls+cosBubble+'">'+delBtn+content+'</div>';
     }
     la=m.a;lt=m.ts;
   }
   c.innerHTML=h;
+  applyCosmetics();
   if(atBottom){w.scrollTop=w.scrollHeight;}
   else{w.scrollTop=prevScrollTop+(w.scrollHeight-prevScrollHeight);}
   updScrollBtn();
@@ -1388,7 +1531,14 @@ function updCmdDropdown(val){
   }).join('');
 }
 function pickCmd(cmd){var i=$('chatIn');i.value=cmd+' ';i.focus();$('cmdDropdown').style.display='none';}
-function updTI(){var e=$('ti'),us=[];var keys=Object.keys(S.tu);for(var i=0;i<keys.length;i++)us.push(S.tu[keys[i]].u);if(!us.length){e.innerHTML='';return}var d='<span class="td"><span></span><span></span><span></span></span>';e.innerHTML=us.length===1?d+'<strong>'+esc(us[0])+'</strong> is typing...':us.length<=3?d+'<strong>'+us.map(esc).join(', ')+'</strong> are typing...':d+'Several people are typing...'}
+function updTI(){
+  var e=$('ti'),us=[],channel=CS()?sc(CS().ch):'';
+  var keys=Object.keys(S.tu);
+  for(var i=0;i<keys.length;i++)if(S.tu[keys[i]].channel===channel)us.push(S.tu[keys[i]].u);
+  if(!us.length){e.innerHTML='';return}
+  var dots='<span class="td" aria-hidden="true"><span></span><span></span><span></span></span>';
+  e.innerHTML=us.length===1?dots+'<strong>'+esc(us[0])+'</strong> is typing...':us.length<=3?dots+'<strong>'+us.map(esc).join(', ')+'</strong> are typing...':dots+'Several people are typing...';
+}
 
 // ═══════ MEMBERS ═══════
 function togMem(){S.mv=!S.mv;$('memS').classList.toggle('vis',S.mv)}
@@ -1397,7 +1547,9 @@ function updMem(){
   var myBadge=getMyRankBadge();
   var myAvStyle=S.customPic?'background-image:url('+S.customPic+');background-size:cover;background-position:center':'background:'+S.ac;
   var myAvContent=S.customPic?'':''+ini(S.u);
-  var h='<div class="mem-i"><div class="mem-av" style="'+myAvStyle+'">'+myAvContent+'<div class="sd"></div></div><div class="mem-n" style="color:'+S.nc+'">'+esc(S.u)+myBadge+'</div></div>';
+  var ringClass=S.cosmetics.ring!=='none'?' cos-ring-'+S.cosmetics.ring:'';
+  var nameClass=S.cosmetics.name!=='none'?' cos-name-'+S.cosmetics.name:'';
+  var h='<div class="mem-i"><div class="mem-av'+ringClass+'" style="'+myAvStyle+'">'+myAvContent+'<div class="sd"></div></div><div class="mem-n'+nameClass+'" style="color:'+S.nc+'">'+esc(S.u)+myBadge+'</div></div>';
   var n=1,keys=Object.keys(CS().mem);
   for(var i=0;i<keys.length;i++){
     var uid=keys[i],p=CS().mem[uid];n++;
@@ -1417,9 +1569,15 @@ function updMem(){
     }
     var pAvStyle=p.pic?'background-image:url('+p.pic+');background-size:cover;background-position:center':'background:'+(p.ac||'var(--br)');
     var pAvContent=p.pic?'':ini(p.u);
+    var isFriend=S.friends.some(function(f){return f.uid===uid});
+    modBtns='<div class="mem-btns"><div class="mem-btn" title="'+(isFriend?'Remove friend':'Add friend')+'" onclick="event.stopPropagation();toggleFriend(\''+uid+'\',\''+p.u.replace(/'/g,"\\'")+'\')">'+(isFriend?'✓':'＋')+'</div>'+modBtns.replace('<div class="mem-btns">','').replace('</div></div>','')+'</div>';
     h+='<div class="mem-i" onclick="openDmPrompt(\''+uid+'\',\''+p.u.replace(/'/g,"\\'")+'\')"><div class="mem-av" style="'+pAvStyle+'">'+pAvContent+'<div class="sd"></div></div><div class="mem-n" style="color:'+(p.nc||'var(--ct)')+'">'+esc(p.u)+pBadge+'</div>'+modBtns+'</div>';
   }
   $('memL').innerHTML=h;$('memC').textContent='ONLINE \u2014 '+n;
+  var onlineIds={};S.servers.forEach(function(srv){Object.keys(srv.mem||{}).forEach(function(uid){onlineIds[uid]=true})});
+  var offlineCount=(S.friends||[]).filter(function(friend){return !onlineIds[friend.uid]}).length;
+  var offEl=$('offlineSummary');if(offEl)offEl.innerHTML='OFFLINE — <strong>'+offlineCount+'</strong> <span>(friends)</span>';
+  renderSocialPanel();applyCosmetics();
 }
 
 // ═══════ MOD ACTIONS (server-backed) ═══════
@@ -1545,6 +1703,26 @@ function updVC(){
 }
 
 // ═══════ PROFILE ═══════
+function cosmeticClass(type,id){return id&&id!=='none'?'cos-'+type+'-'+id:''}
+function applyCosmetics(){
+  var ring=cosmeticClass('ring',S.cosmetics.ring);
+  ['myAv','srvProfile'].forEach(function(id){var el=$(id);if(el){el.className=el.className.replace(/\s?cos-ring-[\w-]+/g,'');if(ring)el.classList.add(ring)}});
+  var nm=$('myN');if(nm){nm.className=nm.className.replace(/\s?cos-name-[\w-]+/g,'');var nameFx=cosmeticClass('name',S.cosmetics.name);if(nameFx)nm.classList.add(nameFx)}
+}
+function openStore(){renderStore();$('shopModal').classList.add('vis')}
+function closeStore(){$('shopModal').classList.remove('vis')}
+function equipCosmetic(type,id){if(!COSMETIC_ITEMS[type]||!COSMETIC_ITEMS[type].some(function(item){return item.id===id}))return;S.cosmetics[type]=id;saveCosmetics();renderStore();render();updMem();applyCosmetics()}
+function renderStore(){
+  var labels={ring:'Avatar Rings',name:'Name Styles',bubble:'Message Bubbles'};
+  $('shopBody').innerHTML=Object.keys(COSMETIC_ITEMS).map(function(type){
+    var items=COSMETIC_ITEMS[type];
+    return '<section class="shop-section"><h3>'+labels[type]+'</h3><p>Choose a style to preview it across your profile.</p><div class="shop-grid">'+items.map(function(item){
+      var active=S.cosmetics[type]===item.id;
+      var preview=type==='ring'?'<div class="shop-preview '+(item.id==='none'?'':'cos-ring-'+item.id)+'">'+ini(S.u)+'</div>':type==='name'?'<div class="shop-preview cos-name-'+item.id+'">Aa</div>':'<div class="shop-preview" style="border-radius:8px">✦</div>';
+      return '<button class="shop-card" onclick="equipCosmetic(\''+type+'\',\''+item.id+'\')">'+preview+'<span class="shop-card-copy"><span class="shop-item-name">'+item.name+'</span><span class="shop-item-note">'+item.note+'</span></span><span class="shop-equip">'+(active?'EQUIPPED':'EQUIP')+'</span></button>';
+    }).join('')+'</div></section>';
+  }).join('');
+}
 function openProf(){
   $('profNameIn').value=S.u;$('profBioIn').value=S.bio||'';$('profVerNum').textContent=CLIENT_VERSION;$('profAvName').textContent=S.u;
   if(S.customPic){$('profAvImg').src=S.customPic;$('profAvImg').style.display='block';$('profAvInit').style.display='none';}
@@ -1605,29 +1783,80 @@ function saveProf(){
 // ═══════ DIRECT MESSAGES ═══════
 var _pendingDm=null;
 var _pendingDmInvite=null;
+var _dmRequests=[];
 var _dmMap={};
+var _sideTab='online';
+function showSideTab(tab){
+  _sideTab=tab;
+  ['online','friends','requests'].forEach(function(name){$('pane'+name.charAt(0).toUpperCase()+name.slice(1)).classList.toggle('on',name===tab);$('tab'+name.charAt(0).toUpperCase()+name.slice(1)).classList.toggle('on',name===tab)});
+  if(tab==='friends'||tab==='requests')renderSocialPanel();
+}
+function toggleFriend(uid,name){
+  var idx=S.friends.findIndex(function(f){return f.uid===uid});
+  if(idx>=0)S.friends.splice(idx,1);else S.friends.push({uid:uid,name:name});
+  saveFriends();updMem();renderSocialPanel();
+}
+function renderSocialPanel(){
+  var fl=$('friendsList'),rl=$('requestsList');if(!fl||!rl)return;
+  var friends=S.friends||[];
+  fl.innerHTML=friends.length?friends.map(function(f){
+    var online=null;for(var i=0;i<S.servers.length;i++){if(S.servers[i].mem[f.uid]){online=S.servers[i].mem[f.uid];break}}
+    var name=(online&&online.u)||f.name||'Friend';
+    return '<div class="side-row"><div class="mem-av" style="background:'+(online&&online.ac||'var(--br)')+'">'+ini(name)+'<div class="sd" style="display:'+(online?'block':'none')+'"></div></div><div class="side-row-main" onclick="openDmPrompt(\''+f.uid+'\',\''+name.replace(/'/g,"\\'")+'\')"><div class="side-row-name">'+esc(name)+'</div><div class="side-row-sub">'+(online?'Online':'Offline')+'</div></div><button class="side-action danger" onclick="toggleFriend(\''+f.uid+'\',\''+name.replace(/'/g,"\\'")+'\')" title="Remove friend">×</button></div>';
+  }).join(''):'<div class="side-empty">No friends yet. Add someone from the Online tab.</div>';
+  rl.innerHTML=_dmRequests.length?_dmRequests.map(function(r,i){return '<div class="side-row"><div class="mem-av" style="background:var(--br)">'+ini(r.fromName)+'<div class="sd"></div></div><div class="side-row-main"><div class="side-row-name">'+esc(r.fromName)+'</div><div class="side-row-sub">DM request</div></div><button class="side-action ok" onclick="acceptDmRequest('+i+')">Accept</button><button class="side-action danger" onclick="declineDmRequest('+i+')">×</button></div>'}).join(''):'<div class="side-empty">No pending DM requests.</div>';
+  var badge=$('requestBadge');if(badge){badge.textContent=_dmRequests.length;badge.style.display=_dmRequests.length?'inline-block':'none'}
+}
+function acceptDmRequest(index){var req=_dmRequests[index];if(!req)return;_dmRequests.splice(index,1);if(_pendingDmInvite&&_pendingDmInvite.code===req.code){_pendingDmInvite=null;$('dmNotif').classList.remove('vis')}_dmMap[req.fromUid]=req.code;renderSocialPanel();addDmServer(req.code,'DM: '+req.fromName)}
+function declineDmRequest(index){var req=_dmRequests[index];if(!req)return;_dmRequests.splice(index,1);if(_pendingDmInvite&&_pendingDmInvite.code===req.code){_pendingDmInvite=null;$('dmNotif').classList.remove('vis')}renderSocialPanel()}
 
 function dmInviteChannel(uid){return 'dc.inv.'+uid;}
 
 function openDmPrompt(uid,name){
-  if(!uid||uid===S.uid)return;
-  if(_dmMap[uid]){var code=_dmMap[uid];for(var i=0;i<S.servers.length;i++){if(S.servers[i].code===code){switchSrv(i+1);return;}}}
+  if(!uid)return;
   _pendingDm={uid:uid,name:name};
   var mem=null;
   for(var i=0;i<S.servers.length;i++){if(S.servers[i].mem[uid]){mem=S.servers[i].mem[uid];break;}}
+  var own=uid===S.uid;
+  if(own)mem={u:S.u,ac:S.ac,nc:S.nc,bio:S.bio,pic:S.customPic||null};
   var avEl=$('dmCardAv');
   var avColor=(mem&&mem.ac)||hc(name,CL);
   if(mem&&mem.pic){avEl.style.backgroundImage='url('+mem.pic+')';avEl.style.backgroundColor=avColor;avEl.textContent='';}
   else{avEl.style.backgroundImage='';avEl.style.backgroundColor=avColor;avEl.textContent=ini(name);}
-  $('dmCardBanner').style.background='linear-gradient(135deg,'+avColor+' 0%,#7c3aed 100%)';
+  var online=own||!!mem;
+  avEl.classList.toggle('is-online',online);
+  $('dmCardPresence').textContent=own?(S.status==='invisible'?'Invisible':S.status==='dnd'?'Do Not Disturb':S.status==='idle'?'Idle':'Online'):(online?'Online':'Offline');
+  $('dmCardPresence').classList.toggle('is-online',online);
   $('dmCardName').innerHTML=esc(name)+getRankBadge(uid);
+  $('dmCardHandle').textContent='@'+String(name||'user').toLowerCase().replace(/[^a-z0-9_]/g,'_');
   $('dmCardBio').textContent=(mem&&mem.bio)||'No bio set.';
+  $('profileStatusSelect').value=S.status||'online';
+  $('profileStatusSelect').disabled=!own;
+  $('profileStatusSelect').style.opacity=own?'1':'.55';
+  $('profileStatusSelect').title=own?'Set your visible status':'Only your own status can be changed here';
+  $('dmActionBtn').style.display=own?'none':'block';
   $('dmPrompt').classList.add('vis');
 }
 function closeDmPrompt(){$('dmPrompt').classList.remove('vis');_pendingDm=null;}
+function editProfileFromCard(){closeDmPrompt();openProf();}
+function applyProfileStatus(){
+  if(!$('profileStatusSelect')||$('profileStatusSelect').disabled)return;
+  S.status=$('profileStatusSelect').value;
+  try{localStorage.setItem('dc_status',S.status)}catch(e){}
+  var label=S.status==='invisible'?'Invisible':S.status==='dnd'?'Do Not Disturb':S.status==='idle'?'Idle':'Online';
+  $('dmCardPresence').textContent=label;
+  $('dmCardPresence').classList.toggle('is-online',S.status==='online');
+  $('dmCardAv').classList.toggle('is-online',S.status==='online');
+  var rank=$('myRankLabel');if(rank)rank.textContent=label;
+  if(CS())updMem();
+}
 function confirmDm(){
-  if(!_pendingDm)return;
+  if(!_pendingDm||_pendingDm.uid===S.uid)return;
   var target=_pendingDm;closeDmPrompt();
+  if(_dmMap[target.uid]){
+    var existing=S.servers.findIndex(function(srv){return srv.code===_dmMap[target.uid]});
+    if(existing>=0){switchSrv(existing+1);return;}
+  }
   var code='dm'+Math.random().toString(36).substr(2,10);
   _dmMap[target.uid]=code;
   addDmServer(code,'DM: '+target.name);
@@ -1644,12 +1873,14 @@ function addDmServer(code,name){
 }
 function acceptDmInvite(){
   if(!_pendingDmInvite)return;
-  $('dmNotif').classList.remove('vis');
-  _dmMap[_pendingDmInvite.fromUid]=_pendingDmInvite.code;
-  addDmServer(_pendingDmInvite.code,'DM: '+_pendingDmInvite.fromName);
-  _pendingDmInvite=null;
+  var idx=_dmRequests.findIndex(function(r){return r.code===_pendingDmInvite.code});
+  if(idx>=0)acceptDmRequest(idx);else{$('dmNotif').classList.remove('vis');_dmMap[_pendingDmInvite.fromUid]=_pendingDmInvite.code;addDmServer(_pendingDmInvite.code,'DM: '+_pendingDmInvite.fromName);_pendingDmInvite=null;}
 }
-function declineDmInvite(){$('dmNotif').classList.remove('vis');_pendingDmInvite=null;}
+function declineDmInvite(){
+  $('dmNotif').classList.remove('vis');
+  if(_pendingDmInvite){var idx=_dmRequests.findIndex(function(r){return r.code===_pendingDmInvite.code});if(idx>=0)_dmRequests.splice(idx,1)}
+  _pendingDmInvite=null;renderSocialPanel();
+}
 
 // ═══════ MESSAGE TOAST ═══════
 var _toastTimer=null;
