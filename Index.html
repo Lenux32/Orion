@@ -6,7 +6,6 @@
   <title>Stark — study</title>
   <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
   <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
-  <link rel="preconnect" href="https://cdn.pubnub.com" crossorigin>
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <style>
     :root{color-scheme:dark;--bg:#100707;--panel:#251313;--line:#4d2021;--text:#f4eeee;--muted:#b79c9c;--red:#ff3346}
@@ -1956,7 +1955,7 @@
     </div>
   </section>
   <header class="browser" aria-label="Browser toolbar"><div class="nav" aria-hidden="true"><svg class="toolbar-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6M9 12h11"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6M4 12h11"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-5L4 8"/><path d="M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2"/><path d="M20 20v-4h-4"/></svg></div><div class="address"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 15 .7 2.3L22 18l-2.3.7L19 21l-.7-2.3L14 18l2.3-.7L19 15Z"/></svg><span>web:games</span><kbd>Ctrl K</kbd><input class="refract-address-input" type="search" placeholder="Search or enter a website" aria-label="Search or enter a website" autocomplete="off"></div><div class="mini-player" id="mini-player" hidden><button class="mini-art-button" id="mini-open-music" type="button" title="Open music library" aria-label="Open music library"><span class="mini-vinyl"><img id="mini-art" alt=""></span></button><button class="mini-track" id="mini-track" type="button" title="Open music library"><strong id="mini-title">Nothing playing</strong><small id="mini-subtitle">Choose a song</small></button><label class="mini-progress" aria-label="Track progress"><span id="mini-current-time">0:00</span><input id="mini-seek" type="range" min="0" max="100" value="0" aria-label="Seek within track"><span id="mini-duration">0:00</span></label><div class="mini-controls"><button class="mini-control" id="mini-previous" type="button" aria-label="Previous track" title="Previous track"><svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 6 9 12l10 6z"/></svg></button><button class="mini-control mini-play" id="mini-play" type="button" aria-label="Play" title="Play"><svg class="music-icon music-icon-filled" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></button><button class="mini-control" id="mini-next" type="button" aria-label="Next track" title="Next track"><svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 6l10 6-10 6z"/></svg></button></div></div><button class="mobile-menu-button" id="mobile-menu-toggle" type="button" aria-label="Open apps menu" aria-expanded="false">☰</button><div class="mobile-menu" id="mobile-menu" aria-label="Apps menu"><button type="button" data-mobile-action="search">⌕ Search</button><button type="button" data-mobile-action="games">🎮 Games</button><button type="button" data-mobile-action="music">♫ Music</button><button type="button" data-mobile-action="ai">✦ AI chat</button><button type="button" data-mobile-action="tools">⚒ Tools</button><button type="button" data-mobile-action="settings">⚙ Settings</button><button type="button" data-mobile-action="profile">👤 Profile</button><button type="button" data-mobile-action="partners">♡ Partners</button></div><div class="tools"><button class="toolbar-button" id="open-library-search" type="button" title="Search games and music" aria-label="Search games and music"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></button><button class="toolbar-button" id="open-games-toolbar" type="button" title="Open Games" aria-label="Open Games"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg></button><button class="toolbar-button" id="open-music" type="button" title="Open Music player" aria-label="Open Music player"><svg class="toolbar-icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1014 17V7h4V3h-6z"/></svg></button><button class="toolbar-button" id="open-ai" type="button" title="Open AI chat" aria-label="Open AI chat"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="13" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6M3 12v4M21 12v4"/></svg></button><button class="toolbar-button" id="open-notifications" type="button" title="Notifications" aria-label="Open notifications"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="notification-count" id="notification-count" hidden></span><span class="notification-dot" id="notification-dot" aria-hidden="true"></span></button><button class="toolbar-button" id="open-partners" type="button" title="Partners" aria-label="Open Partners"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0M14 15a4.5 4.5 0 0 1 6.5 4"/></svg></button><button id="open-leaderboard" type="button" hidden aria-hidden="true">Open leaderboard</button><button class="toolbar-button" id="open-tools" type="button" title="Tools" aria-label="Open Tools"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18a2.1 2.1 0 0 0 3 3l5.3-5.3a5 5 0 0 0 6.4-6.4l-3 3-3-3 3-3Z"/><path d="m17 7 2-2 2 2-2 2"/></svg></button><button class="toolbar-button" id="open-settings" type="button" title="Settings" aria-label="Settings"><svg class="toolbar-icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none" aria-hidden="true"><path d="m18.4 13 .1-1-.1-1 2-1.5-2-3.5-2.4 1a8 8 0 0 0-1.7-1L14 3h-4l-.4 2.9a8 8 0 0 0-1.7 1l-2.4-1-2 3.5 2 1.5-.1 1 .1 1-2 1.5 2 3.5 2.4-1a8 8 0 0 0 1.7 1L10 21h4l.4-2.9a8 8 0 0 0 1.7-1l2.4 1 2-3.5-2-1.5ZM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/></svg></button><button class="toolbar-button" id="open-profile" type="button" title="Profile" aria-label="Profile"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg></button></div><div class="refract-toolbar-actions"><span class="refract-playtime" id="refract-playtime" aria-live="polite">0 min played</span><button class="refract-toolbar-icon" type="button" aria-label="Bookmark" title="Bookmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></button><button class="refract-toolbar-icon" type="button" aria-label="Menu" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button><button class="refract-sign-in" id="refract-sign-in" type="button">Sign in</button></div></header>
-  <aside class="refract-sidebar" aria-label="Stark navigation"><button class="refract-new-tab" type="button"><span aria-hidden="true">＋</span> New Tab</button><button class="refract-sidebar-collapse" id="refract-sidebar-collapse" type="button" aria-label="Collapse navigation" aria-expanded="true" title="Collapse navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h11"/></svg></button><nav class="refract-side-nav" aria-label="Tabs"><button class="refract-side-item" type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span><span class="refract-tab-close" aria-hidden="true">×</span></button><button class="refract-side-item" type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button></nav><div class="refract-sidebar-spacer"></div>      <nav class="refract-app-nav" aria-label="Apps"><button type="button" data-refract-action="ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L14 18l2.2-.8L19 15Z"/></svg><span>Refract AI</span></button><button class="selected" type="button" data-refract-action="music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Music</span></button><button type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span></button><button type="button" data-refract-action="movies" aria-label="Open movies"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v4m5-4v4m5-4v4M7 16v4m5-4v4m5-4v4M3 9h18m-18 6h18"/></svg><span>Watch</span></button><button type="button" id="refract-chat-button" data-refract-action="chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5 8 8 0 0 1-3.3-.7L4 20l1.3-4.1A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg><span>Chat</span></button><button type="button" data-refract-action="profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg><span>Profile</span></button><button type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button></nav></aside>
+  <aside class="refract-sidebar" aria-label="Stark navigation"><button class="refract-new-tab" type="button"><span aria-hidden="true">＋</span> New Tab</button><button class="refract-sidebar-collapse" id="refract-sidebar-collapse" type="button" aria-label="Collapse navigation" aria-expanded="true" title="Collapse navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h11"/></svg></button><nav class="refract-side-nav" aria-label="Tabs"><button class="refract-side-item" type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span><span class="refract-tab-close" aria-hidden="true">×</span></button><button class="refract-side-item" type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button></nav><div class="refract-sidebar-spacer"></div>      <nav class="refract-app-nav" aria-label="Apps"><button type="button" data-refract-action="ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L14 18l2.2-.8L19 15Z"/></svg><span>Refract AI</span></button><button class="selected" type="button" data-refract-action="music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Music</span></button><button type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span></button><button type="button" data-refract-action="movies" aria-label="Open movies"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v4m5-4v4m5-4v4M7 16v4m5-4v4m5-4v4M3 9h18m-18 6h18"/></svg><span>Watch</span></button><button type="button" data-refract-action="profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg><span>Profile</span></button><button type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button></nav></aside>
   <button class="toolbar-reveal" id="toolbar-reveal" type="button" aria-label="Show top toolbar">Show toolbar</button>
   <main>
     <div class="site-background-media" id="site-background-media" aria-hidden="true" hidden><video id="site-background-video" autoplay muted loop playsinline preload="auto"></video><img id="site-background-image" alt=""></div>
@@ -1982,7 +1981,7 @@
         <button class="sidebar-link" type="button" data-sidebar-action="ai" aria-label="AI" title="AI"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L14 18l2.2-.8L19 15Z"/></svg></span><span>AI</span></button>
         <button class="sidebar-link" type="button" data-sidebar-action="games" aria-label="Education" title="Education"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg></span><span>Education</span></button>
         <button class="sidebar-link" type="button" data-sidebar-action="music" aria-label="Music" title="Music"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path d="M9 8l11-2"/></svg></span><span>Music</span></button>
-        <button class="sidebar-link" type="button" data-sidebar-action="proxy" aria-label="Proxy" title="Proxy"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span>Proxy</span></button>
+        <button class="sidebar-link" type="button" data-sidebar-action="proxy" aria-label="Chat" title="Chat"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H7l-4 2 1.2-4.1A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg></span><span>Chat</span></button>
         <button class="sidebar-link" type="button" data-sidebar-action="account" aria-label="Account" title="Account"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg></span><span>Account</span></button>
         <button class="sidebar-link" type="button" data-sidebar-action="settings" aria-label="Settings" title="Settings"><span class="sidebar-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 8.25a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5Z"/><path d="m19.1 13.7 1.3 1-1.6 2.8-1.6-.6a7.6 7.6 0 0 1-1.5.9l-.3 1.7h-3.2l-.3-1.7a7.6 7.6 0 0 1-1.5-.9l-1.6.6-1.6-2.8 1.3-1a7.2 7.2 0 0 1 0-1.8l-1.3-1 1.6-2.8 1.6.6a7.6 7.6 0 0 1 1.5-.9l.3-1.7h3.2l.3 1.7a7.6 7.6 0 0 1 1.5.9l1.6-.6 1.6 2.8-1.3 1a7.2 7.2 0 0 1 0 1.8Z"/></svg></span><span>Settings</span></button>
       </nav>
@@ -1998,7 +1997,7 @@
         <button class="side-app" type="button" data-side-action="music"><span class="side-app-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path d="M9 8l11-2"/></svg></span><span>Music</span></button>
         <button class="side-app" type="button" data-side-action="ai"><span class="side-app-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m-4 3h8a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3v-4a3 3 0 0 1 3-3Z"/><path d="M9 13h.01M15 13h.01M9 16h6M3 12v4m18-4v4"/></svg></span><span>AI chat</span></button>
         <button class="side-app" type="button" data-side-action="tools"><span class="side-app-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18a2.1 2.1 0 0 0 3 3l5.3-5.3a5 5 0 0 0 6.4-6.4l-3 3-3-3 3-3Z"/></svg></span><span>Tools</span></button>
-        <button class="side-app" type="button" data-side-action="chat"><span class="side-app-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5 8 8 0 0 1-3.3-.7L4 20l1.3-4.1A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg></span><span>Chat</span></button>
+        
         <button class="side-app" type="button" data-side-action="scores"><span class="side-app-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v4a4 4 0 0 1-8 0V4Zm0 2H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 0v4m-4 4h8m-7-4h6"/></svg></span><span>Scores</span></button>
       </div></section>
       <section aria-label="Featured games"><p class="side-section-title">Quick play</p><div class="side-games" id="side-games"></div><button class="side-library" type="button" data-side-action="games">Browse all games&nbsp; →</button></section>
@@ -2102,14 +2101,13 @@
         </div>
       </section>
     </section>
-    <section class="proxy-panel" id="proxy-panel" aria-label="Proxy app" aria-hidden="true" hidden>
+    <section class="proxy-panel" id="proxy-panel" aria-label="Community chat" aria-hidden="true" hidden>
       <div class="proxy-loading" id="proxy-loading" role="status" aria-live="polite">
-        <div class="proxy-loading-card"><img src="https://github.com/Lenux32/Orion/blob/main/download%20-%202026-11-23T141206.551.png?raw=true" alt="Proxy app artwork"><h2 id="proxy-loading-title">Loading Proxy…</h2><p id="proxy-loading-message">Fetching the app source from Lenux32’s Orion repository.</p><a href="https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/Proxy" target="_blank" rel="noopener noreferrer">Open source directly</a></div>
+        <div class="proxy-loading-card"><h2 id="proxy-loading-title">Loading community chat…</h2><p id="proxy-loading-message">Fetching and preparing Chat.html…</p><button class="settings-action" id="chat-retry" type="button" hidden>Try again</button></div>
       </div>
-      <iframe class="proxy-frame" id="proxy-frame" title="Proxy app" allow="clipboard-read; clipboard-write; fullscreen" sandbox="allow-forms allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+      <iframe class="proxy-frame" id="proxy-frame" title="Community chat" allow="clipboard-read; clipboard-write; fullscreen" sandbox="allow-forms allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
       <button class="proxy-nav-toggle" id="proxy-nav-toggle" type="button" aria-pressed="false">Hide app bar</button>
-      <button class="proxy-close" id="proxy-close" type="button" aria-label="Close Proxy" title="Close Proxy">×</button>
-      <a class="proxy-credit" href="https://github.com/Lenux32/Orion" target="_blank" rel="noopener noreferrer"><img src="https://github.com/Lenux32/Orion/blob/main/download%20-%202026-11-23T141206.551.png?raw=true" alt=""><span>Proxy source &amp; artwork: Lenux32 · Orion</span></a>
+      <button class="proxy-close" id="proxy-close" type="button" aria-label="Close chat" title="Close chat">×</button>
     </section>
     <section class="settings-panel" id="settings-panel" aria-label="Settings" aria-hidden="true">
       <div class="settings-inner">
@@ -2133,7 +2131,7 @@
         <p class="equipped-profile-phrase" id="equipped-profile-phrase" hidden></p>
         <label class="settings-label" id="profile-name-wrap">Display name<input id="profile-name" type="text" maxlength="24" autocomplete="nickname" placeholder="Your name"></label>
         <label class="settings-label profile-avatar-field">Profile picture<input id="profile-avatar-file" type="file" accept="image/*"><p class="profile-avatar-note">Choose an image up to 1 MB. It stays in this browser.</p></label>
-        <label class="settings-label profile-avatar-field">Profile banner<input id="profile-banner-file" type="file" accept="image/*"><p class="profile-avatar-note">Choose an image up to 2 MB. It stays in this browser.</p></label><label class="settings-label profile-status-field">Profile status<input id="profile-status-input" type="text" maxlength="60" placeholder="What are you up to?"></label><label class="settings-label profile-bio-field">Chat bio<textarea id="profile-bio-input" maxlength="240" placeholder="A little about you" rows="3"></textarea></label>
+        <label class="settings-label profile-avatar-field">Profile banner<input id="profile-banner-file" type="file" accept="image/*"><p class="profile-avatar-note">Choose an image up to 2 MB. It stays in this browser.</p></label><label class="settings-label profile-status-field">Profile status<input id="profile-status-input" type="text" maxlength="60" placeholder="What are you up to?"></label>
         <div class="profile-actions"><button class="profile-action primary" id="profile-sign-in" type="button">Sign In</button><button class="profile-action" id="profile-edit-name" type="button" hidden>Edit name</button><button class="profile-action" id="profile-sign-out" type="button" hidden>Sign Out</button><button class="profile-action" id="profile-home" type="button">Home</button></div>
         <button class="profile-shop-button" id="profile-shop-toggle" type="button" aria-expanded="false">✨ Open the Stark cosmetics shop</button>
         <section class="profile-shop" id="profile-shop" aria-label="Stark cosmetics shop" hidden>
@@ -2212,17 +2210,6 @@
       <div class="music-playerbar"><div class="music-legacy-controls"><div class="music-now" id="music-now">Nothing playing<small>Pick a track to start</small></div><audio id="music-audio" preload="metadata"></audio><div class="music-extra-controls"><button class="music-control" id="music-previous" type="button" aria-label="Previous track" title="Previous track"><svg class="music-icon" viewBox="0 0 24 24"><path d="M6 5v14M19 6 9 12l10 6z"/></svg></button><button class="music-control" id="music-next" type="button" aria-label="Next track" title="Next track"><svg class="music-icon" viewBox="0 0 24 24"><path d="M18 5v14M5 6l10 6-10 6z"/></svg></button><button class="music-control" id="music-shuffle" type="button" aria-label="Toggle shuffle" aria-pressed="false">Shuffle</button><button class="music-control" id="music-repeat" type="button" aria-label="Toggle repeat" aria-pressed="false">Repeat</button><button class="music-control" id="music-save-track" type="button"><span id="music-save-label">Save</span></button><input id="music-volume" type="range" min="0" max="1" step="0.05" value="1"></div></div><div class="music-player-center"><div class="music-ui-transport"><button id="music-ui-shuffle" type="button" aria-label="Shuffle"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M4 4l5 5m4 4 8 8"/></svg></button><button id="music-ui-previous" type="button" aria-label="Previous track"><svg viewBox="0 0 24 24"><path d="M6 5v14M19 6 9 12l10 6z"/></svg></button><button class="music-ui-play" id="music-ui-play" type="button" aria-label="Play"><svg viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></svg></button><button id="music-ui-next" type="button" aria-label="Next track"><svg viewBox="0 0 24 24"><path d="M18 5v14M5 6l10 6-10 6z"/></svg></button><button id="music-ui-repeat" type="button" aria-label="Repeat"><svg viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg></button></div><div class="music-ui-progress"><span id="music-ui-current">0:00</span><input id="music-ui-seek" type="range" min="0" max="100" value="0" aria-label="Track progress"><span id="music-ui-duration">0:00</span></div></div><div class="music-ui-extra"><button type="button" aria-label="Lyrics"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 9h11M4 13h16M4 17h11"/></svg></button><button type="button" aria-label="Audio output"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h10M9 9h6"/></svg></button><button type="button" aria-label="Queue"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button><button type="button" aria-label="Volume"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7m3-10a9 9 0 0 1 0 13"/></svg></button><input class="music-ui-volume" id="music-ui-volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume"></div></div>
     </section>
     <section class="ai-panel" id="ai-panel" aria-label="AI chat" aria-hidden="true"><aside class="ai-sidebar"><button class="ai-new-chat" id="ai-new-chat" type="button">＋ New chat</button><label class="ai-history-title" for="ai-history-search">Search chats</label><input class="ai-history-search" id="ai-history-search" type="search" placeholder="Search chats…" aria-label="Search chats"><div class="ai-history-title">Recent chats</div><nav class="ai-history" id="ai-history" aria-label="Recent chats"></nav><div class="ai-sidebar-settings"><label for="ai-temperature">Temperature <output id="ai-temperature-value">0.7</output></label><input id="ai-temperature" type="range" min="0" max="2" step="0.1" value="0.7"><label class="ai-key-label" for="ai-api-key">Groq API key</label><input class="ai-api-key" id="ai-api-key" type="password" autocomplete="off" placeholder="Enter your Groq key"><button class="ai-key-save" id="ai-key-save" type="button">Save key on this device</button><small class="ai-key-status" id="ai-key-status" role="status" aria-live="polite"></small></div></aside><div class="ai-main"><div class="ai-head"><div class="ai-brand"><span class="ai-brand-copy"><strong id="ai-greeting-title">Good day!</strong></span></div><button class="ai-close" id="ai-close" type="button">Close</button></div><div class="ai-messages" id="ai-messages" aria-live="polite"><section class="ai-welcome" id="ai-welcome"><h2 id="ai-welcome-message">How can I help you today?</h2><p>Choose a suggestion or ask anything.</p><div class="ai-welcome-prompts" id="ai-welcome-prompts"><button type="button">Solve math</button><button type="button">Write</button><button type="button">Explain</button><button type="button">Code</button></div></section></div><p class="ai-session-empty" id="ai-session-empty" hidden>Start a new chat or choose a recent chat.</p><div class="ai-attachments" id="ai-attachments" aria-label="Image attachments"></div><form class="ai-compose" id="ai-form"><input id="ai-image-input" type="file" accept="image/*" multiple hidden><button class="ai-attach" id="ai-attach" type="button" aria-label="Attach images">＋ Image</button><textarea id="ai-input" rows="1" placeholder="Message the AI…" aria-label="Message the AI"></textarea><button class="ai-send" id="ai-send" type="submit">Send</button></form></div></section>
-    <section class="global-chat-panel" id="global-chat-panel" aria-label="Community chat" aria-hidden="true">
-      <div class="global-chat-card global-chat-embed" style="position:relative;width:100%;height:100%;min-height:0;overflow:hidden;background:#080809">
-        <div id="remote-chat-loading" role="status" aria-live="polite" style="position:absolute;z-index:2;inset:0;display:grid;place-content:center;gap:12px;padding:24px;background:#080809;color:#eee;text-align:center">
-          <strong id="remote-chat-loading-title">Loading community chat…</strong>
-          <span id="remote-chat-loading-message">Fetching the chat from GitHub.</span>
-          <button id="remote-chat-retry" type="button" hidden style="justify-self:center;padding:8px 12px;border:1px solid #555;border-radius:8px;color:#fff;background:#222;cursor:pointer">Try again</button>
-        </div>
-        <iframe class="chat-embed-frame" id="remote-chat-frame" title="Community chat" allow="camera; microphone; clipboard-read; clipboard-write; fullscreen" referrerpolicy="no-referrer" hidden></iframe>
-        <button class="remote-chat-close" id="global-chat-close" type="button" aria-label="Close community chat" title="Close chat" style="position:absolute;z-index:4;top:10px;right:10px;width:36px;height:36px;border:1px solid #ffffff30;border-radius:10px;color:#fff;background:#111c;font-size:22px;cursor:pointer">×</button>
-      </div>
-    </section>
     <section class="library-search-overlay" id="library-search-overlay" aria-label="Search games and music" aria-hidden="true" hidden>
       <div class="library-search-dialog" role="dialog" aria-modal="true" aria-labelledby="library-search-title">
         <header class="library-search-head"><div><h2 id="library-search-title">Search your library</h2><p>Find a game or a track.</p></div><button class="library-search-close" id="library-search-close" type="button" aria-label="Close search">×</button></header>
@@ -2232,12 +2219,11 @@
     </section>
     <section class="updates-overlay" id="updates-overlay" aria-label="What's new" aria-hidden="true" hidden>
       <div class="updates-card" role="dialog" aria-modal="true" aria-labelledby="updates-title">
-        <h2 id="updates-title">Information: Chat reactions, Inbox, and Search</h2>
+        <h2 id="updates-title">Stark updates</h2>
         <p class="updates-version">v2026.11.22</p>
         <ul class="updates-list">
-          <li>Hey guys, it’s been a minute, and this update is quite small and underwhelming, but it does introduce some neat chat features. <strong>Inbox:</strong> View your latest replies and mentions without scrolling through a plethora of chat history to get there. <strong>Search:</strong> Find messages from days ago, or even weeks and months ago, with special filters for users, mentions, and even channels. <strong>More Reactions:</strong> We’ve added a ton of more emojis and reactions you can use to express yourself, with a search for them as well. <strong>GIF Perms:</strong> To conclude our list of new additions, we’ve released GIFs for people with the Active role! It’s really small, and apologies for that despite how long it took, but I hope you guys enjoy. ~ ascent</li>
+          <li>Thanks for visiting Stark. Your settings, profile, and game progress are stored locally in this browser.</li>
         </ul>
-        <p class="updates-more">+1 more</p>
         <button class="updates-close" id="updates-close" type="button">Got it</button>
       </div>
     </section>
@@ -2245,12 +2231,10 @@
       <div class="notifications-card" role="dialog" aria-modal="false" aria-labelledby="notifications-title">
         <h2 id="notifications-title">Notifications</h2>
         <p>Messages and updates for this browser.</p>
-        <nav class="notification-tabs" aria-label="Notification filter"><button type="button" class="active" data-notification-tab="all">All</button><button type="button" data-notification-tab="chat">Chat</button></nav>
         <div class="notification-empty" id="notification-list"><div>No notifications yet</div></div>
         <button class="notifications-close" id="notifications-close" type="button">Close</button>
       </div>
     </section>
-    <div class="global-chat-toast" id="global-chat-toast" role="status" aria-live="polite"></div>
     <section class="game-launch-dialog" id="game-launch-dialog" aria-hidden="true" aria-labelledby="game-launch-title">
       <div class="game-launch-card" role="dialog" aria-modal="true" aria-labelledby="game-launch-title">
         <p class="game-launch-kicker">OPEN WITH</p>
@@ -3088,7 +3072,7 @@
     const settingsPanel = document.querySelector('#settings-panel');
     const settingsStatus = document.querySelector('#settings-status');
     function closeAllPanels() {
-      document.querySelectorAll('.settings-panel, .profile-panel, .partners-panel, .leaderboard-panel, .toolbox-panel, .games-panel, .movies-panel, .game-player, .music-panel, .ai-panel, .proxy-panel, .global-chat-panel').forEach(panel => {
+             document.querySelectorAll('.settings-panel, .profile-panel, .partners-panel, .leaderboard-panel, .toolbox-panel, .games-panel, .movies-panel, .game-player, .music-panel, .ai-panel, .proxy-panel').forEach(panel => {
         panel.classList.remove('open');
         panel.setAttribute('aria-hidden', 'true');
       });
@@ -3954,12 +3938,6 @@ ducky-clicker\tI_am_me\t609450`;
     function launchGameInBlank(game, reservedWindow = null, direct = false, mode = 'blank') {
       const gameTab = reservedWindow || window.open('about:blank', '_blank');
       if (!gameTab || gameTab.closed) {
-        const toast = document.querySelector('#global-chat-toast');
-        if (toast) {
-          toast.textContent = 'The new tab was blocked. Choose the in-page iframe option or allow pop-ups.';
-          toast.classList.add('show');
-          setTimeout(() => toast.classList.remove('show'), 5000);
-        }
         return;
       }
       if (direct) {
@@ -4437,7 +4415,7 @@ ducky-clicker\tI_am_me\t609450`;
       if (playableGames.length) openGame(playableGames[Math.floor(Math.random() * playableGames.length)]);
     });
     document.querySelectorAll('[data-side-action]').forEach(button => button.addEventListener('click', () => {
-              const targets = { games: '#open-games-toolbar', music: '#open-music', ai: '#open-ai', tools: '#open-tools', scores: '#open-leaderboard', chat: '#refract-chat-button' };
+                             const targets = { games: '#open-games-toolbar', music: '#open-music', ai: '#open-ai', tools: '#open-tools', scores: '#open-leaderboard' };
       document.querySelector(targets[button.dataset.sideAction])?.click();
     }));
     document.querySelector('#side-profile').addEventListener('click', () => document.querySelector('#open-profile').click());
@@ -5104,7 +5082,6 @@ ducky-clicker\tI_am_me\t609450`;
 
     const updatesOverlay = document.querySelector('#updates-overlay');
     const notificationsOverlay = document.querySelector('#notifications-overlay');
-    const chatNotificationItems = [];
     let localNotifications = [];
     let unreadLocalNotificationCount = 0;
     try {
@@ -5112,41 +5089,17 @@ ducky-clicker\tI_am_me\t609450`;
       if (Array.isArray(savedNotifications.items)) localNotifications = savedNotifications.items.filter(item => !String(item.title || '').startsWith('Owner ·')).slice(-30);
       unreadLocalNotificationCount = localNotifications.length ? Math.max(0, Number(savedNotifications.unread) || 0) : 0;
     } catch (error) { /* Notifications still work for this visit if storage is unavailable. */ }
-    const chatFixedNoticeId = 'kitsune-chat-fixed-night-notice';
-    if (!localNotifications.some(item => item.id === chatFixedNoticeId)) {
-      localNotifications.push({
-        id: chatFixedNoticeId,
-        title: 'Chat is fixed',
-        message: 'Live chat is working again. Have a nice night, enjoy it!',
-        timestamp: Date.now()
-      });
-      unreadLocalNotificationCount += 1;
-      try {
-        localStorage.setItem('kitsune-local-notifications', JSON.stringify({ items: localNotifications.slice(-30), unread: unreadLocalNotificationCount }));
-      } catch (error) { /* Show the announcement this visit if storage is unavailable. */ }
-    }
-    let unreadChatCount = 0;
-    let activeNotificationTab = 'all';
-    let notificationBaseTitle = document.title;
-    let chatToastTimer;
-    function renderChatNotifications() {
+    function renderNotifications() {
       const list = document.querySelector('#notification-list');
       const badge = document.querySelector('#notification-count');
       if (!list || !badge) return;
-      const unreadTotal = unreadChatCount + unreadLocalNotificationCount;
-      badge.hidden = unreadTotal === 0;
-      badge.textContent = unreadTotal > 99 ? '99+' : String(unreadTotal);
-      const button = document.querySelector('#open-notifications');
-      button?.classList.toggle('has-unread', unreadTotal > 0);
-      const items = [
-        ...localNotifications.map(item => ({ ...item, source: 'local' })),
-        ...chatNotificationItems.map(item => ({ ...item, source: 'chat', title: 'New chat message · #' + item.channel, message: item.name + ': ' + item.text }))
-      ].filter(item => activeNotificationTab === 'all' || item.source === activeNotificationTab)
-        .sort((a, b) => Number(b.timestamp || 0) - Number(a.timestamp || 0));
-      document.querySelectorAll('[data-notification-tab]').forEach(button => button.classList.toggle('active', button.dataset.notificationTab === activeNotificationTab));
+      badge.hidden = unreadLocalNotificationCount === 0;
+      badge.textContent = unreadLocalNotificationCount > 99 ? '99+' : String(unreadLocalNotificationCount);
+      document.querySelector('#open-notifications')?.classList.toggle('has-unread', unreadLocalNotificationCount > 0);
+      const items = [...localNotifications].sort((a, b) => Number(b.timestamp || 0) - Number(a.timestamp || 0));
       if (!items.length) {
         list.className = 'notification-empty';
-        list.innerHTML = '<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><br>No notifications yet</div>';
+        list.textContent = 'No notifications yet';
         return;
       }
       list.className = 'notification-items';
@@ -5162,33 +5115,6 @@ ducky-clicker\tI_am_me\t609450`;
         list.append(entry);
       });
     }
-    window.kitsuneNotifyChatMessage = message => {
-      unreadChatCount += 1;
-      const entry = { channel: message.channel || 'global-chat', name: message.name || 'Community member', text: (message.text || 'Shared an image').slice(0, 180), timestamp: Date.now() };
-      chatNotificationItems.push(entry);
-      if (chatNotificationItems.length > 20) chatNotificationItems.shift();
-      renderChatNotifications();
-      if (notificationBaseTitle === document.title) notificationBaseTitle = document.title;
-      document.title = '(' + unreadChatCount + ') New chat · ' + notificationBaseTitle;
-      const toast = document.querySelector('#global-chat-toast');
-      if (toast && !document.hidden) {
-        toast.replaceChildren();
-        const heading = document.createElement('strong');
-        heading.textContent = 'New message';
-        toast.append(heading, document.createTextNode(' · ' + entry.name + ': ' + entry.text));
-        toast.classList.add('show');
-        clearTimeout(chatToastTimer);
-        chatToastTimer = setTimeout(() => toast.classList.remove('show'), 4200);
-      }
-      if (document.hidden && 'Notification' in window && Notification.permission === 'granted') {
-        try { new Notification('New Stark chat message', { body: entry.name + ': ' + entry.text }); } catch (error) { /* Tab title and unread badge still provide a notification. */ }
-      }
-    };
-    function clearChatNotifications() {
-      unreadChatCount = 0;
-      document.title = notificationBaseTitle;
-      renderChatNotifications();
-    }
     function closeOverlay(overlay) {
       overlay.hidden = true;
       overlay.setAttribute('aria-hidden', 'true');
@@ -5197,10 +5123,6 @@ ducky-clicker\tI_am_me\t609450`;
       overlay.hidden = false;
       overlay.setAttribute('aria-hidden', 'false');
     }
-    document.querySelectorAll('[data-notification-tab]').forEach(button => button.addEventListener('click', () => {
-      activeNotificationTab = button.dataset.notificationTab;
-      renderChatNotifications();
-    }));
     let updatesStep = 0;
     const updatesTitle = document.querySelector('#updates-title');
     const updatesIntro = updatesOverlay.querySelector('.updates-card>p');
@@ -5212,14 +5134,12 @@ ducky-clicker\tI_am_me\t609450`;
     const notificationDot = document.querySelector('#notification-dot');
     try { notificationDot.hidden = localStorage.getItem('kitsune-games-fixed-notice-seen') === 'true'; } catch (error) { /* Keep the notice visible if storage is unavailable. */ }
     document.querySelector('#open-notifications').addEventListener('click', () => {
-      renderChatNotifications();
       openOverlay(notificationsOverlay);
       notificationDot.hidden = true;
       try { localStorage.setItem('kitsune-games-fixed-notice-seen', 'true'); } catch (error) { /* The dot stays dismissed for this page session. */ }
-      clearChatNotifications();
       unreadLocalNotificationCount = 0;
       try { localStorage.setItem('kitsune-local-notifications', JSON.stringify({ items: localNotifications, unread: 0 })); } catch (error) { /* Keep the read state for this page session. */ }
-      renderChatNotifications();
+      renderNotifications();
     });
     document.querySelector('#notifications-close').addEventListener('click', () => closeOverlay(notificationsOverlay));
     [updatesOverlay, notificationsOverlay].forEach(overlay => overlay.addEventListener('click', event => {
@@ -5232,7 +5152,7 @@ ducky-clicker\tI_am_me\t609450`;
       }
     });
     openOverlay(updatesOverlay);
-    renderChatNotifications();
+    renderNotifications();
 
     function updateSyluneStatus() {
       const now = new Date();
@@ -5862,7 +5782,6 @@ ducky-clicker\tI_am_me\t609450`;
         if (!message || !message.id || !message.channel || message.channel === 'rules' || (!message.text && !message.image)) return;
         const list = state.messages[message.channel] || (state.messages[message.channel] = []);
         if (list.some(item => item.id === message.id)) return;
-        if (!silent && message.userId !== state.userId) window.kitsuneNotifyChatMessage?.(message);
         list.push(message);
         const sender = knownMembers.get(message.userId) || members.get(message.userId) || {};
         if (message.userId) cacheMember(message.userId, { ...sender, lastMessage: String(message.text || (message.image ? 'Shared an image' : '')).slice(0, 180), lastMessageAt: Number(message.timestamp) || Date.now() });
@@ -7051,35 +6970,45 @@ ducky-clicker\tI_am_me\t609450`;
   </script>
   <script>
     (() => {
-      const proxySourceUrl = 'https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/Proxy';
+      const chatSourceUrl = 'https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/Chat.html';
       const proxyPanel = document.querySelector('#proxy-panel');
       const proxyFrame = document.querySelector('#proxy-frame');
       const proxyLoading = document.querySelector('#proxy-loading');
-      let proxyLoadPromise;
+      const chatRetry = document.querySelector('#chat-retry');
+      let chatLoadPromise;
 
-      async function loadProxySource() {
+      async function loadCommunityChat() {
         if (proxyFrame.dataset.loaded === 'true') return;
-        if (proxyLoadPromise) return proxyLoadPromise;
-        proxyLoadPromise = (async () => {
+        if (chatLoadPromise) return chatLoadPromise;
+        chatRetry.hidden = true;
+        document.querySelector('#proxy-loading-title').textContent = 'Loading community chat…';
+        document.querySelector('#proxy-loading-message').textContent = 'Fetching and preparing Chat.html…';
+        chatLoadPromise = (async () => {
+          const controller = new AbortController();
+          const timeout = setTimeout(() => controller.abort(), 15000);
           try {
-            const response = await fetch(proxySourceUrl, { cache: 'no-cache' });
-            if (!response.ok) throw new Error('GitHub returned ' + response.status);
+            const response = await fetch(chatSourceUrl, { cache: 'no-cache', signal: controller.signal });
+            if (!response.ok) throw new Error('Repository returned HTTP ' + response.status + '.');
             const source = await response.text();
-            if (!source.trim()) throw new Error('The source file is empty.');
-            const baseTag = '<base href="' + new URL('.', proxySourceUrl).href + '">';
-            proxyFrame.srcdoc = /<head\\b[^>]*>/i.test(source)
+            if (!source.trim()) throw new Error('Chat.html was empty.');
+            const baseTag = '<base href="https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/">';
+            const preparedSource = /<head\\b[^>]*>/i.test(source)
               ? source.replace(/<head\\b[^>]*>/i, head => head + baseTag)
-              : '<!doctype html><head>' + baseTag + '</head>' + source;
+              : '<!doctype html><html><head>' + baseTag + '</head><body>' + source + '</body></html>';
+            proxyFrame.srcdoc = preparedSource;
             proxyFrame.dataset.loaded = 'true';
             proxyLoading.hidden = true;
           } catch (error) {
-            document.querySelector('#proxy-loading-title').textContent = 'Proxy could not be fetched';
-            document.querySelector('#proxy-loading-message').textContent = 'The source could not be fetched (' + (error.message || 'network or CORS error') + '). You can try opening the source directly.';
+            const detail = error.name === 'AbortError' ? 'The request timed out.' : (error.message || 'Check your connection and try again.');
+            document.querySelector('#proxy-loading-title').textContent = 'Community chat could not load';
+            document.querySelector('#proxy-loading-message').textContent = detail;
+            chatRetry.hidden = false;
           } finally {
-            proxyLoadPromise = null;
+            clearTimeout(timeout);
+            chatLoadPromise = null;
           }
         })();
-        return proxyLoadPromise;
+        return chatLoadPromise;
       }
 
       function openProxy() {
@@ -7087,8 +7016,10 @@ ducky-clicker\tI_am_me\t609450`;
         proxyPanel.hidden = false;
         proxyPanel.classList.add('open');
         proxyPanel.setAttribute('aria-hidden', 'false');
-        loadProxySource();
+        proxyLoading.hidden = proxyFrame.dataset.loaded === 'true';
+        loadCommunityChat();
       }
+      chatRetry.addEventListener('click', loadCommunityChat);
       document.querySelector('#open-proxy').addEventListener('click', openProxy);
       const proxyNavToggle = document.querySelector('#proxy-nav-toggle');
       proxyNavToggle.addEventListener('click', () => {
@@ -7105,76 +7036,6 @@ ducky-clicker\tI_am_me\t609450`;
         proxyNavToggle.setAttribute('aria-pressed', 'false');
       });
 
-       const repositoryBase = ['https://raw.githubusercontent.com', 'Lenux32', 'Orion', 'refs', 'heads', 'main'].join('/') + '/';
-       const sourceUrl = new URL('Chat.html', repositoryBase).href;
-       const frame = document.querySelector('#remote-chat-frame');
-       const loadingPanel = document.querySelector('#remote-chat-loading');
-       const loadingTitle = document.querySelector('#remote-chat-loading-title');
-       const loadingMessage = document.querySelector('#remote-chat-loading-message');
-       const retryButton = document.querySelector('#remote-chat-retry');
-       let loadingPromise = null;
-       let sourcePromise = null;
-
-       function fetchChatSource() {
-         if (!sourcePromise) {
-           sourcePromise = fetch(sourceUrl, { cache: 'no-cache' })
-             .then(response => {
-               if (!response.ok) throw new Error('Repository returned HTTP ' + response.status + '.');
-               return response.text();
-             })
-             .then(source => {
-               if (!source.trim()) throw new Error('The repository returned an empty Chat.html file.');
-               return source;
-             })
-             .catch(error => {
-               sourcePromise = null;
-               throw error;
-             });
-         }
-         return sourcePromise;
-       }
-
-       async function loadRemoteChat() {
-         if (!frame) return;
-         if (frame.dataset.loaded === 'true') {
-           frame.hidden = false;
-           loadingPanel.hidden = true;
-           return;
-         }
-         if (loadingPromise) return loadingPromise;
-
-         loadingTitle.textContent = 'Loading community chat…';
-         loadingMessage.textContent = 'Fetching and preparing Chat.html…';
-         retryButton.hidden = true;
-         loadingPanel.hidden = false;
-         loadingPromise = (async () => {
-           try {
-             const source = await fetchChatSource();
-             const baseTag = '<base href="' + new URL('.', sourceUrl).href + '">';
-             const html = /<head\b[^>]*>/i.test(source)
-               ? source.replace(/<head\b[^>]*>/i, head => head + baseTag)
-               : '<!doctype html><head>' + baseTag + '</head>' + source;
-             frame.hidden = false;
-             frame.srcdoc = html;
-             frame.dataset.loaded = 'true';
-           } catch (error) {
-             loadingTitle.textContent = 'Community chat could not load';
-             loadingMessage.textContent = error.message || 'Check your connection and try again.';
-             retryButton.hidden = false;
-           } finally {
-             loadingPromise = null;
-           }
-         })();
-         return loadingPromise;
-       }
-
-       frame?.addEventListener('load', () => { loadingPanel.hidden = true; });
-       retryButton?.addEventListener('click', () => {
-         if (frame) delete frame.dataset.loaded;
-         sourcePromise = null;
-         loadRemoteChat();
-       });
-       window.loadRemoteChat = loadRemoteChat;
     })();
   </script>
   <script>
@@ -7235,7 +7096,7 @@ ducky-clicker\tI_am_me\t609450`;
         try { localStorage.setItem('kitsune-sidebar-collapsed', String(document.body.classList.contains('app-sidebar-collapsed'))); } catch { /* Sidebar still collapses for this visit. */ }
       });
       syncSidebarToggle();
-      const navViews = {
+             const navViews = {
         games: '#games-panel', music: '#music-panel', ai: '#ai-panel', movies: '#movies-panel',
         account: '#profile-panel', settings: '#settings-panel', proxy: '#proxy-panel'
       };
@@ -7327,7 +7188,7 @@ ducky-clicker\tI_am_me\t609450`;
         tools: '#open-tools', settings: '#open-settings',
         profile: '#open-profile', partners: '#open-partners', leaderboard: '#open-leaderboard', proxy: '#open-proxy'
       };
-      const viewTitles = { games: 'Games', music: 'Music', ai: 'AI chat', movies: 'Movies', tools: 'Tools', settings: 'Settings', profile: 'Account', partners: 'Partners', leaderboard: 'Scores', proxy: 'Proxy' };
+      const       viewTitles = { games: 'Games', music: 'Music', ai: 'AI chat', movies: 'Movies', tools: 'Tools', settings: 'Settings', profile: 'Account', partners: 'Partners', leaderboard: 'Scores', proxy: 'Chat' };
 
       function currentView() {
         const views = [
@@ -7492,28 +7353,6 @@ ducky-clicker\tI_am_me\t609450`;
   </script>
   <script>
     (() => {
-      const chatPanel = document.querySelector('#global-chat-panel');
-      const chatLauncher = document.querySelector('#refract-chat-button');
-             const openChat = () => {
-        closeAllPanels();
-        closeGameLaunchDialog(false);
-        document.querySelectorAll('#library-search-overlay, #notifications-overlay, #updates-overlay').forEach(overlay => {
-          overlay.hidden = true;
-          overlay.setAttribute('aria-hidden', 'true');
-        });
-        document.querySelector('#mobile-menu')?.classList.remove('open');
-                 chatPanel.classList.add('open');
-         chatPanel.setAttribute('aria-hidden', 'false');
-         window.loadRemoteChat?.();
-      };
-            const closeChat = () => {
-        chatPanel.classList.remove('open');
-        chatPanel.setAttribute('aria-hidden', 'true');
-        chatLauncher?.focus();
-      };
-      chatLauncher?.addEventListener('click', openChat);
-      document.querySelector('#side-games')?.closest('section')?.querySelector('[data-side-action="chat"]')?.addEventListener('click', openChat);
-      document.querySelector('#global-chat-close')?.addEventListener('click', closeChat);
       document.querySelector('#music-search')?.addEventListener('focus', () => {});
       const musicSearch = document.querySelector('#music-search');
       document.querySelector('#music-sidebar-search')?.addEventListener('click', () => musicSearch?.focus());
@@ -8102,8 +7941,7 @@ ducky-clicker\tI_am_me\t609450`;
      .kc-member-card-facts div{display:grid;grid-template-columns:95px minmax(0,1fr);gap:10px}.kc-member-card-facts dt{color:#929198;font-size:11px}.kc-member-card-facts dd{min-width:0;margin:0;color:#e2e1e5;font-size:12px;overflow-wrap:anywhere}
      .kc-member-friend-toggle{width:100%;margin-top:14px;padding:10px;border:1px solid #57575e;border-radius:9px;color:#17171a;background:#eeeef0;font:inherit;font-weight:700;cursor:pointer}.kc-member-friend-toggle[hidden]{display:none}
      .kc-member-card-close:focus-visible,.kc-member-friend-toggle:focus-visible{outline:2px solid #fff;outline-offset:2px}
-     .profile-bio-field textarea{width:100%;min-height:74px;padding:10px;border:1px solid #36363f;border-radius:9px;color:#fff;background:#08080a;font:inherit;resize:vertical}
-     @media(max-width:760px){.kc-member-card-overlay{padding:12px}.kc-member-card{padding:19px}}
+      @media(max-width:760px){.kc-member-card-overlay{padding:12px}.kc-member-card{padding:19px}}
 
      /* Discord-inspired chat surfaces, preserving the site's existing chat features. */
      #global-chat-panel .kc-app{grid-template-columns:minmax(205px,230px) minmax(0,1fr) minmax(195px,230px)!important;background:#313338!important;color:#dbdee1!important;font-family:'Noto Sans',Inter,ui-sans-serif,system-ui,sans-serif!important}
