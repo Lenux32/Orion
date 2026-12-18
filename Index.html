@@ -1296,6 +1296,8 @@
     .proxy-loading[hidden]{display:none}
     .proxy-loading-card{width:min(380px,100%);padding:25px;border:1px solid #ffffff20;border-radius:18px;background:#111114}
     .proxy-loading-card img{display:block;width:72px;height:72px;margin:0 auto 15px;border-radius:15px;object-fit:cover}
+    .proxy-loading-mark{display:grid;width:58px;height:58px;margin:0 auto 15px;place-items:center;border:1px solid #ffffff20;border-radius:17px;color:#ded1ff;background:#ffffff08}
+    .proxy-loading-mark svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
     .proxy-loading-card h2{margin:0 0 7px;font-size:20px}
     .proxy-loading-card p{margin:0;color:#aaa8b3;font-size:13px;line-height:1.5}
     .proxy-loading-card a{display:inline-block;margin-top:13px;color:#d9bcff}
@@ -2103,7 +2105,7 @@
     </section>
     <section class="proxy-panel" id="proxy-panel" aria-label="Community chat" aria-hidden="true" hidden>
       <div class="proxy-loading" id="proxy-loading" role="status" aria-live="polite">
-        <div class="proxy-loading-card"><h2 id="proxy-loading-title">Loading community chat…</h2><p id="proxy-loading-message">Fetching and preparing Chat.html…</p><button class="settings-action" id="chat-retry" type="button" hidden>Try again</button></div>
+        <div class="proxy-loading-card"><span class="proxy-loading-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H7l-4 2 1.2-4.1A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg></span><h2 id="proxy-loading-title">Loading community chat…</h2><p id="proxy-loading-message">Fetching and preparing Chat.html…</p><button class="settings-action" id="chat-retry" type="button" hidden>Try again</button></div>
       </div>
       <iframe class="proxy-frame" id="proxy-frame" title="Community chat" allow="clipboard-read; clipboard-write; fullscreen" sandbox="allow-forms allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
       <button class="proxy-nav-toggle" id="proxy-nav-toggle" type="button" aria-pressed="false">Hide app bar</button>
@@ -6992,17 +6994,29 @@ ducky-clicker\tI_am_me\t609450`;
             const source = await response.text();
             if (!source.trim()) throw new Error('Chat.html was empty.');
             const baseTag = '<base href="https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/">';
-            const preparedSource = /<head\\b[^>]*>/i.test(source)
-              ? source.replace(/<head\\b[^>]*>/i, head => head + baseTag)
-              : '<!doctype html><html><head>' + baseTag + '</head><body>' + source + '</body></html>';
+            const preparedSource = /<head\b[^>]*>/i.test(source)
+              ? source.replace(/<head\b[^>]*>/i, head => head + baseTag)
+              : /<html\b[^>]*>/i.test(source)
+                ? source.replace(/<html\b[^>]*>/i, html => html + '<head>' + baseTag + '</head>')
+                : '<!doctype html><html><head>' + baseTag + '</head><body>' + source + '</body></html>';
             proxyFrame.srcdoc = preparedSource;
             proxyFrame.dataset.loaded = 'true';
             proxyLoading.hidden = true;
           } catch (error) {
-            const detail = error.name === 'AbortError' ? 'The request timed out.' : (error.message || 'Check your connection and try again.');
-            document.querySelector('#proxy-loading-title').textContent = 'Community chat could not load';
-            document.querySelector('#proxy-loading-message').textContent = detail;
-            chatRetry.hidden = false;
+            document.querySelector('#proxy-loading-title').textContent = 'Connecting directly…';
+            document.querySelector('#proxy-loading-message').textContent = 'The chat page could not be fetched for embedding. Trying its direct address…';
+            const directLoadTimer = setTimeout(() => {
+              if (proxyFrame.dataset.loaded === 'true') return;
+              document.querySelector('#proxy-loading-title').textContent = 'Community chat could not load';
+              document.querySelector('#proxy-loading-message').textContent = error.name === 'AbortError' ? 'The request timed out. Check your connection and try again.' : (error.message || 'Check your connection and try again.');
+              chatRetry.hidden = false;
+            }, 12000);
+            proxyFrame.addEventListener('load', () => {
+              clearTimeout(directLoadTimer);
+              proxyFrame.dataset.loaded = 'true';
+              proxyLoading.hidden = true;
+            }, { once: true });
+            proxyFrame.src = chatSourceUrl;
           } finally {
             clearTimeout(timeout);
             chatLoadPromise = null;
