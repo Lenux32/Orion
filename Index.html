@@ -1775,16 +1775,18 @@
          /* Square, modern monochrome launch picker. */
      .game-launch-dialog{position:fixed!important;inset:0!important;z-index:100!important;display:none;place-items:center;overflow:auto;padding:14px;background:rgba(0,0,0,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
      .game-launch-dialog.open{display:grid!important}
-     .game-launch-card{display:flex;width:min(440px,calc(100vw - 28px),calc(100dvh - 28px));aspect-ratio:1;max-height:calc(100dvh - 28px);flex-direction:column;justify-content:center;gap:0;overflow:auto;padding:clamp(22px,6vw,34px);border:1px solid #45454a;border-radius:22px;color:#f2f2f3;background:linear-gradient(145deg,#202023,#101012 72%);box-shadow:0 28px 100px #000d,inset 0 1px #ffffff0b;animation:none}
+           .game-launch-card{display:flex;width:min(360px,calc(100vw - 28px),calc(100dvh - 28px));aspect-ratio:1;max-height:calc(100dvh - 28px);flex-direction:column;justify-content:center;gap:0;overflow:auto;padding:20px;border:1px solid #45454a;border-radius:18px;color:#f2f2f3;background:linear-gradient(145deg,#202023,#101012 72%);box-shadow:0 28px 100px #000d,inset 0 1px #ffffff0b;animation:none}
      .game-launch-kicker{margin:0 0 9px!important;color:#a8a8ae!important;font-size:10px!important;font-weight:750;letter-spacing:.15em;text-transform:uppercase}
-     .game-launch-card h2{margin:0 0 18px;font-size:clamp(22px,5vw,28px);letter-spacing:-.04em}
-     .game-launch-game{min-height:42px;margin:0 0 18px;border-color:#35353a;border-radius:12px;background:#171719;color:#f0f0f1}
-     .game-launch-game::before{border-color:#48484e;color:#e6e6e8;background:#262629}
-     .game-launch-actions{gap:10px}
-     .game-launch-actions button{min-height:62px;gap:12px;padding:11px 13px;border-color:#38383d;border-radius:13px;color:#f2f2f3;background:linear-gradient(145deg,#1d1d20,#161618);text-align:left;transition:transform .18s,border-color .18s,background .18s,box-shadow .18s}
+           .game-launch-card h2{margin:0 0 12px;font-size:23px;letter-spacing:-.04em}
+      .game-launch-game{min-height:36px;margin:0 0 12px;border-color:#35353a;border-radius:10px;background:#171719;color:#f0f0f1;font-size:12px}
+      .game-launch-game::before{border-color:#48484e;color:#e6e6e8;background:#262629}
+      .game-launch-actions{gap:6px}
+      .game-launch-actions button{min-height:47px;gap:9px;padding:7px 9px;border-color:#38383d;border-radius:10px;color:#f2f2f3;background:linear-gradient(145deg,#1d1d20,#161618);text-align:left;transition:transform .18s,border-color .18s,background .18s,box-shadow .18s}
      .game-launch-actions button:hover,.game-launch-actions button:focus-visible{transform:translateY(-2px);border-color:#85858c;background:#28282c;box-shadow:0 8px 22px #0007;outline:2px solid #bdbdc2;outline-offset:2px}
-     .launch-option-icon{width:36px;height:36px;border-color:#45454a;border-radius:11px;color:#ededf0;background:#29292d}
-     .launch-option-copy strong{font-size:14px;font-weight:650;letter-spacing:.01em}
+           .launch-option-icon{width:30px;height:30px;flex:0 0 30px;border-color:#45454a;border-radius:9px;color:#ededf0;background:#29292d}
+      .launch-option-icon svg{width:21px;height:21px}
+      .launch-option-copy strong{font-size:12px;font-weight:650;letter-spacing:.01em}
+      .launch-option-copy small{font-size:10px}
      .launch-option-arrow{color:#bdbdc2}
      .game-launch-actions .game-launch-cancel{min-height:38px;margin-top:4px;border-color:transparent;background:transparent;color:#a8a8ae;text-align:center}
      .game-launch-actions .game-launch-cancel:hover,.game-launch-actions .game-launch-cancel:focus-visible{transform:none;border-color:#3c3c41;background:#1b1b1e;color:#fff;box-shadow:none}
@@ -1955,7 +1957,7 @@
     </div>
   </section>
   <header class="browser" aria-label="Browser toolbar"><div class="nav" aria-hidden="true"><svg class="toolbar-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6M9 12h11"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6M4 12h11"/></svg><svg class="toolbar-icon" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-5L4 8"/><path d="M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2"/><path d="M20 20v-4h-4"/></svg></div><div class="address"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 15 .7 2.3L22 18l-2.3.7L19 21l-.7-2.3L14 18l2.3-.7L19 15Z"/></svg><span>web:games</span><kbd>Ctrl K</kbd><input class="refract-address-input" type="search" placeholder="Search or enter a website" aria-label="Search or enter a website" autocomplete="off"></div><div class="mini-player" id="mini-player" hidden><button class="mini-art-button" id="mini-open-music" type="button" title="Open music library" aria-label="Open music library"><span class="mini-vinyl"><img id="mini-art" alt=""></span></button><button class="mini-track" id="mini-track" type="button" title="Open music library"><strong id="mini-title">Nothing playing</strong><small id="mini-subtitle">Choose a song</small></button><label class="mini-progress" aria-label="Track progress"><span id="mini-current-time">0:00</span><input id="mini-seek" type="range" min="0" max="100" value="0" aria-label="Seek within track"><span id="mini-duration">0:00</span></label><div class="mini-controls"><button class="mini-control" id="mini-previous" type="button" aria-label="Previous track" title="Previous track"><svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 6 9 12l10 6z"/></svg></button><button class="mini-control mini-play" id="mini-play" type="button" aria-label="Play" title="Play"><svg class="music-icon music-icon-filled" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></button><button class="mini-control" id="mini-next" type="button" aria-label="Next track" title="Next track"><svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 6l10 6-10 6z"/></svg></button></div></div><button class="mobile-menu-button" id="mobile-menu-toggle" type="button" aria-label="Open apps menu" aria-expanded="false">☰</button><div class="mobile-menu" id="mobile-menu" aria-label="Apps menu"><button type="button" data-mobile-action="search">⌕ Search</button><button type="button" data-mobile-action="games">🎮 Games</button><button type="button" data-mobile-action="music">♫ Music</button><button type="button" data-mobile-action="ai">✦ AI chat</button><button type="button" data-mobile-action="tools">⚒ Tools</button><button type="button" data-mobile-action="settings">⚙ Settings</button><button type="button" data-mobile-action="profile">👤 Profile</button><button type="button" data-mobile-action="partners">♡ Partners</button></div><div class="tools"><button class="toolbar-button" id="open-library-search" type="button" title="Search games and music" aria-label="Search games and music"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></button><button class="toolbar-button" id="open-games-toolbar" type="button" title="Open Games" aria-label="Open Games"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg></button><button class="toolbar-button" id="open-music" type="button" title="Open Music player" aria-label="Open Music player"><svg class="toolbar-icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1014 17V7h4V3h-6z"/></svg></button><button class="toolbar-button" id="open-ai" type="button" title="Open AI chat" aria-label="Open AI chat"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="13" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6M3 12v4M21 12v4"/></svg></button><button class="toolbar-button" id="open-notifications" type="button" title="Notifications" aria-label="Open notifications"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="notification-count" id="notification-count" hidden></span><span class="notification-dot" id="notification-dot" aria-hidden="true"></span></button><button class="toolbar-button" id="open-partners" type="button" title="Partners" aria-label="Open Partners"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0M14 15a4.5 4.5 0 0 1 6.5 4"/></svg></button><button id="open-leaderboard" type="button" hidden aria-hidden="true">Open leaderboard</button><button class="toolbar-button" id="open-tools" type="button" title="Tools" aria-label="Open Tools"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18a2.1 2.1 0 0 0 3 3l5.3-5.3a5 5 0 0 0 6.4-6.4l-3 3-3-3 3-3Z"/><path d="m17 7 2-2 2 2-2 2"/></svg></button><button class="toolbar-button" id="open-settings" type="button" title="Settings" aria-label="Settings"><svg class="toolbar-icon" viewBox="0 0 24 24" style="fill:currentColor;stroke:none" aria-hidden="true"><path d="m18.4 13 .1-1-.1-1 2-1.5-2-3.5-2.4 1a8 8 0 0 0-1.7-1L14 3h-4l-.4 2.9a8 8 0 0 0-1.7 1l-2.4-1-2 3.5 2 1.5-.1 1 .1 1-2 1.5 2 3.5 2.4-1a8 8 0 0 0 1.7 1L10 21h4l.4-2.9a8 8 0 0 0 1.7-1l2.4 1 2-3.5-2-1.5ZM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/></svg></button><button class="toolbar-button" id="open-profile" type="button" title="Profile" aria-label="Profile"><svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg></button></div><div class="refract-toolbar-actions"><span class="refract-playtime" id="refract-playtime" aria-live="polite">0 min played</span><button class="refract-toolbar-icon" type="button" aria-label="Bookmark" title="Bookmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></button><button class="refract-toolbar-icon" type="button" aria-label="Menu" title="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button><button class="refract-sign-in" id="refract-sign-in" type="button">Sign in</button></div></header>
-  <aside class="refract-sidebar" aria-label="Stark navigation"><button class="refract-new-tab" type="button"><span aria-hidden="true">＋</span> New Tab</button><button class="refract-sidebar-collapse" id="refract-sidebar-collapse" type="button" aria-label="Collapse navigation" aria-expanded="true" title="Collapse navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h11"/></svg></button><nav class="refract-side-nav" aria-label="Tabs"><button class="refract-side-item" type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span><span class="refract-tab-close" aria-hidden="true">×</span></button><button class="refract-side-item" type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button></nav><div class="refract-sidebar-spacer"></div>      <nav class="refract-app-nav" aria-label="Apps"><button class="selected" type="button" data-refract-action="music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Music</span></button><button type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span></button><button type="button" data-refract-action="movies" aria-label="Open movies"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v4m5-4v4m5-4v4M7 16v4m5-4v4m5-4v4M3 9h18m-18 6h18"/></svg><span>Movies</span></button><button type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button><button class="refract-add-app" id="refract-add-app" type="button" aria-label="Add an app shortcut" title="Add app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add app</span></button></nav></aside>
+  <aside class="refract-sidebar" aria-label="Stark navigation"><button class="refract-new-tab" type="button"><span aria-hidden="true">＋</span> New Tab</button><button class="refract-sidebar-collapse" id="refract-sidebar-collapse" type="button" aria-label="Collapse navigation" aria-expanded="true" title="Collapse navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h11"/></svg></button><nav class="refract-side-nav" aria-label="Tabs"><button class="refract-side-item" type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span><span class="refract-tab-close" aria-hidden="true">×</span></button><button class="refract-side-item" type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button></nav><div class="refract-sidebar-spacer"></div>      <nav class="refract-app-nav" aria-label="Apps"><button type="button" data-refract-action="ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L14 18l2.2-.8L19 15Z"/></svg><span>Stark Ai</span></button><button class="selected" type="button" data-refract-action="music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Music</span></button><button type="button" data-refract-action="games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a4.5 4.5 0 0 1 4.3 5.8l-.8 2.6a2 2 0 0 1-3.1 1l-3-2.1h-3.8l-3 2.1a2 2 0 0 1-3.1-1l-.8-2.6a4.5 4.5 0 0 1 4.3-5.8Z"/><path d="M8 11v4m-2-2h4m7-1h.01m3 2h.01"/></svg><span>Games</span></button><button type="button" data-refract-action="movies" aria-label="Open movies"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v4m5-4v4m5-4v4M7 16v4m5-4v4m5-4v4M3 9h18m-18 6h18"/></svg><span>Watch</span></button><button type="button" id="refract-chat-button" data-refract-action="chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5 8 8 0 0 1-3.3-.7L4 20l1.3-4.1A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg><span>Chat</span></button><button type="button" data-refract-action="profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg><span>Profile</span></button><button type="button" data-refract-action="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1-1-.1-1 1.7-1.3-1.7-3-2 .8a7 7 0 0 0-1.7-1L15.4 6h-3.5l-.3 2.5a7 7 0 0 0-1.7 1l-2-.8-1.7 3L8 13l-.1 1 .1 1-1.7 1.3 1.7 3 2-.8a7 7 0 0 0 1.7 1l.3 2.5h3.5l.3-2.5a7 7 0 0 0 1.7-1l2 .8 1.7-3Z"/></svg><span>Settings</span></button></nav></aside>
   <button class="toolbar-reveal" id="toolbar-reveal" type="button" aria-label="Show top toolbar">Show toolbar</button>
   <main>
     <div class="site-background-media" id="site-background-media" aria-hidden="true" hidden><video id="site-background-video" autoplay muted loop playsinline preload="auto"></video><img id="site-background-image" alt=""></div>
@@ -1968,7 +1970,7 @@
     <div class="sylune-aurora" aria-hidden="true"></div>
     <div class="sylune-statusbar" aria-label="Device status"><span id="sylune-date"><svg class="sylune-status-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span></span></span><span id="sylune-battery"><svg class="sylune-status-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="17" height="10" rx="2"/><path d="M23 10v4M7 10h8v4H7z"/></svg><span>Battery unavailable</span></span><span id="sylune-time"><svg class="sylune-status-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span></span></span></div>
     <aside class="app-sidebar" aria-label="Main navigation">
-      <div class="sidebar-brand"><img src="https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/Logo_white.png" alt="Stark"><span>Stark</span></div>
+      <div class="sidebar-brand"><img src="https://raw.githubusercontent.com/Lenux32/Orion/refs/heads/main/Logo_white.png" alt="Stark_1"><span>Stark_1</span></div>
       <button class="sidebar-collapse-toggle" id="sidebar-collapse-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true" title="Collapse sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h11"/></svg></button>
       <form class="sidebar-search" id="sidebar-search-form" role="search"><span aria-hidden="true">⌕</span><input id="sidebar-search-input" type="search" placeholder="Search or enter URL" aria-label="Search or enter URL" autocomplete="off"></form>
         <nav class="sidebar-socials" aria-label="Social links">
@@ -2231,16 +2233,13 @@
     </section>
     <section class="updates-overlay" id="updates-overlay" aria-label="What's new" aria-hidden="true" hidden>
       <div class="updates-card" role="dialog" aria-modal="true" aria-labelledby="updates-title">
-        <h2 id="updates-title">What’s new in Stark</h2>
-        <p>A few fresh updates for your next visit.</p>
+        <h2 id="updates-title">Information: Chat reactions, Inbox, and Search</h2>
+        <p class="updates-version">v2026.11.22</p>
         <ul class="updates-list">
-          <li><strong>Games:</strong> Games are now fixed — jump in and play!</li>
-          <li><strong>AI chat:</strong> Stark logo, personalized greeting, and helpful starter prompts.</li>
-          <li><strong>Partners:</strong> a new showcase for 2 Pro, BUS, and Best Sparks.</li>
-          <li><strong>Notifications:</strong> the bell is ready; there are no notifications yet.</li>
-          <li><strong>Chat:</strong> Live chat is working again—it’s fixed! Have a nice night, enjoy it.</li>
+          <li>Hey guys, it’s been a minute, and this update is quite small and underwhelming, but it does introduce some neat chat features. <strong>Inbox:</strong> View your latest replies and mentions without scrolling through a plethora of chat history to get there. <strong>Search:</strong> Find messages from days ago, or even weeks and months ago, with special filters for users, mentions, and even channels. <strong>More Reactions:</strong> We’ve added a ton of more emojis and reactions you can use to express yourself, with a search for them as well. <strong>GIF Perms:</strong> To conclude our list of new additions, we’ve released GIFs for people with the Active role! It’s really small, and apologies for that despite how long it took, but I hope you guys enjoy. ~ ascent</li>
         </ul>
-        <button class="updates-close" id="updates-close" type="button">Next</button>
+        <p class="updates-more">+1 more</p>
+        <button class="updates-close" id="updates-close" type="button">Got it</button>
       </div>
     </section>
     <section class="notifications-overlay" id="notifications-overlay" aria-label="Notifications" aria-hidden="true" hidden>
@@ -4079,6 +4078,8 @@ ducky-clicker\tI_am_me\t609450`;
       if (game) tile.addEventListener('click', () => openGame(game));
     });
     let activeGameFilter = 'All';
+    let currentGamePage = 0;
+    const gamesPerPage = 31;
     let selectedDetailGame = null;
     function readGameList(key) {
       try { const value = JSON.parse(localStorage.getItem(key) || '[]'); return Array.isArray(value) ? value : []; }
@@ -4227,12 +4228,14 @@ ducky-clicker\tI_am_me\t609450`;
     document.querySelector('#game-detail-play').addEventListener('click', () => { if (selectedDetailGame) openGame(selectedDetailGame); document.querySelector('#game-detail-close').click(); });
     document.querySelector('#game-detail-favorite').addEventListener('click', () => { if (selectedDetailGame) { toggleGameFavorite(selectedDetailGame); openGameDetails(selectedDetailGame); } });
     document.querySelectorAll('[data-game-filter]').forEach(button => button.addEventListener('click', () => {
+      currentGamePage = 0;
       activeGameFilter = button.dataset.gameFilter;
       document.querySelectorAll('[data-game-filter]').forEach(item => item.classList.toggle('active', item === button));
       document.querySelectorAll('[data-game-view]').forEach(item => item.classList.toggle('active', item.dataset.gameView === 'All'));
       renderGames();
     }));
     document.querySelectorAll('[data-game-view]').forEach(button => button.addEventListener('click', () => {
+      currentGamePage = 0;
       activeGameFilter = button.dataset.gameView;
       document.querySelectorAll('[data-game-view]').forEach(item => item.classList.toggle('active', item === button));
       document.querySelectorAll('[data-game-filter]').forEach(item => item.classList.toggle('active', item.dataset.gameFilter === 'All'));
@@ -4377,24 +4380,49 @@ ducky-clicker\tI_am_me\t609450`;
         button.replaceChildren(document.createTextNode(button.dataset.filterLabel + ' '), badge);
       });
       if (!filtered.length) {
+        currentGamePage = 0;
         const empty = document.createElement('p');
         empty.className = 'games-empty-state';
         empty.textContent = query ? 'No games match your search. Try a different title.' : activeGameFilter === 'Favorites' ? 'No favorites yet. Select the star on a game card to save one here.' : activeGameFilter === 'Recent' ? 'No recently played games yet. Open a game and it will appear here.' : 'No games found in this section.';
         host.append(empty);
         return;
       }
-      if (activeGameFilter === 'All' && !query) {
-        const allGames = document.createElement('section');
-        allGames.className = 'all-games-section';
-        const allGamesGrid = document.createElement('div');
-        allGamesGrid.className = 'all-games-grid';
-        allGamesGrid.setAttribute('aria-label', 'All games');
-        filtered.forEach(game => allGamesGrid.append(createGameCard(game)));
-        allGames.append(allGamesGrid);
-        host.append(allGames);
-        return;
-      }
-      host.append(gameShelf(query ? 'Search results' : activeGameFilter, filtered));
+
+      const pageCount = Math.ceil(filtered.length / gamesPerPage);
+      currentGamePage = Math.min(currentGamePage, pageCount - 1);
+      const pageStart = currentGamePage * gamesPerPage;
+      const pageGames = filtered.slice(pageStart, pageStart + gamesPerPage);
+      const allGames = document.createElement('section');
+      allGames.className = 'all-games-section';
+      const allGamesGrid = document.createElement('div');
+      allGamesGrid.className = 'all-games-grid';
+      allGamesGrid.setAttribute('aria-label', 'Games on page ' + (currentGamePage + 1));
+      pageGames.forEach(game => allGamesGrid.append(createGameCard(game)));
+      allGames.append(allGamesGrid);
+      host.append(allGames);
+
+      const pagination = document.createElement('nav');
+      pagination.className = 'games-pagination';
+      pagination.setAttribute('aria-label', 'Game pages');
+      const previous = document.createElement('button');
+      previous.type = 'button';
+      previous.textContent = '‹ Previous';
+      previous.disabled = currentGamePage === 0;
+      previous.addEventListener('click', () => {
+        if (currentGamePage > 0) { currentGamePage -= 1; renderGames(); gamesPanel.scrollTop = 0; }
+      });
+      const pageLabel = document.createElement('span');
+      pageLabel.setAttribute('aria-live', 'polite');
+      pageLabel.textContent = 'Page ' + (currentGamePage + 1) + ' of ' + pageCount + ' · ' + filtered.length + ' games';
+      const next = document.createElement('button');
+      next.type = 'button';
+      next.textContent = 'Next ›';
+      next.disabled = currentGamePage >= pageCount - 1;
+      next.addEventListener('click', () => {
+        if (currentGamePage < pageCount - 1) { currentGamePage += 1; renderGames(); gamesPanel.scrollTop = 0; }
+      });
+      pagination.append(previous, pageLabel, next);
+      host.append(pagination);
     }
     function showGamesLibrary(event) {
       if (event) event.preventDefault();
@@ -4414,7 +4442,13 @@ ducky-clicker\tI_am_me\t609450`;
       document.querySelector(targets[button.dataset.sideAction])?.click();
     }));
     document.querySelector('#side-profile').addEventListener('click', () => document.querySelector('#open-profile').click());
-    document.querySelector('#games-search').addEventListener('input', renderGames);
+    document.querySelector('#games-search').addEventListener('input', () => {
+      currentGamePage = 0;
+      activeGameFilter = 'All';
+      document.querySelectorAll('[data-game-view]').forEach(button => button.classList.toggle('active', button.dataset.gameView === 'All'));
+      document.querySelectorAll('[data-game-filter]').forEach(button => button.classList.toggle('active', button.dataset.gameFilter === 'All'));
+      renderGames();
+    });
     const musicPanel = document.querySelector('#music-panel');
          const musicInput = document.querySelector('#music-files');
      const musicAudio = document.querySelector('#music-audio');
@@ -5173,14 +5207,6 @@ ducky-clicker\tI_am_me\t609450`;
     const updatesIntro = updatesOverlay.querySelector('.updates-card>p');
     const updatesList = updatesOverlay.querySelector('.updates-list');
     document.querySelector('#updates-close').addEventListener('click', () => {
-      if (updatesStep === 0) {
-        updatesStep = 1;
-        updatesTitle.textContent = 'Make Stark yours';
-        updatesIntro.textContent = 'Pick a dark or animated background, preview it, then save it in Settings.';
-        updatesList.innerHTML = '<li><strong>Backgrounds:</strong> Try pink clouds, misty mountains, or a Minecraft sunset—or upload your own image.</li><li><strong>Profile:</strong> Add a display name and picture to keep your local profile recognizable.</li><li><strong>Progress:</strong> In-page game time, rank, levels, and demo-coin rewards are saved in this browser.</li>';
-        document.querySelector('#updates-close').textContent = 'Done';
-        return;
-      }
       closeOverlay(updatesOverlay);
       try { localStorage.setItem('kitsune-whats-new-seen', 'true'); } catch (error) { /* It can reappear next visit if storage is unavailable. */ }
     });
@@ -5206,9 +5232,7 @@ ducky-clicker\tI_am_me\t609450`;
         closeOverlay(notificationsOverlay);
       }
     });
-    try {
-      if (!localStorage.getItem('kitsune-whats-new-seen')) openOverlay(updatesOverlay);
-    } catch (error) { openOverlay(updatesOverlay); }
+    openOverlay(updatesOverlay);
     renderChatNotifications();
 
     function updateSyluneStatus() {
@@ -7584,7 +7608,7 @@ ducky-clicker\tI_am_me\t609450`;
         renderRefractApps();
       });
       renderRefractApps();
-      const openers = { ai: '#open-ai', music: '#open-music', games: '#open-games-toolbar', profile: '#open-profile', settings: '#open-settings', watch: '#open-games-toolbar' };
+             const openers = { ai: '#open-ai', music: '#open-music', games: '#open-games-toolbar', profile: '#open-profile', settings: '#open-settings', watch: '#open-games-toolbar' };
       document.querySelectorAll('[data-refract-action]').forEach(button => button.addEventListener('click', () => {
         const action = button.dataset.refractAction;
         if (action === 'newtab') { document.querySelector('#workspace-new-tab')?.click(); return; }
@@ -7853,12 +7877,20 @@ ducky-clicker\tI_am_me\t609450`;
     .movies-panel.open{display:block}.movies-header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;max-width:1440px;margin:0 auto 20px}.movies-header h1{margin:0;font-size:clamp(26px,3vw,36px);letter-spacing:-.04em}.movies-header p{margin:5px 0 0;color:#a5a5ad;font-size:13px}.movies-header .movies-eyebrow{margin:0 0 5px;color:#b69cff;font-size:10px;font-weight:800;letter-spacing:.14em}.movies-close{padding:8px 12px;border:1px solid #ffffff24;border-radius:9px;color:#eee;background:#ffffff0a;cursor:pointer}.movies-layout{display:grid;grid-template-columns:minmax(250px,370px) minmax(0,1fr);gap:18px;max-width:1440px;margin:auto}.movie-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:12px}.movie-card{position:relative;overflow:hidden;aspect-ratio:2/3;padding:0;border:1px solid #ffffff20;border-radius:12px;color:#fff;background:#151518;text-align:left;cursor:pointer}.movie-card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s}.movie-card:hover img,.movie-card:focus-visible img{transform:scale(1.04)}.movie-card:focus-visible{outline:2px solid #cbb6ff;outline-offset:2px}.movie-card span{position:absolute;inset:auto 0 0;padding:25px 10px 10px;background:linear-gradient(transparent,#000e);font-size:12px;font-weight:700}.movie-player{position:sticky;top:0;display:grid;min-width:0;min-height:300px;height:min(70vh,720px);place-items:center;overflow:hidden;border:1px solid #29292e;border-radius:14px;background:#000}.movie-player iframe{width:100%;height:100%;border:0;background:#000}.movie-player iframe[hidden]{display:none}.movie-player-empty{padding:24px;color:#9a9aa2;text-align:center}.movie-player-empty[hidden]{display:none}
     @media(max-width:760px){.movies-panel{padding:16px 12px}.movies-layout{grid-template-columns:minmax(0,1fr);gap:14px}.movie-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.movie-player{position:relative;top:auto;height:min(56vw,420px);min-height:220px;grid-row:1}.movie-card{border-radius:9px}.movie-card span{padding:20px 6px 7px;font-size:10px}}
 
-    /* Keep the full desktop library at nine columns, with smaller responsive counts. */
-    .all-games-grid{grid-template-columns:repeat(9,minmax(0,1fr))!important}
-    @media(max-width:1100px){.all-games-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}}
-    @media(max-width:820px){.all-games-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
-    @media(max-width:620px){.all-games-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
-    @media(max-width:420px){.all-games-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+    /* Six games per row on desktop, with readable titles over every cover. */
+    .all-games-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,118px))!important;justify-content:center!important;gap:12px!important;width:100%;max-width:1040px;margin:0 auto!important}
+    .all-games-grid .game-card{width:100%!important;max-width:118px!important;justify-self:center}
+    .all-games-grid .game-card-overlay{inset:auto 0 0!important;min-height:38%!important;justify-content:flex-end!important;align-items:flex-start!important;padding:8px!important;background:linear-gradient(transparent,rgba(0,0,0,.92))!important;opacity:1!important}
+    .all-games-grid .game-card-overlay strong{display:block!important;max-width:100%;overflow:hidden;color:#fff;font-size:11px!important;font-weight:650!important;text-align:left!important;text-overflow:ellipsis;white-space:nowrap}
+    .games-pagination{display:flex;align-items:center;justify-content:center;gap:14px;margin:20px auto 8px;padding:10px 12px;color:#c7c5ce;font-size:12px}
+    .games-pagination button{min-width:100px;padding:9px 12px;border:1px solid #ffffff20;border-radius:9px;color:#eee;background:#17171b;font:inherit;cursor:pointer}
+    .games-pagination button:hover:not(:disabled){border-color:#b69cff88;background:#24232a}
+    .games-pagination button:disabled{opacity:.4;cursor:not-allowed}
+    @media(max-width:620px){.all-games-grid{grid-template-columns:repeat(3,minmax(0,108px))!important;gap:9px!important}.all-games-grid .game-card{max-width:108px!important}.games-pagination{gap:7px}.games-pagination button{min-width:76px;padding:8px 9px}}
+    @media(max-width:420px){.all-games-grid{grid-template-columns:repeat(2,minmax(0,118px))!important}.all-games-grid .game-card{max-width:118px!important}}
+    .refract-app-nav button svg,.refract-side-item svg{width:20px!important;height:20px!important;stroke-width:1.8!important}
+    .games-view-tab svg{width:18px!important;height:18px!important;stroke-width:1.8!important}
+    @media(max-width:380px){.game-launch-card{width:min(340px,calc(100vw - 24px),calc(100dvh - 24px));padding:15px}.game-launch-actions button{min-height:43px}}
   </style>
   <script>
     (() => {
@@ -7965,12 +7997,12 @@ ducky-clicker\tI_am_me\t609450`;
     // Give the visible app shortcuts a direct route, independent of toolbar visibility.
     document.querySelectorAll('.refract-app-nav [data-refract-action]').forEach(button => {
       button.addEventListener('click', event => {
-        event.preventDefault();
-        event.stopImmediatePropagation();
         const action = button.dataset.refractAction;
-        document.querySelectorAll('.refract-app-nav button').forEach(item => item.classList.toggle('selected', item === button));
         const panelSelector = { music: '#music-panel', games: '#games-panel', movies: '#movies-panel' }[action];
         if (!panelSelector) return;
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        document.querySelectorAll('.refract-app-nav button').forEach(item => item.classList.toggle('selected', item === button));
         const panel = document.querySelector(panelSelector);
         try {
           if (action === 'music' && typeof openMusic === 'function') openMusic();
@@ -8378,7 +8410,27 @@ ducky-clicker\tI_am_me\t609450`;
     #global-chat-panel .stark-chat-members .kc-online-banner{height:30px}
     @media(max-width:900px){#global-chat-panel .kc-app.stark-chat-app{grid-template-columns:54px 190px minmax(0,1fr)!important}#global-chat-panel .stark-chat-members{display:none!important}}
     @media(max-width:620px){#global-chat-panel .kc-app.stark-chat-app{grid-template-columns:48px minmax(0,1fr)!important}#global-chat-panel .stark-chat-servers{padding-top:8px}#global-chat-panel .stark-chat-server{width:36px;height:36px;font-size:14px}#global-chat-panel .stark-chat-sidebar{padding-inline:4px!important}#global-chat-panel .stark-chat-server-head{margin-inline:-4px;padding-inline:7px}#global-chat-panel .stark-chat-server-head strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#global-chat-panel .stark-chat-sidebar .kc-channel{min-height:34px;padding-inline:5px;font-size:10px}#global-chat-panel .stark-chat-sidebar .kc-channel-label{overflow:hidden;text-overflow:ellipsis}#global-chat-panel .stark-chat-sidebar .kc-profile-button{margin-inline:-4px;padding:5px}#global-chat-panel .stark-chat-sidebar .kc-shop-open{display:none}#global-chat-panel .stark-chat-toolbar{padding:8px!important}#global-chat-panel .stark-chat-feed{padding:9px 6px!important}#global-chat-panel .kc-topic{margin-bottom:7px;padding:7px}#global-chat-panel .kc-compose{margin-inline:6px!important;padding-inline:4px!important}#global-chat-panel .kc-compose-tool,#global-chat-panel .kc-compose .kc-attach{width:27px!important;flex:0 0 27px!important}#global-chat-panel .kc-compose .kc-send{min-width:44px!important;padding-inline:7px!important}}
-    @media(prefers-reduced-motion:reduce){#global-chat-panel .stark-chat-server{transition:none!important}}
+         @media(prefers-reduced-motion:reduce){#global-chat-panel .stark-chat-server{transition:none!important}}
+
+     /* Match the requested compact navigation and update announcement. */
+     .refract-sidebar{gap:9px!important;padding:14px 12px!important;background:#08080a!important}
+     .refract-sidebar>.refract-new-tab{display:flex!important;order:1;min-height:40px;margin-top:7px;padding:0 11px;border:1px solid #ffffff12;border-radius:9px;background:#111114;color:#e4e4e8;font-size:13px}
+     .refract-sidebar>.refract-new-tab:hover{background:#1a1a1e}
+     .refract-sidebar>.refract-sidebar-collapse,.refract-sidebar>.refract-sidebar-spacer,.refract-sidebar>.refract-side-nav,#workspace-tabs{display:none!important}
+     .refract-sidebar .sidebar-brand{order:0;min-height:42px;justify-content:flex-start;gap:9px;padding:0 8px;color:#f4f4f6;font-size:16px}
+     .refract-sidebar .sidebar-brand img{width:29px;height:29px}
+     .refract-sidebar>.refract-app-nav{display:grid!important;order:2;flex:0 0 auto;gap:3px;width:100%;margin:0;padding:0}
+     .refract-sidebar>.refract-app-nav button{display:flex!important;justify-content:flex-start!important;gap:11px!important;width:100%;min-height:39px;padding:0 11px!important;border:1px solid transparent;border-radius:8px;color:#b8b8c0;background:transparent;text-align:left;font-size:13px}
+     .refract-sidebar>.refract-app-nav button:hover,.refract-sidebar>.refract-app-nav button.selected{color:#f7f7f9;background:#1b1b20}
+     .refract-sidebar>.refract-app-nav button svg{width:17px;height:17px;color:#aaaab3}
+     .refract-sidebar>.refract-app-nav button span{display:block!important}
+     .updates-card{width:min(680px,100%)}
+     .updates-card h2{max-width:540px;padding-right:55px;font-size:clamp(21px,3vw,27px);line-height:1.25}
+     .updates-card .updates-version{margin:7px 0 14px;color:#a9a6b0;font-size:12px;font-weight:650;letter-spacing:.04em}
+     .updates-card .updates-list li{font-size:13px;line-height:1.7}
+     .updates-more{margin:12px 0 0!important;color:#aaa2b6;font-size:12px}
+     .visit-announcement{display:none!important}
+     @media(max-width:560px){.refract-sidebar{width:190px!important;min-width:0!important;padding:10px!important}.refract-sidebar>.refract-app-nav button{min-height:36px;font-size:12px}.updates-card .updates-list li{font-size:12px;line-height:1.6}}
   </style>
  </body>
  </html>
